@@ -1,0 +1,225 @@
+country_id,survey_year,doctors_per_1000,nurses_per_1000,vacancy_rate_pct,burnout_index,international_recruit_pct,iso3,country_name,who_region,income_group,is_oecd_member,is_eu_member,healthcare_model,population_millions
+1,2018,2.8893302092001343,8.229663352749675,9.23667060833005,59.18324355100074,28.236566957181854,GBR,United Kingdom,European Region,High income,True,False,Beveridge,68.5
+1,2019,2.9053297128425233,8.351656812508212,9.553291288923926,61.35325187229011,28.906623454357,GBR,United Kingdom,European Region,High income,True,False,Beveridge,68.5
+1,2020,3.004328822318574,8.502661060745412,11.933369830216499,67.74998321143376,30.363275376282864,GBR,United Kingdom,European Region,High income,True,False,Beveridge,68.5
+1,2021,2.9596624768244792,8.553327493832027,14.81329362472445,70.92996978058073,30.783218733120194,GBR,United Kingdom,European Region,High income,True,False,Beveridge,68.5
+1,2022,3.0629944962700186,8.556330603366472,16.2533336253084,74.09996642286748,29.826645644461966,GBR,United Kingdom,European Region,High income,True,False,Beveridge,68.5
+1,2023,3.0369941167024335,8.866325931765427,14.183269828756625,71.97989605687674,28.829909925692345,GBR,United Kingdom,European Region,High income,True,False,Beveridge,68.5
+1,2024,3.078328588738522,8.893325887969166,13.459971678418663,69.83989547292661,29.573276982145728,GBR,United Kingdom,European Region,High income,True,False,Beveridge,68.5
+2,2018,3.3044999999999995,13.0705,6.93,60.105,39.215,IRL,Ireland,European Region,High income,True,True,Beveridge,5.3
+2,2019,3.3325,13.579499999999998,6.75,61.08,39.245,IRL,Ireland,European Region,High income,True,True,Beveridge,5.3
+2,2020,3.416,13.3515,7.72,64.81,38.885,IRL,Ireland,European Region,High income,True,True,Beveridge,5.3
+2,2021,3.4255000000000004,13.485,8.69,70.51,39.265,IRL,Ireland,European Region,High income,True,True,Beveridge,5.3
+2,2022,3.4465000000000003,13.349,9.435,71.75,39.33,IRL,Ireland,European Region,High income,True,True,Beveridge,5.3
+2,2023,3.399,13.512,9.225,69.29,39.97,IRL,Ireland,European Region,High income,True,True,Beveridge,5.3
+2,2024,3.525,13.607999999999999,6.64,62.755,39.53,IRL,Ireland,European Region,High income,True,True,Beveridge,5.3
+3,2018,3.312,11.1735,6.445,56.865,11.365,FRA,France,European Region,High income,True,True,Bismarck,68.4
+3,2019,3.2915,11.6645,6.44,59.03,11.34,FRA,France,European Region,High income,True,True,Bismarck,68.4
+3,2020,3.4285,11.6155,9.82,64.52,11.45,FRA,France,European Region,High income,True,True,Bismarck,68.4
+3,2021,3.454,11.6265,9.805,69.21,11.335,FRA,France,European Region,High income,True,True,Bismarck,68.4
+3,2022,3.4975,11.8415,10.355,71.48,11.57,FRA,France,European Region,High income,True,True,Bismarck,68.4
+3,2023,3.5084999999999997,11.875499999999999,10.07,66.155,11.05,FRA,France,European Region,High income,True,True,Bismarck,68.4
+3,2024,3.55,12.1075,8.77,63.23,10.785,FRA,France,European Region,High income,True,True,Bismarck,68.4
+4,2018,4.3790000000000004,13.236,5.86,61.23,13.63,DEU,Germany,European Region,High income,True,True,Bismarck,83.3
+4,2019,4.4485,13.581000000000001,7.075,64.39,12.99,DEU,Germany,European Region,High income,True,True,Bismarck,83.3
+4,2020,4.442,13.819500000000001,7.5,68.555,13.635,DEU,Germany,European Region,High income,True,True,Bismarck,83.3
+4,2021,4.5485,14.026999999999997,8.825,74.435,13.285,DEU,Germany,European Region,High income,True,True,Bismarck,83.3
+4,2022,4.549,14.011000000000001,9.81,77.11,13.56,DEU,Germany,European Region,High income,True,True,Bismarck,83.3
+4,2023,4.672999999999999,14.071,7.6,69.685,13.08,DEU,Germany,European Region,High income,True,True,Bismarck,83.3
+4,2024,4.7035,14.192000000000002,7.095,67.115,13.31,DEU,Germany,European Region,High income,True,True,Bismarck,83.3
+5,2018,3.6665000000000005,10.890500000000001,6.15,57.885,2.955,NLD,Netherlands,European Region,High income,True,True,Bismarck,17.9
+5,2019,3.7045000000000003,10.541500000000001,6.6,60.015,3.155,NLD,Netherlands,European Region,High income,True,True,Bismarck,17.9
+5,2020,3.7554999999999996,10.860499999999998,7.73,65.265,2.945,NLD,Netherlands,European Region,High income,True,True,Bismarck,17.9
+5,2021,3.7335,10.8505,10.255,70.625,2.905,NLD,Netherlands,European Region,High income,True,True,Bismarck,17.9
+5,2022,3.7659999999999996,11.018500000000001,10.435,73.94,2.845,NLD,Netherlands,European Region,High income,True,True,Bismarck,17.9
+5,2023,3.8045,11.444,8.94,66.41,3.075,NLD,Netherlands,European Region,High income,True,True,Bismarck,17.9
+5,2024,3.985,11.362,7.7,63.395,3.065,NLD,Netherlands,European Region,High income,True,True,Bismarck,17.9
+6,2018,5.297,7.2355,5.305,59.375,6.9,AUT,Austria,European Region,High income,True,True,Bismarck,9.1
+6,2019,5.339,7.283999999999999,5.3,59.57,7.08,AUT,Austria,European Region,High income,True,True,Bismarck,9.1
+6,2020,5.356,7.3845,6.345,67.575,6.985,AUT,Austria,European Region,High income,True,True,Bismarck,9.1
+6,2021,5.4159999999999995,7.535500000000001,7.155,69.125,6.92,AUT,Austria,European Region,High income,True,True,Bismarck,9.1
+6,2022,5.5435,7.632,8.57,71.915,6.885,AUT,Austria,European Region,High income,True,True,Bismarck,9.1
+6,2023,5.3865,7.554000000000001,6.88,67.115,7.315,AUT,Austria,European Region,High income,True,True,Bismarck,9.1
+6,2024,5.635,7.805999999999999,5.92,65.325,7.54,AUT,Austria,European Region,High income,True,True,Bismarck,9.1
+7,2018,4.25,18.165499999999998,5.225,55.54,37.1,CHE,Switzerland,European Region,High income,True,False,Bismarck,8.9
+7,2019,4.364,17.8965,5.85,58.22,35.32,CHE,Switzerland,European Region,High income,True,False,Bismarck,8.9
+7,2020,4.507000000000001,17.859499999999997,6.444999999999999,62.195,37.795,CHE,Switzerland,European Region,High income,True,False,Bismarck,8.9
+7,2021,4.4315,18.244,8.135,66.86,38.055,CHE,Switzerland,European Region,High income,True,False,Bismarck,8.9
+7,2022,4.476999999999999,18.565499999999997,9.55,69.935,38.75,CHE,Switzerland,European Region,High income,True,False,Bismarck,8.9
+7,2023,4.4785,18.2665,7.75,65.08,38.16,CHE,Switzerland,European Region,High income,True,False,Bismarck,8.9
+7,2024,4.568,18.583000000000002,6.935,61.855,39.735,CHE,Switzerland,European Region,High income,True,False,Bismarck,8.9
+8,2018,4.47,11.551,6.965,63.995,27.01,SWE,Sweden,European Region,High income,True,True,Beveridge,10.5
+8,2019,4.457,11.8325,6.78,63.04,27.5,SWE,Sweden,European Region,High income,True,True,Beveridge,10.5
+8,2020,4.5175,11.929,8.085,70.35,27.09,SWE,Sweden,European Region,High income,True,True,Beveridge,10.5
+8,2021,4.623,11.836,9.895,75.04,27.55,SWE,Sweden,European Region,High income,True,True,Beveridge,10.5
+8,2022,4.7135,11.9235,11.185,77.155,27.93,SWE,Sweden,European Region,High income,True,True,Beveridge,10.5
+8,2023,4.758,12.118,9.0,71.795,28.185,SWE,Sweden,European Region,High income,True,True,Beveridge,10.5
+8,2024,4.734,12.2835,8.945,69.91,26.885,SWE,Sweden,European Region,High income,True,True,Beveridge,10.5
+9,2018,4.8205,18.274,5.875,58.23,40.155,NOR,Norway,European Region,High income,True,False,Beveridge,5.5
+9,2019,4.811,17.8955,6.5,59.88,40.815,NOR,Norway,European Region,High income,True,False,Beveridge,5.5
+9,2020,4.892,18.5995,8.555,68.795,41.395,NOR,Norway,European Region,High income,True,False,Beveridge,5.5
+9,2021,4.908,18.27,8.67,71.13,39.0,NOR,Norway,European Region,High income,True,False,Beveridge,5.5
+9,2022,5.0555,18.957,10.4,74.12,38.74,NOR,Norway,European Region,High income,True,False,Beveridge,5.5
+9,2023,5.021,18.761,8.91,70.03,39.76,NOR,Norway,European Region,High income,True,False,Beveridge,5.5
+9,2024,5.132,19.1005,6.775,61.685,40.265,NOR,Norway,European Region,High income,True,False,Beveridge,5.5
+10,2018,4.1805,9.899,4.31,57.21,8.52,DNK,Denmark,European Region,High income,True,True,Beveridge,5.9
+10,2019,4.2755,9.81,5.255,60.24,8.14,DNK,Denmark,European Region,High income,True,True,Beveridge,5.9
+10,2020,4.3325,9.8605,5.755,65.6,8.22,DNK,Denmark,European Region,High income,True,True,Beveridge,5.9
+10,2021,4.282,10.0265,7.165,69.495,8.01,DNK,Denmark,European Region,High income,True,True,Beveridge,5.9
+10,2022,4.372,10.2235,7.895,73.175,7.49,DNK,Denmark,European Region,High income,True,True,Beveridge,5.9
+10,2023,4.4030000000000005,10.553,6.38,67.645,8.63,DNK,Denmark,European Region,High income,True,True,Beveridge,5.9
+10,2024,4.454,10.5625,5.365,63.72,8.665,DNK,Denmark,European Region,High income,True,True,Beveridge,5.9
+11,2018,3.797,13.943499999999998,8.4,55.985,12.325,FIN,Finland,European Region,High income,True,True,Beveridge,5.6
+11,2019,3.735,13.9105,9.01,59.545,13.225,FIN,Finland,European Region,High income,True,True,Beveridge,5.6
+11,2020,3.8245,14.661500000000002,9.995,63.395,13.805,FIN,Finland,European Region,High income,True,True,Beveridge,5.6
+11,2021,3.88,14.778500000000001,11.535,65.7,12.49,FIN,Finland,European Region,High income,True,True,Beveridge,5.6
+11,2022,3.8745000000000003,14.609499999999999,11.87,69.265,13.585,FIN,Finland,European Region,High income,True,True,Beveridge,5.6
+11,2023,3.8895,14.365999999999998,9.6,63.74,13.075,FIN,Finland,European Region,High income,True,True,Beveridge,5.6
+11,2024,3.9770000000000003,14.7815,8.385,59.17,13.095,FIN,Finland,European Region,High income,True,True,Beveridge,5.6
+12,2018,4.1455,6.1175,6.165,57.535,7.97,ESP,Spain,European Region,High income,True,True,Beveridge,48.4
+12,2019,4.0595,6.116499999999999,6.28,59.365,7.75,ESP,Spain,European Region,High income,True,True,Beveridge,48.4
+12,2020,4.218,6.0725,6.97,62.575,7.9,ESP,Spain,European Region,High income,True,True,Beveridge,48.4
+12,2021,4.2675,6.28,8.005,68.045,7.87,ESP,Spain,European Region,High income,True,True,Beveridge,48.4
+12,2022,4.2195,6.3905,9.7,70.77,7.35,ESP,Spain,European Region,High income,True,True,Beveridge,48.4
+12,2023,4.324,6.3845,8.135,67.02,7.49,ESP,Spain,European Region,High income,True,True,Beveridge,48.4
+12,2024,4.372,6.4265,6.655,63.16,8.28,ESP,Spain,European Region,High income,True,True,Beveridge,48.4
+13,2018,4.026,5.634,6.0,56.71,1.2,ITA,Italy,European Region,High income,True,True,Beveridge,59.0
+13,2019,4.033499999999999,5.684,6.145,59.26,1.14,ITA,Italy,European Region,High income,True,True,Beveridge,59.0
+13,2020,4.008,5.7055,6.565,63.885,1.12,ITA,Italy,European Region,High income,True,True,Beveridge,59.0
+13,2021,4.134,5.8385,9.155,68.87,1.11,ITA,Italy,European Region,High income,True,True,Beveridge,59.0
+13,2022,4.2035,5.8505,9.125,71.005,1.14,ITA,Italy,European Region,High income,True,True,Beveridge,59.0
+13,2023,4.2905,5.846,8.085,67.225,1.145,ITA,Italy,European Region,High income,True,True,Beveridge,59.0
+13,2024,4.323,6.042,6.87,63.005,1.205,ITA,Italy,European Region,High income,True,True,Beveridge,59.0
+14,2018,2.587334182499458,12.248334773352811,5.6566661025353255,60.20665288998548,25.266673495625014,USA,United States,Region of the Americas,High income,True,False,Private Insurance Led,336.8
+14,2019,2.6403341142098746,12.29933696752682,6.643340429511789,62.90334173592121,26.086674326976464,USA,United States,Region of the Americas,High income,True,False,Private Insurance Led,336.8
+14,2020,2.671000858073462,12.521669324022197,7.830005255328815,69.06668091840582,26.52667836496923,USA,United States,Region of the Americas,High income,True,False,Private Insurance Led,336.8
+14,2021,2.6870005136564323,12.409336254939861,8.933343131404003,72.116671565702,25.46335254349007,USA,United States,Region of the Americas,High income,True,False,Private Insurance Led,336.8
+14,2022,2.6610007393089687,12.664669641717216,8.93667328778715,73.98334446750455,25.976680294892237,USA,United States,Region of the Americas,High income,True,False,Private Insurance Led,336.8
+14,2023,2.7330004958417584,12.502002666262868,7.796670437439318,70.54333181908605,26.513340221673925,USA,United States,Region of the Americas,High income,True,False,Private Insurance Led,336.8
+14,2024,2.8123339895071573,12.703334847580619,6.793340577967405,66.62667955261416,25.42000973868842,USA,United States,Region of the Americas,High income,True,False,Private Insurance Led,336.8
+15,2018,2.3215,10.0705,5.71,59.7,26.475,CAN,Canada,Region of the Americas,High income,True,False,National Health Insurance,40.0
+15,2019,2.3045,9.891,6.66,61.105,25.185,CAN,Canada,Region of the Americas,High income,True,False,National Health Insurance,40.0
+15,2020,2.3875,10.0545,7.005,67.6,26.31,CAN,Canada,Region of the Americas,High income,True,False,National Health Insurance,40.0
+15,2021,2.407,9.9945,7.87,70.625,26.415,CAN,Canada,Region of the Americas,High income,True,False,National Health Insurance,40.0
+15,2022,2.4465,10.4315,10.075,73.93,27.4,CAN,Canada,Region of the Americas,High income,True,False,National Health Insurance,40.0
+15,2023,2.4595,10.336,7.255,68.06,26.21,CAN,Canada,Region of the Americas,High income,True,False,National Health Insurance,40.0
+15,2024,2.432,10.4635,6.545,66.3,25.875,CAN,Canada,Region of the Americas,High income,True,False,National Health Insurance,40.0
+16,2018,3.8475,11.9605,7.36,55.745,33.075,AUS,Australia,Western Pacific Region,High income,True,False,National Health Insurance,26.7
+16,2019,3.8465000000000003,11.994,6.865,56.535,32.565,AUS,Australia,Western Pacific Region,High income,True,False,National Health Insurance,26.7
+16,2020,3.876,12.154,8.78,65.215,32.16,AUS,Australia,Western Pacific Region,High income,True,False,National Health Insurance,26.7
+16,2021,3.854,12.4615,10.33,67.35,32.185,AUS,Australia,Western Pacific Region,High income,True,False,National Health Insurance,26.7
+16,2022,3.9665,12.559500000000002,11.815,70.68,33.035,AUS,Australia,Western Pacific Region,High income,True,False,National Health Insurance,26.7
+16,2023,4.012,12.5715,10.055,65.77,33.36,AUS,Australia,Western Pacific Region,High income,True,False,National Health Insurance,26.7
+16,2024,4.0355,12.656,8.645,62.005,32.245,AUS,Australia,Western Pacific Region,High income,True,False,National Health Insurance,26.7
+17,2018,3.5370000000000004,10.332,4.78,57.81,43.29,NZL,New Zealand,Western Pacific Region,High income,True,False,Beveridge,5.2
+17,2019,3.6085000000000003,10.148,5.38,61.045,43.68,NZL,New Zealand,Western Pacific Region,High income,True,False,Beveridge,5.2
+17,2020,3.609,10.2925,7.11,68.03,43.185,NZL,New Zealand,Western Pacific Region,High income,True,False,Beveridge,5.2
+17,2021,3.6745,10.543,9.135,71.2,43.79,NZL,New Zealand,Western Pacific Region,High income,True,False,Beveridge,5.2
+17,2022,3.6095,10.5175,9.35,74.925,42.94,NZL,New Zealand,Western Pacific Region,High income,True,False,Beveridge,5.2
+17,2023,3.7075,10.637,7.515,69.53,42.825,NZL,New Zealand,Western Pacific Region,High income,True,False,Beveridge,5.2
+17,2024,3.766,10.6545,6.875,65.62,42.54,NZL,New Zealand,Western Pacific Region,High income,True,False,Beveridge,5.2
+18,2018,2.4895,11.6005,5.795,58.445,0.495,JPN,Japan,Western Pacific Region,High income,True,False,Bismarck,124.5
+18,2019,2.4605,11.684,5.725,58.785,0.495,JPN,Japan,Western Pacific Region,High income,True,False,Bismarck,124.5
+18,2020,2.5055,12.08,7.39,66.03,0.43,JPN,Japan,Western Pacific Region,High income,True,False,Bismarck,124.5
+18,2021,2.5495,11.883,8.685,69.985,0.51,JPN,Japan,Western Pacific Region,High income,True,False,Bismarck,124.5
+18,2022,2.5365,12.0845,9.525,70.57,0.46,JPN,Japan,Western Pacific Region,High income,True,False,Bismarck,124.5
+18,2023,2.574,12.3405,8.21,67.005,0.465,JPN,Japan,Western Pacific Region,High income,True,False,Bismarck,124.5
+18,2024,2.677,12.56,7.0,63.58,0.475,JPN,Japan,Western Pacific Region,High income,True,False,Bismarck,124.5
+19,2018,2.3930000000000002,7.3475,5.715,52.68,0.43,KOR,South Korea,Western Pacific Region,High income,True,False,National Health Insurance,51.7
+19,2019,2.525,7.292999999999999,5.88,54.905,0.455,KOR,South Korea,Western Pacific Region,High income,True,False,National Health Insurance,51.7
+19,2020,2.4859999999999998,7.382999999999999,6.57,60.365,0.44,KOR,South Korea,Western Pacific Region,High income,True,False,National Health Insurance,51.7
+19,2021,2.5775,7.638000000000001,7.02,63.41,0.43,KOR,South Korea,Western Pacific Region,High income,True,False,National Health Insurance,51.7
+19,2022,2.5795,7.705,9.17,67.585,0.465,KOR,South Korea,Western Pacific Region,High income,True,False,National Health Insurance,51.7
+19,2023,2.5604999999999993,7.676,6.92,63.285,0.49,KOR,South Korea,Western Pacific Region,High income,True,False,National Health Insurance,51.7
+19,2024,2.603,7.7955,5.71,58.195,0.44,KOR,South Korea,Western Pacific Region,High income,True,False,National Health Insurance,51.7
+20,2018,2.293,7.2010000000000005,6.55,59.19,2.02,BRA,Brazil,Region of the Americas,Upper middle income,False,False,Beveridge,211.1
+20,2019,2.4139999999999997,7.413,7.34,60.86,2.01,BRA,Brazil,Region of the Americas,Upper middle income,False,False,Beveridge,211.1
+20,2020,2.413,7.393999999999999,8.14,64.5,1.8,BRA,Brazil,Region of the Americas,Upper middle income,False,False,Beveridge,211.1
+20,2021,2.423,7.512,10.24,70.23,1.75,BRA,Brazil,Region of the Americas,Upper middle income,False,False,Beveridge,211.1
+20,2022,2.4459999999999997,7.573,12.01,74.36,1.77,BRA,Brazil,Region of the Americas,Upper middle income,False,False,Beveridge,211.1
+20,2023,2.481,7.702,11.01,67.73,1.67,BRA,Brazil,Region of the Americas,Upper middle income,False,False,Beveridge,211.1
+20,2024,2.441,7.781000000000001,8.499999999999998,62.26,1.94,BRA,Brazil,Region of the Americas,Upper middle income,False,False,Beveridge,211.1
+21,2018,2.264,2.9829999999999997,6.72,54.74,1.02,MEX,Mexico,Region of the Americas,Upper middle income,True,False,Bismarck,129.7
+21,2019,2.26,2.999,10.5,62.21,1.17,MEX,Mexico,Region of the Americas,Upper middle income,True,False,Bismarck,129.7
+21,2020,2.32,3.013,8.26,64.23,1.07,MEX,Mexico,Region of the Americas,Upper middle income,True,False,Bismarck,129.7
+21,2021,2.342,3.1459999999999995,9.33,65.42,1.2,MEX,Mexico,Region of the Americas,Upper middle income,True,False,Bismarck,129.7
+21,2022,2.337,3.11,13.22,72.55,1.15,MEX,Mexico,Region of the Americas,Upper middle income,True,False,Bismarck,129.7
+21,2023,2.35,3.063,11.12,68.26,1.03,MEX,Mexico,Region of the Americas,Upper middle income,True,False,Bismarck,129.7
+21,2024,2.406,3.1310000000000002,9.99,63.95,1.23,MEX,Mexico,Region of the Americas,Upper middle income,True,False,Bismarck,129.7
+22,2018,1.8509999999999998,2.535,7.42,56.7,1.12,TUR,Türkiye,European Region,Upper middle income,True,False,Bismarck,85.3
+22,2019,1.8920000000000001,2.603,7.25,58.84,1.31,TUR,Türkiye,European Region,Upper middle income,True,False,Bismarck,85.3
+22,2020,1.945,2.65,9.07,64.55,1.19,TUR,Türkiye,European Region,Upper middle income,True,False,Bismarck,85.3
+22,2021,1.8780000000000003,2.674,8.87,66.31,1.14,TUR,Türkiye,European Region,Upper middle income,True,False,Bismarck,85.3
+22,2022,1.9529999999999998,2.757,11.01,70.36,1.08,TUR,Türkiye,European Region,Upper middle income,True,False,Bismarck,85.3
+22,2023,1.98,2.745,10.02,66.51,1.18,TUR,Türkiye,European Region,Upper middle income,True,False,Bismarck,85.3
+22,2024,1.967,2.8240000000000003,8.73,63.44,1.12,TUR,Türkiye,European Region,Upper middle income,True,False,Bismarck,85.3
+23,2018,1.9889999999999999,2.795,10.7,62.47,0.49,CHN,China,Western Pacific Region,Upper middle income,False,False,National Health Insurance,1410.7
+23,2019,1.963,2.812,11.11,65.48,0.53,CHN,China,Western Pacific Region,Upper middle income,False,False,National Health Insurance,1410.7
+23,2020,2.015,2.862,12.49,67.58,0.55,CHN,China,Western Pacific Region,Upper middle income,False,False,National Health Insurance,1410.7
+23,2021,2.054,2.845,14.34,71.9,0.53,CHN,China,Western Pacific Region,Upper middle income,False,False,National Health Insurance,1410.7
+23,2022,2.016,2.927,16.47,75.89,0.47,CHN,China,Western Pacific Region,Upper middle income,False,False,National Health Insurance,1410.7
+23,2023,2.0959999999999996,2.918,14.71,69.93,0.49,CHN,China,Western Pacific Region,Upper middle income,False,False,National Health Insurance,1410.7
+23,2024,2.024,2.975,12.26,64.04,0.45,CHN,China,Western Pacific Region,Upper middle income,False,False,National Health Insurance,1410.7
+24,2018,0.8160000000000001,3.886,7.7,59.52,8.01,ZAF,South Africa,African Region,Upper middle income,False,False,Beveridge,63.2
+24,2019,0.807,3.945,6.16,60.65,8.0,ZAF,South Africa,African Region,Upper middle income,False,False,Beveridge,63.2
+24,2020,0.833,3.968,8.46,64.88,7.16,ZAF,South Africa,African Region,Upper middle income,False,False,Beveridge,63.2
+24,2021,0.83,3.9989999999999997,9.87,68.94,7.97,ZAF,South Africa,African Region,Upper middle income,False,False,Beveridge,63.2
+24,2022,0.835,4.167000000000001,10.38,70.34,8.85,ZAF,South Africa,African Region,Upper middle income,False,False,Beveridge,63.2
+24,2023,0.8640000000000001,4.202999999999999,8.51,63.79,7.87,ZAF,South Africa,African Region,Upper middle income,False,False,Beveridge,63.2
+24,2024,0.856,4.023,7.85,62.52,7.53,ZAF,South Africa,African Region,Upper middle income,False,False,Beveridge,63.2
+25,2018,0.891,1.7,8.32,58.14,0.5,IND,India,South-East Asia Region,Lower middle income,False,False,Out-of-Pocket Led,1438.1
+25,2019,0.8939999999999999,1.766,8.33,62.23,0.54,IND,India,South-East Asia Region,Lower middle income,False,False,Out-of-Pocket Led,1438.1
+25,2020,0.898,1.7910000000000001,12.13,68.05,0.5,IND,India,South-East Asia Region,Lower middle income,False,False,Out-of-Pocket Led,1438.1
+25,2021,0.891,1.8219999999999998,13.68,71.38,0.56,IND,India,South-East Asia Region,Lower middle income,False,False,Out-of-Pocket Led,1438.1
+25,2022,0.926,1.7970000000000002,17.33,73.3,0.57,IND,India,South-East Asia Region,Lower middle income,False,False,Out-of-Pocket Led,1438.1
+25,2023,0.94,1.8770000000000002,12.68,70.32,0.53,IND,India,South-East Asia Region,Lower middle income,False,False,Out-of-Pocket Led,1438.1
+25,2024,0.9369999999999999,1.8679999999999999,10.83,65.57,0.6,IND,India,South-East Asia Region,Lower middle income,False,False,Out-of-Pocket Led,1438.1
+26,2018,0.395,0.9109999999999999,6.37,54.5,0.95,NGA,Nigeria,African Region,Lower middle income,False,False,Out-of-Pocket Led,227.9
+26,2019,0.388,0.92,7.44,56.83,0.89,NGA,Nigeria,African Region,Lower middle income,False,False,Out-of-Pocket Led,227.9
+26,2020,0.397,0.899,7.76,61.83,0.94,NGA,Nigeria,African Region,Lower middle income,False,False,Out-of-Pocket Led,227.9
+26,2021,0.39299999999999996,0.9119999999999999,7.97,65.04,0.9,NGA,Nigeria,African Region,Lower middle income,False,False,Out-of-Pocket Led,227.9
+26,2022,0.38599999999999995,0.913,9.89,68.3,0.98,NGA,Nigeria,African Region,Lower middle income,False,False,Out-of-Pocket Led,227.9
+26,2023,0.40299999999999997,0.9369999999999999,8.34,63.39,0.95,NGA,Nigeria,African Region,Lower middle income,False,False,Out-of-Pocket Led,227.9
+26,2024,0.409,0.9369999999999999,6.94,60.26,0.83,NGA,Nigeria,African Region,Lower middle income,False,False,Out-of-Pocket Led,227.9
+27,2018,0.15400000000000003,1.284,7.49,56.74,3.36,KEN,Kenya,African Region,Lower middle income,False,False,National Health Insurance,55.3
+27,2019,0.16,1.2879999999999998,6.52,56.9,3.02,KEN,Kenya,African Region,Lower middle income,False,False,National Health Insurance,55.3
+27,2020,0.164,1.3279999999999998,9.07,65.69,3.08,KEN,Kenya,African Region,Lower middle income,False,False,National Health Insurance,55.3
+27,2021,0.163,1.2710000000000001,11.58,67.0,2.89,KEN,Kenya,African Region,Lower middle income,False,False,National Health Insurance,55.3
+27,2022,0.16799999999999998,1.34,13.73,70.83,3.12,KEN,Kenya,African Region,Lower middle income,False,False,National Health Insurance,55.3
+27,2023,0.173,1.342,10.04,67.89,2.89,KEN,Kenya,African Region,Lower middle income,False,False,National Health Insurance,55.3
+27,2024,0.17200000000000001,1.3270000000000002,6.9,59.07,3.09,KEN,Kenya,African Region,Lower middle income,False,False,National Health Insurance,55.3
+28,2018,0.688,1.98,9.22,58.27,0.88,EGY,Egypt,Eastern Mediterranean Region,Lower middle income,False,False,Out-of-Pocket Led,114.5
+28,2019,0.694,2.053,9.51,62.4,0.87,EGY,Egypt,Eastern Mediterranean Region,Lower middle income,False,False,Out-of-Pocket Led,114.5
+28,2020,0.729,2.058,11.19,65.39000000000001,0.92,EGY,Egypt,Eastern Mediterranean Region,Lower middle income,False,False,Out-of-Pocket Led,114.5
+28,2021,0.706,2.033,9.5,67.29,0.92,EGY,Egypt,Eastern Mediterranean Region,Lower middle income,False,False,Out-of-Pocket Led,114.5
+28,2022,0.725,2.027,14.66,73.38,0.91,EGY,Egypt,Eastern Mediterranean Region,Lower middle income,False,False,Out-of-Pocket Led,114.5
+28,2023,0.726,2.097,12.67,69.93,0.96,EGY,Egypt,Eastern Mediterranean Region,Lower middle income,False,False,Out-of-Pocket Led,114.5
+28,2024,0.744,2.112,11.17,65.59,0.9,EGY,Egypt,Eastern Mediterranean Region,Lower middle income,False,False,Out-of-Pocket Led,114.5
+29,2018,0.07100000000000001,0.845,10.24,56.33,2.01,ETH,Ethiopia,African Region,Low income,False,False,Out-of-Pocket Led,128.7
+29,2019,0.07100000000000001,0.85,7.45,56.99,1.78,ETH,Ethiopia,African Region,Low income,False,False,Out-of-Pocket Led,128.7
+29,2020,0.07100000000000001,0.865,10.37,62.6,1.73,ETH,Ethiopia,African Region,Low income,False,False,Out-of-Pocket Led,128.7
+29,2021,0.075,0.872,11.55,66.15,2.08,ETH,Ethiopia,African Region,Low income,False,False,Out-of-Pocket Led,128.7
+29,2022,0.07,0.885,15.23,71.2,1.9,ETH,Ethiopia,African Region,Low income,False,False,Out-of-Pocket Led,128.7
+29,2023,0.07100000000000001,0.909,13.08,64.68,2.04,ETH,Ethiopia,African Region,Low income,False,False,Out-of-Pocket Led,128.7
+29,2024,0.07100000000000001,0.884,9.37,59.55,1.99,ETH,Ethiopia,African Region,Low income,False,False,Out-of-Pocket Led,128.7
+30,2018,0.19099999999999998,1.261,8.1,58.98,4.57,UGA,Uganda,African Region,Low income,False,False,Out-of-Pocket Led,48.7
+30,2019,0.18599999999999997,1.293,7.92,62.2,5.04,UGA,Uganda,African Region,Low income,False,False,Out-of-Pocket Led,48.7
+30,2020,0.18899999999999997,1.288,9.14,64.87,4.89,UGA,Uganda,African Region,Low income,False,False,Out-of-Pocket Led,48.7
+30,2021,0.195,1.338,11.46,68.32,5.3,UGA,Uganda,African Region,Low income,False,False,Out-of-Pocket Led,48.7
+30,2022,0.196,1.317,12.98,71.29,5.26,UGA,Uganda,African Region,Low income,False,False,Out-of-Pocket Led,48.7
+30,2023,0.19399999999999998,1.3470000000000002,9.52,69.14,5.15,UGA,Uganda,African Region,Low income,False,False,Out-of-Pocket Led,48.7
+30,2024,0.193,1.411,10.37,65.41,5.52,UGA,Uganda,African Region,Low income,False,False,Out-of-Pocket Led,48.7
+31,2018,0.05,0.599,9.01,54.91,14.95,MWI,Malawi,African Region,Low income,False,False,Beveridge,21.1
+31,2019,0.05,0.62,9.3,57.11,14.45,MWI,Malawi,African Region,Low income,False,False,Beveridge,21.1
+31,2020,0.05,0.608,12.04,62.66,15.91,MWI,Malawi,African Region,Low income,False,False,Beveridge,21.1
+31,2021,0.05,0.598,15.86,68.32,14.8,MWI,Malawi,African Region,Low income,False,False,Beveridge,21.1
+31,2022,0.05,0.611,18.48,72.63,14.74,MWI,Malawi,African Region,Low income,False,False,Beveridge,21.1
+31,2023,0.05,0.642,11.72,66.4,15.69,MWI,Malawi,African Region,Low income,False,False,Beveridge,21.1
+31,2024,0.05,0.629,11.17,60.41,15.38,MWI,Malawi,African Region,Low income,False,False,Beveridge,21.1
+32,2018,0.133,1.245,9.11,56.65,9.24,RWA,Rwanda,African Region,Low income,False,False,National Health Insurance,14.0
+32,2019,0.133,1.227,10.07,58.67,8.32,RWA,Rwanda,African Region,Low income,False,False,National Health Insurance,14.0
+32,2020,0.137,1.266,12.43,63.03,10.13,RWA,Rwanda,African Region,Low income,False,False,National Health Insurance,14.0
+32,2021,0.137,1.307,12.15,63.73,9.15,RWA,Rwanda,African Region,Low income,False,False,National Health Insurance,14.0
+32,2022,0.138,1.285,16.6,69.24,9.08,RWA,Rwanda,African Region,Low income,False,False,National Health Insurance,14.0
+32,2023,0.141,1.303,11.05,61.29,9.28,RWA,Rwanda,African Region,Low income,False,False,National Health Insurance,14.0
+32,2024,0.133,1.314,10.04,60.13,8.559999999999999,RWA,Rwanda,African Region,Low income,False,False,National Health Insurance,14.0
