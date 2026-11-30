@@ -8,13 +8,12 @@ import {
 import type { ReactNode } from 'react'
 import { Badge } from '@/components/ui/badge'
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
+import { MaterialsRequestBoard } from '@/components/overview/MaterialsRequestBoard'
 import { QuarterlyResourceOutlook } from '@/components/overview/QuarterlyResourceOutlook'
 import {
   calculateEnvironmentalScenario,
   getCountries,
-  getBacktestMetrics,
   getProcurementAnalysis,
-  INDICATOR_META,
   SUPPLY_CONFIG,
 } from '@/services/healthcapApi'
 import {
@@ -91,27 +90,6 @@ function PortfolioCard({
   )
 }
 
-function EvidenceMetric({
-  title,
-  value,
-  label,
-  detail,
-}: {
-  title: string
-  value: string
-  label: string
-  detail: string
-}) {
-  return (
-    <div className="min-w-0 rounded-lg border border-slate-200 bg-white p-3.5">
-      <p className="text-xs font-semibold text-slate-900">{title}</p>
-      <p className="mt-2 text-2xl font-semibold tabular-nums tracking-tight text-slate-900">{value}</p>
-      <p className="text-[11px] font-medium text-slate-700">{label}</p>
-      <p className="mt-1 text-[11px] leading-relaxed text-slate-600">{detail}</p>
-    </div>
-  )
-}
-
 export function ResourcePortfolioSection({
   selectedRegion,
 }: ResourcePortfolioSectionProps) {
@@ -121,13 +99,6 @@ export function ResourcePortfolioSection({
       ? { type: 'all' }
       : { type: 'region', region: selectedRegion }
   const procurement = getProcurementAnalysis(scope)
-  const backtestMetrics = getBacktestMetrics()
-  const averageAccuracyImprovement = (target: keyof typeof INDICATOR_META) => {
-    const targetMetrics = backtestMetrics.filter((metric) => metric.target === target)
-    if (targetMetrics.length === 0) return null
-    return targetMetrics.reduce((total, metric) => total + metric.improvement_pct, 0) /
-      targetMetrics.length
-  }
   const countries = getCountries(selectedRegion)
   const scenario = countries.reduce(
     (total, country) => {
@@ -165,40 +136,6 @@ export function ResourcePortfolioSection({
       </div>
 
       <QuarterlyResourceOutlook scope={scope} scopeLabel={scopeLabel} />
-
-      <div className="rounded-xl border border-slate-300 bg-slate-50 p-3.5 sm:p-4">
-        <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
-          <h3 className="text-sm font-semibold text-slate-900">
-            Evidence from the current prototype
-          </h3>
-          <Badge variant="neutral">Synthetic-data backtests</Badge>
-        </div>
-        <div className="grid gap-2.5 md:grid-cols-3">
-          <EvidenceMetric
-            title="Hospital forecast accuracy"
-            value={`${formatValue(averageAccuracyImprovement('elective_wait_weeks'), '%')}`}
-            label="Lower average error for elective waits"
-            detail={`Across 1-4 quarter forecasts, compared with a no-change baseline. ED access: ${formatValue(averageAccuracyImprovement('ed_4hr_pct'), '%')} lower error; ICU occupancy: ${formatValue(averageAccuracyImprovement('icu_occupancy_pct'), '%')}. Tested on synthetic 2024 data.`}
-          />
-          <EvidenceMetric
-            title="Supply-ordering backtest"
-            value={`${formatValue(procurement.naiveExcessPct, '%')} to ${formatValue(procurement.forecastExcessPct, '%')}`}
-            label="Rule-of-thumb to forecast-led excess, as share of modelled use"
-            detail={`Forecast-led ordering reduced modelled excess by ${procurement.excessCutPct}%. ${procurement.stockoutRegionsForecast} of ${procurement.totalRegions} regions had a modelled shortfall (${formatValue(procurement.shortfallPctOfUse, '%')} of use). Synthetic 2024 backtest, not observed inventory.`}
-          />
-          <EvidenceMetric
-            title="What this does not prove yet"
-            value="Pilot needed"
-            label="Operational outcomes have not been measured"
-            detail="Patient activity, real stockouts, expiry, and waste records are not in the dataset. A local pilot must compare these outcomes before and after decisions."
-          />
-        </div>
-        <p className="mt-3 text-[11px] leading-relaxed text-slate-600">
-          These backtests show how the models performed on synthetic historical data. They do
-          not show that using the recommendations has served more patients, prevented real
-          stockouts, or reduced actual waste.
-        </p>
-      </div>
 
       <div className="grid min-w-0 gap-4 lg:grid-cols-2">
         <PortfolioCard
@@ -253,6 +190,7 @@ export function ResourcePortfolioSection({
             Missing: product catalogues, usable stock, actual consumption, supplier
             lead times, lot/expiry details, and stockout duration.
           </p>
+          <MaterialsRequestBoard />
         </PortfolioCard>
 
         <PortfolioCard

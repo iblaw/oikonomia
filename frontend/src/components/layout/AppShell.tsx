@@ -1,7 +1,7 @@
 import { useEffect } from 'react'
 import type { ReactNode } from 'react'
 import { NavLink, useLocation } from 'react-router-dom'
-import { BookOpen, ClipboardList, Database, LayoutDashboard, ShieldAlert } from 'lucide-react'
+import { BookOpen, Database, LayoutDashboard, ShieldAlert } from 'lucide-react'
 import { cn } from '@/lib/utils'
 import { SUPPLY_CONFIG } from '@/services/healthcapApi'
 
@@ -135,23 +135,6 @@ export function AppShell({ children }: AppShellProps) {
             >
               <Database className="h-4 w-4 shrink-0" aria-hidden="true" />
               <span className="sr-only lg:not-sr-only">Data &amp; Integrations</span>
-            </NavLink>
-            <NavLink
-              to="/planning"
-              aria-label="Planning"
-              title="Planning"
-              className={({ isActive }) =>
-                cn(
-                  'inline-flex min-h-10 min-w-10 items-center justify-center gap-1.5 rounded-lg px-2 sm:px-3 lg:justify-start lg:px-3',
-                  'text-sm font-medium transition-colors',
-                  isActive
-                    ? 'mono-active bg-white text-black ring-1 ring-white'
-                    : 'text-slate-400 hover:bg-white/10 hover:text-white',
-                )
-              }
-            >
-              <ClipboardList className="h-4 w-4 shrink-0" aria-hidden="true" />
-              <span className="sr-only lg:not-sr-only">Planning</span>
             </NavLink>
             <NavLink
               to="/method"

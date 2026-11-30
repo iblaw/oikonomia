@@ -20,8 +20,7 @@ The deployed React frontend is available at
 | Area | What it currently provides |
 |---|---|
 | Overview | Forecast outlook, health-system findings, pandemic-phase comparisons, and WHO-region priority action plans |
-| Resource portfolio | Region-scoped Manpower, Materials, Money, Demand, and Impact measures, plus a quarterly hospital and modelled consumable outlook using the existing 2025 forecast |
-| Planning | Local demo decision records and a simulated, two-facility supply transfer workflow |
+| Resource portfolio | Region-scoped Manpower, Materials, Money, Demand, and Impact measures, a quarterly hospital and modelled consumable outlook, and a browser-local materials need / surplus board |
 | Detailed analysis | Country drill-downs for modeled supply needs, procurement, capacity, waste, and environmental scenarios |
 | Data & Integrations | API health check, API documentation link, and dataset upload to the API |
 | Method | Definitions, formulas, assumptions, validation notes, and limitations |
@@ -51,6 +50,8 @@ a later phase. Those capabilities are not all implemented in the current app.
 - The dataset has no item-level stock, actual procurement, patient activity,
   facility budgets, or patient insurance records. Derived supply needs and
   waste estimates cannot replace those operational records.
+- Materials need and surplus entries are stored only in the current browser.
+  They are not shared across facilities and do not trigger matching or stock movement.
 - Correlations are not causal evidence. Review safety, equity, data quality,
   and local context before acting on any finding.
 

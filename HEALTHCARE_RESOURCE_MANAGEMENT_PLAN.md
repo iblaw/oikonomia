@@ -4,7 +4,7 @@
 
 **Status: partner-aligned implementation roadmap.** The product direction and staged approach are agreed. Use-case-specific choices, live data integrations, and real resource movements still require their explicit phase gates and approvals. This roadmap does not authorize live resource allocation or patient-to-patient trading.
 
-**Implementation update:** the partner selected essential supply availability as the first primary outcome. The prototype maps current synthetic data into the five portfolio lenses and shows a quarterly hospital-pressure and modelled consumable-demand outlook from the existing 2024 history and 2025 forecast. This is not a current forecast and does not predict actual facility stock. The prototype also has a browser-local decision record plus simulated facility transfer flow. Approvals are role-labelled demonstration actions, not authentication. No real inventory is integrated, reserved, or moved, and no operational outcome is measured.
+**Implementation update:** the partner selected essential supply availability as the first primary outcome. The prototype maps current synthetic data into the five portfolio lenses and shows a quarterly hospital-pressure and modelled consumable-demand outlook from the existing 2024 history and 2025 forecast. This is not a current forecast and does not predict actual facility stock. The Materials portfolio includes a browser-local form for recording supply needs and surplus, but entries are not shared across facilities and do not trigger matching or stock movement. No real inventory is integrated and no operational outcome is measured.
 
 The proposed direction is to help health authorities plan, coordinate, and review healthcare resources so that health systems can:
 

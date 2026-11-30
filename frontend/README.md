@@ -11,9 +11,9 @@ or an estimate of actual facility stock. To regenerate the bundled CSV-derived
 portfolio snapshot, run `python scripts\export_resource_portfolio.py` from the
 repository root.
 
-The Planning page includes browser-local fictional decision and supply-transfer
-workflows. They do not authenticate approvers, connect to inventory systems, or
-reserve or move real stock.
+The Materials portfolio has a browser-local form for recording supply needs and
+surplus. Entries are not shared across facilities, connected to inventory, or
+used to match, reserve, or move stock.
 
 ## Local development
 
