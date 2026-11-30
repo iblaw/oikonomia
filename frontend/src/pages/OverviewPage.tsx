@@ -14,6 +14,29 @@ export function OverviewPage() {
 
   return (
     <div className="min-w-0 space-y-6 sm:space-y-8">
+      <section className="motion-reveal min-w-0 rounded-xl bg-white p-4 text-slate-900 sm:p-7">
+        <div className="flex items-start gap-3">
+          <span className="mt-0.5 inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-black text-white">
+            <ShieldCheck className="h-5 w-5" aria-hidden="true" />
+          </span>
+          <div className="space-y-2">
+            <p className="text-sm font-semibold">Recovery planning brief</p>
+            <h1 className="max-w-3xl text-2xl font-semibold tracking-tight sm:text-3xl">
+              Plan capacity around the care people need
+            </h1>
+            <p className="max-w-4xl text-sm leading-relaxed text-slate-700">
+              This prototype reviews health-system data from 2018 Q1 to 2024 Q4 and illustrates
+              forecasts through 2025 Q4. Use it to explore patient access, hospital capacity,
+              workforce, and essential supplies, then validate options with local teams.
+            </p>
+            <p className="max-w-4xl text-xs leading-relaxed text-slate-600">
+              {SUPPLY_CONFIG.SYNTHETIC_FOOTER} Forecasts and what-if scenarios support planning;
+              they are not guaranteed outcomes or automatic allocation instructions.
+            </p>
+          </div>
+        </div>
+      </section>
+
       {/* Global WHO Region Filter Bar */}
       <div className="motion-reveal sticky top-16 z-20 min-w-0 rounded-xl border border-slate-200/90 bg-white/95 p-3 shadow-xs backdrop-blur-sm sm:p-4">
         <div className="flex min-w-0 flex-col gap-2.5 lg:flex-row lg:items-center lg:justify-between">
@@ -90,29 +113,6 @@ export function OverviewPage() {
       </div>
 
       <ResourcePortfolioSection selectedRegion={selectedRegion} />
-
-      <section className="motion-reveal min-w-0 rounded-xl bg-white p-4 text-slate-900 sm:p-7">
-        <div className="flex items-start gap-3">
-          <span className="mt-0.5 inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-black text-white">
-            <ShieldCheck className="h-5 w-5" aria-hidden="true" />
-          </span>
-          <div className="space-y-2">
-            <p className="text-sm font-semibold">Recovery planning brief</p>
-            <h2 className="max-w-3xl text-2xl font-semibold tracking-tight sm:text-3xl">
-              Plan capacity around the care people need
-            </h2>
-            <p className="max-w-4xl text-sm leading-relaxed text-slate-700">
-              This prototype reviews health-system data from 2018 Q1 to 2024 Q4 and illustrates
-              forecasts through 2025 Q4. Use it to explore patient access, hospital capacity,
-              workforce, and essential supplies, then validate options with local teams.
-            </p>
-            <p className="max-w-4xl text-xs leading-relaxed text-slate-600">
-              {SUPPLY_CONFIG.SYNTHETIC_FOOTER} Forecasts and what-if scenarios support planning;
-              they are not guaranteed outcomes or automatic allocation instructions.
-            </p>
-          </div>
-        </div>
-      </section>
 
       <CapacityPanel
         scope={
