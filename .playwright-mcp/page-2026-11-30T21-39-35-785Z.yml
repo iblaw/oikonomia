@@ -1,0 +1,197 @@
+- generic [ref=f17e3]:
+  - banner [ref=f17e4]:
+    - generic [ref=f17e5]:
+      - link "Oikonomia" [ref=f17e6] [cursor=pointer]:
+        - /url: /
+      - navigation "Primary navigation" [ref=f17e12]:
+        - link "Overview" [ref=f17e13] [cursor=pointer]:
+          - /url: /
+        - link "Data & Integrations" [ref=f17e20] [cursor=pointer]:
+          - /url: /data
+        - link "Method" [ref=f17e26] [cursor=pointer]:
+          - /url: /method
+  - main [ref=f17e30]:
+    - generic [ref=f17e31]:
+      - generic [ref=f17e32]:
+        - generic [ref=f17e33]: How the prototype works
+        - heading "How to read the data, estimates, and scenarios" [level=1] [ref=f17e34]
+        - paragraph [ref=f17e35]: This page explains where the figures come from, how the prototype estimates future pressure and resource use, and what those estimates can and cannot tell you.
+        - paragraph [ref=f17e36]: The figures are simulated, not real health-system results. Historical examples run from 2018 Q1 through 2024 Q4. Forecast examples stop at 2025 Q4, so they are not current forecasts. Scenario results are estimates based on the assumptions listed below, not promises of savings or improved care.
+      - generic [ref=f17e37]:
+        - generic [ref=f17e38]:
+          - heading "1. What data is included" [level=3] [ref=f17e44]
+          - paragraph [ref=f17e45]: The bundled dataset covers 212 fictional health-system regions in 32 countries from 2018 Q1 to 2024 Q4. It has no missing values in the included tables. ICU means intensive care unit; ED means emergency department.
+        - generic [ref=f17e46]:
+          - generic [ref=f17e47]:
+            - generic [ref=f17e48]: How regional figures are combined
+            - paragraph [ref=f17e49]: A country figure combines its regions, giving more weight to regions with larger populations. The overall figure then averages the country figures, so each of the 32 countries counts equally.
+          - generic [ref=f17e50]:
+            - generic [ref=f17e51]: Time periods and country groups
+            - paragraph [ref=f17e52]: "Comparisons use four periods: before the pandemic (2018 Q1–2020 Q1), acute pandemic (2020 Q2–2021 Q3), recovery (2021 Q4–2022 Q4), and after the pandemic (2023 Q1–2024 Q4). The EU comparison includes 10 EU member countries; the UK is shown separately."
+      - generic [ref=f17e53]:
+        - heading "2. How to read the headline measures" [level=3] [ref=f17e58]
+        - region "Headline measures table" [ref=f17e60]:
+          - table [ref=f17e61]:
+            - rowgroup [ref=f17e62]:
+              - row [ref=f17e63]:
+                - columnheader "Measure" [ref=f17e64]
+                - columnheader "How it is calculated" [ref=f17e65]
+            - rowgroup [ref=f17e66]:
+              - row [ref=f17e67]:
+                - cell "Intensive-care occupancy change" [ref=f17e68]
+                - cell "Average ICU occupancy during the acute pandemic phase minus the pre-pandemic average." [ref=f17e69]
+              - row [ref=f17e70]:
+                - cell "Backlog rise" [ref=f17e71]
+                - cell "Average elective wait in 2021 minus the average in 2019." [ref=f17e72]
+              - row [ref=f17e73]:
+                - cell "Countries with a similar rise" [ref=f17e74]
+                - cell "Countries whose wait-time increase was within 3 weeks of the middle country’s increase." [ref=f17e75]
+              - row [ref=f17e76]:
+                - cell "Share of backlog recovered" [ref=f17e77]
+                - cell "The share of the increase from 2019 to the 2020–24 peak that had fallen by 2024." [ref=f17e78]
+              - row [ref=f17e79]:
+                - cell "Emergency-care access low point" [ref=f17e80]
+                - cell "The quarter with the lowest average share of emergency patients seen within 4 hours." [ref=f17e81]
+              - row [ref=f17e82]:
+                - cell "Respiratory return" [ref=f17e83]
+                - cell "The first quarter from 2021 Q4 onward when the measure returned to its pre-pandemic average or lower." [ref=f17e84]
+              - row [ref=f17e85]:
+                - cell "Vacancy vs. burnout" [ref=f17e86]
+                - cell "How strongly vacancies and burnout moved together across 1,484 region-survey records. This does not show that one caused the other." [ref=f17e87]
+              - row [ref=f17e88]:
+                - cell "Burnout change after 2022" [ref=f17e89]
+                - cell "The 2024 burnout score minus the 2022 score; a negative result means the score fell." [ref=f17e90]
+      - generic [ref=f17e91]:
+        - heading "3. How pressure and forecasts are estimated" [level=3] [ref=f17e98]
+        - generic [ref=f17e99]:
+          - generic [ref=f17e100]:
+            - generic [ref=f17e101]: Regional pressure groups
+            - paragraph [ref=f17e102]:
+              - text: "Each region is compared using five signals from 2024: ICU occupancy, emergency patients seen within 4 hours, elective waits, staff vacancies, and burnout. The signals are combined into a 0–100 pressure score, then regions with similar scores are grouped as"
+              - strong [ref=f17e103]: Resilient
+              - text: ","
+              - strong [ref=f17e104]: Stretched
+              - text: ", or"
+              - strong [ref=f17e105]: Under strain
+              - text: . These are broad comparison groups, not a clinical safety rating. The “main pressure” label identifies the signal furthest in the unfavourable direction.
+          - generic [ref=f17e106]:
+            - generic [ref=f17e107]: Quarterly hospital outlook
+            - paragraph [ref=f17e108]: The outlook estimates elective waiting time, emergency access, and ICU occupancy for each of the next four quarters. It uses recent levels and changes in these measures, together with historical and regional context. Models trained on data through 2023 Q4 were checked against 2024 results and compared with a simple “no change” estimate. The shaded 80% range is based on the size of earlier forecast errors; it shows uncertainty, not a guarantee. This check uses simulated data and does not show that acting on a forecast improves real-world care. The available forecast ends in 2025 Q4 and is not a forecast for today.
+          - generic [ref=f17e109]:
+            - generic [ref=f17e110]: Comparing resources and access
+            - paragraph [ref=f17e111]: A separate comparison looks at country averages for 2023–24. It considers resources (health spending per person, doctors, nurses, and beds per 1,000 people) alongside access measures (emergency care within 4 hours, elective waiting times, and readmissions). This is a relative comparison of the selected measures, not a ranking of overall health-system quality or proof that spending caused an outcome.
+          - generic [ref=f17e112]:
+            - generic [ref=f17e113]: What the data could not explain
+            - paragraph [ref=f17e114]: We tested whether spending, beds, length of stay, and workforce could explain differences in elective waiting times from 2022–24. When whole countries were left out of the test, the model did not predict well. The available data therefore cannot tell us which of these factors drove recovery, and we do not make cause-and-effect claims.
+      - generic [ref=f17e115]:
+        - generic [ref=f17e116]:
+          - heading "4. How supplies, capacity, waste, and carbon are estimated" [level=3] [ref=f17e120]
+          - paragraph [ref=f17e121]: The dataset does not contain actual supply orders, inventory, or waste records. These figures are estimates built from hospital bed use and the assumptions below.
+        - generic [ref=f17e122]:
+          - generic [ref=f17e123]:
+            - generic [ref=f17e124]:
+              - strong [ref=f17e125]: "Starting point:"
+              - text: we estimate the number of beds from beds per 1,000 people and population. We then estimate how many days general and intensive-care beds are occupied. For the annual footprint, this uses 365 days; the quarterly outlook uses 91.25 days per quarter.
+            - generic [ref=f17e126]:
+              - strong [ref=f17e127]: "Scenario controls:"
+              - text: you can change general-bed occupancy, the assumed reduction in average length of stay, and the readmission target. The estimate adds bed-days from shorter stays to bed-days from reducing readmissions that are above the target. It keeps the number of first admissions the same and converts freed bed-days into the equivalent number of beds available over a year.
+            - generic [ref=f17e128]:
+              - strong [ref=f17e129]: "When savings are shown:"
+              - text: estimated carbon and waste reductions assume that freed beds are not filled with other patients. If the beds are reused, the benefit is capacity to treat more people without building more beds, not a reduction in emissions or waste.
+            - generic [ref=f17e130]:
+              - strong [ref=f17e131]: "Quarterly supply outlook:"
+              - text: estimated use assumes 20 consumable units per bed-day and 85% occupancy for general beds. The ICU estimate uses the existing 2025 ICU forecast. Its range reflects uncertainty in that ICU forecast only; it does not account for changes in consumption, purchasing, or available stock.
+            - generic [ref=f17e132]:
+              - strong [ref=f17e133]: "Supply ordering comparison:"
+              - text: a 2024 modelled backtest on the synthetic data compares ordering 10% above the previous year’s simulated use with ordering from estimated 2024 use plus an extra buffer intended to cover roughly 95% of the modelled forecast error. Stock left over beyond a four-quarter shelf life is counted as waste in this model. These are not observed orders, stock levels, expiry, or stockouts.
+          - paragraph [ref=f17e134]: Carbon is reported as carbon dioxide equivalent (CO₂e), a common unit for comparing greenhouse gases. The table shows the per-bed-day values and other defaults used in the estimates. Where a published source is listed, the value is used as a planning assumption, not as a measurement from these fictional regions.
+          - region "Model assumptions table" [ref=f17e135]:
+            - table [ref=f17e136]:
+              - rowgroup [ref=f17e137]:
+                - row [ref=f17e138]:
+                  - columnheader "Factor / Assumption" [ref=f17e139]
+                  - columnheader "Default" [ref=f17e140]
+                  - columnheader "Source" [ref=f17e141]
+              - rowgroup [ref=f17e142]:
+                - row [ref=f17e143]:
+                  - cell "General bed occupancy" [ref=f17e144]
+                  - cell "85%" [ref=f17e145]
+                  - cell "Operational assumption" [ref=f17e146]
+                - row [ref=f17e147]:
+                  - cell "Average length-of-stay reduction" [ref=f17e148]
+                  - cell "0.5 days" [ref=f17e149]
+                  - cell "Scenario starting value" [ref=f17e150]
+                - row [ref=f17e151]:
+                  - cell "Readmission target within 30 days" [ref=f17e152]
+                  - cell "12.5%" [ref=f17e153]
+                  - cell "Scenario starting value" [ref=f17e154]
+                - row [ref=f17e155]:
+                  - cell "Share of beds used for intensive care" [ref=f17e156]
+                  - cell "4%" [ref=f17e157]
+                  - cell "Illustrative hospital share" [ref=f17e158]
+                - row [ref=f17e159]:
+                  - cell "CO₂e per inpatient bed-day" [ref=f17e160]
+                  - cell "37.9 kg" [ref=f17e161]
+                  - cell "UK acute trust, BMJ Innovations (2025)" [ref=f17e162]
+                - row [ref=f17e163]:
+                  - cell "CO₂e per ICU bed-day" [ref=f17e164]
+                  - cell "138.0 kg" [ref=f17e165]
+                  - cell "Prasad et al., Int J Life Cycle Assess (2021)" [ref=f17e166]
+                - row [ref=f17e167]:
+                  - cell "Waste per bed-day" [ref=f17e168]
+                  - cell "5.5 kg" [ref=f17e169]
+                  - cell "Prasad et al. (2021)" [ref=f17e170]
+                - row [ref=f17e171]:
+                  - cell "Single-use consumables per occupied bed-day" [ref=f17e172]
+                  - cell "20 units / bed-day" [ref=f17e173]
+                  - cell "Illustrative single-use basket" [ref=f17e174]
+      - generic [ref=f17e175]:
+        - generic [ref=f17e176]:
+          - heading "5. What each resource area can tell you" [level=3] [ref=f17e182]
+          - paragraph [ref=f17e183]: The Overview brings the available measures together, while distinguishing simulated figures, model estimates, and information the dataset does not contain.
+        - generic [ref=f17e184]:
+          - generic [ref=f17e185]:
+            - strong [ref=f17e186]: Manpower
+            - paragraph [ref=f17e187]: Doctor and nurse numbers, vacancies, burnout, and international recruitment are simulated annual measures. They do not show staff rosters, shift cover, specialties, or how many people are available to work.
+          - generic [ref=f17e188]:
+            - strong [ref=f17e189]: Materials
+            - paragraph [ref=f17e190]: Demand and procurement figures are modelled from bed use and assumed consumption. There are no item-level stock counts, purchase records, expiry records, or confirmed stockout events.
+          - generic [ref=f17e191]:
+            - strong [ref=f17e192]: Money
+            - paragraph [ref=f17e193]: Simulated annual health spending per person and country income and health-system categories provide background only. Facility budgets, insurance cover, and patient costs are not included.
+          - generic [ref=f17e194]:
+            - strong [ref=f17e195]: Demand and health need
+            - paragraph [ref=f17e196]: Disease measures are simulated and do not all use the same definition. Recorded rates also depend on testing and reporting. Cardiovascular and cancer rates are not adjusted to account for differences in age; the diabetes rate is adjusted for age.
+          - generic [ref=f17e197]:
+            - strong [ref=f17e198]: Impact and recovery
+            - paragraph [ref=f17e199]: Emergency access, waiting times, readmissions, and mortality are simulated measures. Changes in available capacity, carbon, and waste are scenario estimates. The dataset does not measure patient volumes treated, actual waste, or real supply availability, so the prototype cannot confirm that more patients were served or waste was reduced.
+      - generic [ref=f17e200]:
+        - generic [ref=f17e201]:
+          - heading "Materials request and surplus board" [level=3] [ref=f17e205]
+          - paragraph [ref=f17e206]: The buttons in the Materials portfolio open forms to record a supply need or surplus.
+        - list [ref=f17e208]:
+          - listitem [ref=f17e209]: Entries are saved in this browser only. They are not sent to a server or shared with other users or facilities.
+          - listitem [ref=f17e210]: The board does not check stock, assess whether a supply is suitable, connect a request to an offer, or arrange a transfer.
+          - listitem [ref=f17e211]: No supplies are reserved or moved. Do not enter information that could identify a patient.
+      - generic [ref=f17e212]:
+        - heading "6. Important limitations" [level=3] [ref=f17e217]
+        - list [ref=f17e219]:
+          - listitem [ref=f17e220]:
+            - strong [ref=f17e221]: "Simulated information:"
+            - text: performance, workforce, spending, and regional records are created for the 10Alytics 2026 hackathon; they do not describe real countries or hospitals.
+          - listitem [ref=f17e222]:
+            - strong [ref=f17e223]: "Not proof of cause:"
+            - text: two measures moving together does not prove that one caused the other. The prototype cannot show that a planning choice will improve care.
+          - listitem [ref=f17e224]:
+            - strong [ref=f17e225]: "Disease reporting:"
+            - text: recorded rates depend on access to diagnosis and reporting, as well as underlying health needs. Cardiovascular and cancer rates are not age-adjusted; diabetes prevalence is.
+          - listitem [ref=f17e226]:
+            - strong [ref=f17e227]: "Estimates are not observations:"
+            - text: supply use, capacity, waste, and carbon results depend on the assumptions shown here. They are not measured stock, savings, or environmental outcomes.
+          - listitem [ref=f17e228]:
+            - strong [ref=f17e229]: "Use local review:"
+            - text: check data quality, safety, fairness, and local conditions with the people responsible before using any estimate in a real decision.
+  - contentinfo [ref=f17e230]:
+    - generic [ref=f17e231]:
+      - generic [ref=f17e232]: "Synthetic data: simulated for the 10Alytics 2026 hackathon, not real performance."
+      - generic [ref=f17e236]: 212 regions · 32 countries · 2018–2024 actuals + 2025 forecast

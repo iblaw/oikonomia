@@ -1,0 +1,272 @@
+- generic [ref=f8e3]:
+  - banner [ref=f8e4]:
+    - generic [ref=f8e5]:
+      - link "Oikonomia" [ref=f8e6] [cursor=pointer]:
+        - /url: /
+      - navigation "Primary navigation" [ref=f8e12]:
+        - link "Overview" [ref=f8e13] [cursor=pointer]:
+          - /url: /
+        - link "Data & Integrations" [ref=f8e20] [cursor=pointer]:
+          - /url: /data
+        - link "Planning" [ref=f8e26] [cursor=pointer]:
+          - /url: /planning
+        - link "Method" [ref=f8e31] [cursor=pointer]:
+          - /url: /method
+  - main [ref=f8e35]:
+    - generic [ref=f8e36]:
+      - generic [ref=f8e44]:
+        - generic [ref=f8e45]: Planning and coordination demo
+        - heading "Plan for essential supply availability" [level=1] [ref=f8e46]
+        - paragraph [ref=f8e47]: Capture a proposed action for human review, then walk through a fictional facility-to-facility transfer with two-sided approval and receipt checks.
+      - generic [ref=f8e52]:
+        - paragraph [ref=f8e53]: Simulation only. No real stock is reserved or moved.
+        - paragraph [ref=f8e54]: Facilities, items, quantities, users, approvals, and ledger entries are fictional browser-local demo data. Role labels do not authenticate a user. This tool is not connected to inventory systems and cannot determine clinical eligibility. Patient donations and resale are out of scope.
+      - generic [ref=f8e55]:
+        - link "Planning cycle" [ref=f8e56] [cursor=pointer]:
+          - /url: "#planning-cycle"
+        - link "Transfer simulation" [ref=f8e57] [cursor=pointer]:
+          - /url: "#transfer-simulation"
+      - generic [ref=f8e58]:
+        - generic [ref=f8e59]:
+          - heading "Planning cycle" [level=2] [ref=f8e60]
+          - paragraph [ref=f8e61]: Record the baseline, target, evidence, safeguards, owner, and review date before requesting a simulated decision.
+        - generic [ref=f8e62]:
+          - generic [ref=f8e63]:
+            - heading "Create a planning record" [level=3] [ref=f8e64]
+            - paragraph [ref=f8e65]: The selected primary outcome is fixed to essential supply availability. Enter local measures only if you have them; synthetic or missing evidence must remain labelled.
+          - generic [ref=f8e67]:
+            - generic [ref=f8e68]:
+              - generic [ref=f8e69]:
+                - text: Plan title
+                - textbox "Plan title" [ref=f8e70]
+              - generic [ref=f8e71]:
+                - text: Geography or service
+                - textbox "Geography or service" [ref=f8e72]: Fictional demo network
+              - generic [ref=f8e73]:
+                - text: Baseline
+                - textbox "Baseline" [ref=f8e74]
+                - paragraph [ref=f8e75]: Use a real operational measure only if its source and period are known. Otherwise state that it is not established.
+              - generic [ref=f8e76]:
+                - text: Baseline source and period
+                - textbox "Baseline source and period" [ref=f8e77]: No operational data in bundled demo
+              - generic [ref=f8e78]:
+                - text: Target
+                - textbox "Target" [ref=f8e79]
+              - generic [ref=f8e80]:
+                - text: Target source or approval basis
+                - textbox "Target source or approval basis" [ref=f8e81]
+              - generic [ref=f8e82]:
+                - text: Planning horizon
+                - combobox "Planning horizon" [ref=f8e83]:
+                  - option "4 weeks"
+                  - option "8 weeks"
+                  - option "12 weeks" [selected]
+                  - option "6 months"
+              - generic [ref=f8e84]:
+                - text: Review date
+                - textbox "Review date" [ref=f8e85]
+            - generic [ref=f8e86]:
+              - text: Proposed action
+              - textbox "Proposed action" [ref=f8e87]
+            - generic [ref=f8e88]:
+              - generic [ref=f8e89]:
+                - text: Safety, quality, and equity safeguards
+                - textbox "Safety, quality, and equity safeguards" [ref=f8e90]
+              - generic [ref=f8e91]:
+                - text: Accountable owner
+                - textbox "Accountable owner" [ref=f8e92]
+            - button "Save draft" [ref=f8e93]
+        - generic [ref=f8e95]:
+          - generic [ref=f8e97]:
+            - generic [ref=f8e98]:
+              - heading "Protect essential supply availability" [level=3] [ref=f8e99]
+              - paragraph [ref=f8e100]: Keep essential supplies available · Fictional demo network · Review by 2027-02-28
+            - generic [ref=f8e101]: Draft
+          - generic [ref=f8e102]:
+            - generic [ref=f8e103]:
+              - generic [ref=f8e104]:
+                - paragraph [ref=f8e105]: Baseline
+                - paragraph [ref=f8e106]: Not established. The bundled dataset has no item-level stock records.
+                - paragraph [ref=f8e107]: No operational baseline available in this demo
+              - generic [ref=f8e108]:
+                - paragraph [ref=f8e109]: Target
+                - paragraph [ref=f8e110]: Set a locally approved service level after reviewing item-level data.
+                - paragraph [ref=f8e111]: To be agreed with participating materials and pharmacy leads
+              - generic [ref=f8e112]:
+                - paragraph [ref=f8e113]: Proposed action
+                - paragraph [ref=f8e114]: Test a supervised, simulated transfer workflow for eligible sealed supplies.
+                - paragraph [ref=f8e115]: "Horizon: 12 weeks"
+              - generic [ref=f8e116]:
+                - paragraph [ref=f8e117]: Safeguards and owner
+                - paragraph [ref=f8e118]: Confirm eligibility, usable condition, expiry, storage, and local approval before any real transfer.
+                - paragraph [ref=f8e119]: Materials planning lead (simulated role)
+            - status [ref=f8e120]: No approval has been recorded. All values and roles in this example are fictional.
+            - generic [ref=f8e121]:
+              - heading "Decision history" [level=4] [ref=f8e122]
+              - list [ref=f8e123]:
+                - listitem [ref=f8e124]:
+                  - text: Draft created by Materials planning lead (simulated role). Seed example for demonstrating an accountable planning cycle.
+                  - time [ref=f8e125]: 11/30/2026, 1:00:00 AM
+            - button "Submit for review" [ref=f8e127]
+      - generic [ref=f8e128]:
+        - generic [ref=f8e129]:
+          - heading "Materials transfer simulation" [level=2] [ref=f8e130]
+          - paragraph [ref=f8e131]: Test shortage requests, surplus offers, exact item matching, dual approval, dispatch, receipt, and a fictional inventory ledger.
+        - generic [ref=f8e132]:
+          - generic [ref=f8e133]:
+            - generic [ref=f8e134]:
+              - heading "Record a shortage request" [level=3] [ref=f8e141]
+              - paragraph [ref=f8e142]: Fictional items only. State the service impact and required-by date.
+            - generic [ref=f8e144]:
+              - generic [ref=f8e145]:
+                - text: Demonstration item
+                - combobox "Demonstration item" [ref=f8e146]:
+                  - option "Nitrile examination gloves, medium" [selected]
+                  - option "Sterile dressing packs"
+              - generic [ref=f8e147]:
+                - generic [ref=f8e148]:
+                  - text: Receiving facility
+                  - textbox "Receiving facility" [ref=f8e149]
+                - generic [ref=f8e150]:
+                  - text: Quantity (sealed boxes)
+                  - spinbutton "Quantity (sealed boxes)" [ref=f8e151]: "1"
+              - generic [ref=f8e152]:
+                - text: Required by
+                - textbox "Required by" [ref=f8e153]
+              - generic [ref=f8e154]:
+                - text: Service impact
+                - textbox "Service impact" [ref=f8e155]
+              - button "Add demo request" [ref=f8e156]
+          - generic [ref=f8e157]:
+            - generic [ref=f8e158]:
+              - heading "List a surplus offer" [level=3] [ref=f8e162]
+              - paragraph [ref=f8e163]: Offer details are not proof of clinical or regulatory eligibility.
+            - generic [ref=f8e165]:
+              - generic [ref=f8e166]:
+                - text: Demonstration item
+                - combobox "Demonstration item" [ref=f8e167]:
+                  - option "Nitrile examination gloves, medium" [selected]
+                  - option "Sterile dressing packs"
+              - generic [ref=f8e168]:
+                - generic [ref=f8e169]:
+                  - text: Sending facility
+                  - textbox "Sending facility" [ref=f8e170]
+                - generic [ref=f8e171]:
+                  - text: Available quantity (sealed boxes)
+                  - spinbutton "Available quantity (sealed boxes)" [ref=f8e172]: "1"
+                - generic [ref=f8e173]:
+                  - text: Lot or batch
+                  - textbox "Lot or batch" [ref=f8e174]
+                - generic [ref=f8e175]:
+                  - text: Expiry date
+                  - textbox "Expiry date" [ref=f8e176]
+              - generic [ref=f8e177]:
+                - text: Storage conditions
+                - textbox "Storage conditions" [ref=f8e178]
+              - generic [ref=f8e179]:
+                - generic [ref=f8e180]:
+                  - checkbox "Packaging is sealed" [checked] [ref=f8e181]
+                  - generic [ref=f8e182]: Packaging is sealed
+                - generic [ref=f8e183]:
+                  - checkbox "Marked eligible under fictional local demo policy" [ref=f8e184]
+                  - generic [ref=f8e185]: Marked eligible under fictional local demo policy
+              - button "Add demo offer" [ref=f8e186]
+        - generic [ref=f8e187]:
+          - generic [ref=f8e188]:
+            - heading "Requests and compatibility review" [level=3] [ref=f8e189]
+            - paragraph [ref=f8e190]: The demo checks exact catalogue item and unit, quantity, lot, expiry, storage, sealed packaging, and a fictional eligibility flag. It cannot assess clinical suitability.
+          - generic [ref=f8e191]:
+            - generic [ref=f8e192]:
+              - generic [ref=f8e193]:
+                - generic [ref=f8e194]:
+                  - heading "Nitrile examination gloves, medium" [level=3] [ref=f8e195]
+                  - paragraph [ref=f8e196]: Northside Community Clinic needs 24 sealed boxes by 2026-12-20
+                  - paragraph [ref=f8e197]: Illustrative risk to routine outpatient appointments.
+                - generic [ref=f8e198]: Open
+              - generic [ref=f8e199]:
+                - generic [ref=f8e200]:
+                  - generic [ref=f8e201]:
+                    - paragraph [ref=f8e202]: Central Supply Unit
+                    - paragraph [ref=f8e203]: 40 available · lot DEMO-GM-014 · expires 2027-06-30
+                    - paragraph [ref=f8e204]: Exact item and unit match. A human eligibility review is still required.
+                  - button "Propose for dual approval" [ref=f8e205]
+                - generic [ref=f8e207]:
+                  - paragraph [ref=f8e208]: Lakeside General Hospital
+                  - paragraph [ref=f8e209]: 30 available · lot DEMO-DS-008 · expires 2027-09-30
+                  - paragraph [ref=f8e210]: Item and unit do not match exactly.
+                - generic [ref=f8e212]:
+                  - paragraph [ref=f8e213]: East District Clinic
+                  - paragraph [ref=f8e214]: 12 available · lot missing · expires 2027-08-31
+                  - paragraph [ref=f8e215]: The listed available quantity is below the request.
+            - generic [ref=f8e216]:
+              - generic [ref=f8e217]:
+                - generic [ref=f8e218]:
+                  - heading "Sterile dressing packs" [level=3] [ref=f8e219]
+                  - paragraph [ref=f8e220]: Riverside District Hospital needs 18 sealed packs by 2027-01-15
+                  - paragraph [ref=f8e221]: Illustrative risk to scheduled wound-care services.
+                - generic [ref=f8e222]: Open
+              - generic [ref=f8e223]:
+                - generic [ref=f8e225]:
+                  - paragraph [ref=f8e226]: Central Supply Unit
+                  - paragraph [ref=f8e227]: 40 available · lot DEMO-GM-014 · expires 2027-06-30
+                  - paragraph [ref=f8e228]: Item and unit do not match exactly.
+                - generic [ref=f8e229]:
+                  - generic [ref=f8e230]:
+                    - paragraph [ref=f8e231]: Lakeside General Hospital
+                    - paragraph [ref=f8e232]: 30 available · lot DEMO-DS-008 · expires 2027-09-30
+                    - paragraph [ref=f8e233]: Exact item and unit match. A human eligibility review is still required.
+                  - button "Propose for dual approval" [ref=f8e234]
+                - generic [ref=f8e236]:
+                  - paragraph [ref=f8e237]: East District Clinic
+                  - paragraph [ref=f8e238]: 12 available · lot missing · expires 2027-08-31
+                  - paragraph [ref=f8e239]: Item and unit do not match exactly.
+        - generic [ref=f8e240]:
+          - generic [ref=f8e241]:
+            - heading "Approval, dispatch, and receipt" [level=3] [ref=f8e248]
+            - paragraph [ref=f8e249]: Both facility leads must approve before dispatch. The receiving lead records condition and accepted quantity. Every step updates only the fictional browser-local ledger.
+          - paragraph [ref=f8e251]: No transfer has been proposed. Use an eligible offer above to start the simulated workflow.
+        - generic [ref=f8e252]:
+          - generic [ref=f8e253]:
+            - heading "Fictional inventory ledger" [level=3] [ref=f8e254]
+            - paragraph [ref=f8e255]: Dispatch reduces the sending facility quantity. Accepted receipt adds stock to the receiver; declined or unaccepted quantities return to the sender.
+          - region "Fictional inventory ledger" [ref=f8e257]:
+            - table [ref=f8e258]:
+              - rowgroup [ref=f8e259]:
+                - row [ref=f8e260]:
+                  - columnheader "Facility" [ref=f8e261]
+                  - columnheader "Item" [ref=f8e262]
+                  - columnheader "Available in demo" [ref=f8e263]
+                  - columnheader "Status" [ref=f8e264]
+              - rowgroup [ref=f8e265]:
+                - row [ref=f8e266]:
+                  - cell "Northside Community Clinic" [ref=f8e267]
+                  - cell "Nitrile examination gloves, medium" [ref=f8e268]
+                  - cell "0 sealed boxes" [ref=f8e269]
+                  - cell "Fictional ledger only" [ref=f8e270]
+                - row [ref=f8e271]:
+                  - cell "Central Supply Unit" [ref=f8e272]
+                  - cell "Nitrile examination gloves, medium" [ref=f8e273]
+                  - cell "40 sealed boxes" [ref=f8e274]
+                  - cell "Fictional ledger only" [ref=f8e275]
+                - row [ref=f8e276]:
+                  - cell "East District Clinic" [ref=f8e277]
+                  - cell "Nitrile examination gloves, medium" [ref=f8e278]
+                  - cell "12 sealed boxes" [ref=f8e279]
+                  - cell "Fictional ledger only" [ref=f8e280]
+                - row [ref=f8e281]:
+                  - cell "Riverside District Hospital" [ref=f8e282]
+                  - cell "Sterile dressing packs" [ref=f8e283]
+                  - cell "0 sealed packs" [ref=f8e284]
+                  - cell "Fictional ledger only" [ref=f8e285]
+                - row [ref=f8e286]:
+                  - cell "Lakeside General Hospital" [ref=f8e287]
+                  - cell "Sterile dressing packs" [ref=f8e288]
+                  - cell "30 sealed packs" [ref=f8e289]
+                  - cell "Fictional ledger only" [ref=f8e290]
+      - generic [ref=f8e291]:
+        - paragraph [ref=f8e292]: Demo records are saved only in this browser. Reset clears these local records and restores the fictional example.
+        - button "Reset demo" [ref=f8e293]
+  - contentinfo [ref=f8e297]:
+    - generic [ref=f8e298]:
+      - generic [ref=f8e299]: "Synthetic data: simulated for the 10Alytics 2026 hackathon, not real performance."
+      - generic [ref=f8e303]: 212 regions · 32 countries · 2018–2024 actuals + 2025 forecast

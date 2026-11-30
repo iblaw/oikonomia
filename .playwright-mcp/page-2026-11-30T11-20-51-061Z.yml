@@ -1,0 +1,169 @@
+- generic [ref=f1e3]:
+  - banner [ref=f1e4]:
+    - generic [ref=f1e5]:
+      - link "Oikonomia" [ref=f1e6] [cursor=pointer]:
+        - /url: /
+      - navigation "Primary navigation" [ref=f1e12]:
+        - link "Overview" [ref=f1e13] [cursor=pointer]:
+          - /url: /
+        - link "Method" [ref=f1e20] [cursor=pointer]:
+          - /url: /method
+        - link "Data & Integrations" [ref=f1e24] [cursor=pointer]:
+          - /url: /data
+  - main [ref=f1e30]:
+    - generic [ref=f1e31]:
+      - generic [ref=f1e32]:
+        - generic [ref=f1e33]: Methodology & Assumptions
+        - heading "Method Notes, Formulas & Caveats" [level=1] [ref=f1e34]
+        - paragraph [ref=f1e35]: Transparent documentation of how Oikonomia aggregates regional records, scores capacity strain, generates 4-quarter forecasts, and models supply wastage and environmental impact.
+        - paragraph [ref=f1e36]: This prototype uses simulated data from 2018 Q1 to 2024 Q4. Its forecast examples cover 2025 Q1 to 2025 Q4, so they demonstrate the approach rather than current 2026 conditions. Scenario results are estimates based on the assumptions shown below.
+      - generic [ref=f1e37]:
+        - generic [ref=f1e38]:
+          - heading "1. Data Scope & Aggregation" [level=3] [ref=f1e44]
+          - paragraph [ref=f1e45]: Five-table star schema (country, date, health_system, health_performance, workforce) covering 212 fictional regions across 32 countries from 2018 Q1 to 2024 Q4 with zero missing values.
+        - generic [ref=f1e46]:
+          - generic [ref=f1e47]:
+            - generic [ref=f1e48]: Country & Overall Weighting
+            - paragraph [ref=f1e49]:
+              - strong [ref=f1e50]: Country value
+              - text: "= population-weighted mean of its regions (weight:"
+              - code [ref=f1e51]: population_thousands
+              - text: ).
+              - strong [ref=f1e52]: Overall value
+              - text: = simple mean across the 32 countries so each country counts once.
+          - generic [ref=f1e53]:
+            - generic [ref=f1e54]: Pandemic Phases & Groups
+            - paragraph [ref=f1e55]:
+              - strong [ref=f1e56]: "Pre-Pandemic:"
+              - text: 2018 Q1–2020 Q1 ·
+              - strong [ref=f1e57]: "Acute:"
+              - text: 2020 Q2–2021 Q3 ·
+              - strong [ref=f1e58]: "Recovery:"
+              - text: 2021 Q4–2022 Q4 ·
+              - strong [ref=f1e59]: "Post-Pandemic:"
+              - text: 2023 Q1–2024 Q4. EU comparison covers the 10 EU member countries (the UK is compared separately).
+      - generic [ref=f1e60]:
+        - heading "2. Headline Measures" [level=3] [ref=f1e65]
+        - table [ref=f1e68]:
+          - rowgroup [ref=f1e69]:
+            - row [ref=f1e70]:
+              - columnheader "Measure" [ref=f1e71]
+              - columnheader "Formula" [ref=f1e72]
+          - rowgroup [ref=f1e73]:
+            - row [ref=f1e74]:
+              - cell "ICU shock" [ref=f1e75]
+              - cell "mean ICU occupancy in the Acute phase − mean in the Pre-Pandemic phase" [ref=f1e76]
+            - row [ref=f1e77]:
+              - cell "Backlog rise" [ref=f1e78]
+              - cell "mean elective wait 2021 − mean 2019 (calendar years)" [ref=f1e79]
+            - row [ref=f1e80]:
+              - cell "\"Similar rise\"" [ref=f1e81]
+              - cell "country rise within ±3 weeks of the median rise" [ref=f1e82]
+            - row [ref=f1e83]:
+              - cell "Share of backlog reversed" [ref=f1e84]
+              - cell "(peak annual wait 2020–24 − 2024 wait) / (peak − 2019 wait)" [ref=f1e85]
+            - row [ref=f1e86]:
+              - cell "ED low point" [ref=f1e87]
+              - cell "quarter with the lowest all-country mean of ed_4hr_pct" [ref=f1e88]
+            - row [ref=f1e89]:
+              - cell "Respiratory return" [ref=f1e90]
+              - cell "first quarter from 2021 Q4 at or below the Pre-Pandemic mean" [ref=f1e91]
+            - row [ref=f1e92]:
+              - cell "Vacancy vs. burnout" [ref=f1e93]
+              - cell "Pearson r across all 1,484 region-survey years" [ref=f1e94]
+            - row [ref=f1e95]:
+              - cell "Burnout change after 2022" [ref=f1e96]
+              - cell "burnout 2024 − burnout 2022" [ref=f1e97]
+      - generic [ref=f1e98]:
+        - heading "3. Models & Evaluation" [level=3] [ref=f1e105]
+        - generic [ref=f1e106]:
+          - generic [ref=f1e107]:
+            - generic [ref=f1e108]: Strain Score (Early Warning)
+            - paragraph [ref=f1e109]:
+              - text: For 2024, each region gets a z-score across ICU occupancy, ED 4-hour % (reversed), elective wait, vacancy rate, and burnout. The mean z-score is rescaled 0–100, and K-means (k = 3) assigns regions into
+              - strong [ref=f1e110]: Resilient
+              - text: ","
+              - strong [ref=f1e111]: Stretched
+              - text: ", and"
+              - strong [ref=f1e112]: Under strain
+              - text: . The main driver is the indicator with the largest z-score.
+          - generic [ref=f1e113]:
+            - generic [ref=f1e114]: Direct Multi-Horizon Forecasts
+            - paragraph [ref=f1e115]:
+              - text: One global
+              - code [ref=f1e116]: HistGradientBoostingRegressor
+              - text: per target (elective wait, ED 4-hr %, ICU occupancy) and horizon (1–4 quarters) predicts change from quarter
+              - emphasis [ref=f1e117]: t
+              - text: . Backtested on 2024 Q1–Q4 (trained to 2023 Q4) against naive persistence; 80% intervals equal forecast ± 1.2816 × backtest residual SD.
+            - paragraph [ref=f1e118]: "In plain language: the chart estimates each measure for up to four quarters ahead. The shaded interval shows a range based on past errors, not a guarantee that the result will fall inside it."
+          - generic [ref=f1e119]:
+            - generic [ref=f1e120]: Resource Efficiency (DEA)
+            - paragraph [ref=f1e121]: "Input-oriented Data Envelopment Analysis with variable returns to scale (BCC) on 2023–24 country means. Inputs: spend per person, doctors, nurses, and beds per 1,000. Outputs: ED 4-hour %, 100 / elective wait, and 100 − readmission %."
+          - generic [ref=f1e122]:
+            - generic [ref=f1e123]: Drivers Test (Null Result)
+            - paragraph [ref=f1e124]: Gradient-boosting models predicting 2022–24 elective waits from spend, beds, length of stay, and workforce under country-held-out GroupKFold validation yielded mean R² < 0. Because structural resourcing does not predict country recovery here, no causal driver claims are made.
+      - generic [ref=f1e125]:
+        - generic [ref=f1e126]:
+          - heading "4. Supplies, Waste & Carbon Modeling" [level=3] [ref=f1e130]
+          - paragraph [ref=f1e131]: Because the dataset contains no direct supply or procurement records, consumables, clinical waste, and carbon footprint are modeled from projected inpatient and ICU bed-days.
+        - generic [ref=f1e132]:
+          - generic [ref=f1e133]:
+            - generic [ref=f1e134]:
+              - strong [ref=f1e135]: "Activity equations:"
+              - text: beds = beds_per_1000 × population (thousands) · general bed-days = beds × (1 − ICU share) × 91.25 × general occupancy · ICU bed-days = beds × ICU share × 91.25 × ICU occupancy.
+            - generic [ref=f1e136]:
+              - strong [ref=f1e137]: "Capacity scenario:"
+              - text: freed bed-days = bed-days × (LOS cut / current LOS + max(readmission − target, 0) / 100), holding first admissions fixed; equivalent beds = freed bed-days / (365 × occupancy).
+            - generic [ref=f1e138]:
+              - strong [ref=f1e139]: "Procurement backtest (2024):"
+              - text: Rule of thumb orders 2023 use + 10%; Forecast-led orders forecast 2024 use + z(95%) × forecast error SD. Stock exceeding 4-quarter shelf life is treated as expired waste.
+          - table [ref=f1e141]:
+            - rowgroup [ref=f1e142]:
+              - row [ref=f1e143]:
+                - columnheader "Factor / Assumption" [ref=f1e144]
+                - columnheader "Default" [ref=f1e145]
+                - columnheader "Source" [ref=f1e146]
+            - rowgroup [ref=f1e147]:
+              - row [ref=f1e148]:
+                - cell "General bed occupancy" [ref=f1e149]
+                - cell "85%" [ref=f1e150]
+                - cell "Operational assumption" [ref=f1e151]
+              - row [ref=f1e152]:
+                - cell "ICU share of hospital beds" [ref=f1e153]
+                - cell "4%" [ref=f1e154]
+                - cell "Illustrative hospital share" [ref=f1e155]
+              - row [ref=f1e156]:
+                - cell "CO₂e per inpatient bed-day" [ref=f1e157]
+                - cell "37.9 kg" [ref=f1e158]
+                - cell "UK acute trust, BMJ Innovations (2025)" [ref=f1e159]
+              - row [ref=f1e160]:
+                - cell "CO₂e per ICU bed-day" [ref=f1e161]
+                - cell "138.0 kg" [ref=f1e162]
+                - cell "Prasad et al., Int J Life Cycle Assess (2021)" [ref=f1e163]
+              - row [ref=f1e164]:
+                - cell "Waste per bed-day" [ref=f1e165]
+                - cell "5.5 kg" [ref=f1e166]
+                - cell "Prasad et al. (2021)" [ref=f1e167]
+              - row [ref=f1e168]:
+                - cell "Consumables basket" [ref=f1e169]
+                - cell "20 units / bed-day" [ref=f1e170]
+                - cell "Illustrative single-use basket" [ref=f1e171]
+      - generic [ref=f1e172]:
+        - heading "5. Limitations & Caveats" [level=3] [ref=f1e177]
+        - list [ref=f1e179]:
+          - listitem [ref=f1e180]:
+            - strong [ref=f1e181]: "Synthetic data:"
+            - text: all patterns reflect the hackathon simulation, not real-world country or hospital performance.
+          - listitem [ref=f1e182]:
+            - strong [ref=f1e183]: "Association vs. causation:"
+            - text: observed correlations (such as vacancy vs. burnout r = 0.58) do not establish causal mechanisms.
+          - listitem [ref=f1e184]:
+            - strong [ref=f1e185]: "Crude disease rates:"
+            - text: cardiovascular and cancer rates are not age-standardised (diabetes prevalence is the exception), and recorded incidence depends on diagnostic and registry capacity.
+          - listitem [ref=f1e186]:
+            - strong [ref=f1e187]: "Modeled supply & carbon estimates:"
+            - text: consumable volumes, waste, and CO₂e totals depend directly on the stated per-bed-day assumptions.
+  - contentinfo [ref=f1e188]:
+    - generic [ref=f1e189]:
+      - generic [ref=f1e190]: "Synthetic data: simulated for the 10Alytics 2026 hackathon, not real performance."
+      - generic [ref=f1e194]: 212 regions · 32 countries · 2018–2024 actuals + 2025 forecast

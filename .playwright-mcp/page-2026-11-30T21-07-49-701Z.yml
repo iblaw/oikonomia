@@ -1,0 +1,1039 @@
+- generic [active] [ref=f10e1]:
+  - generic [ref=f10e3]:
+    - banner [ref=f10e4]:
+      - generic [ref=f10e5]:
+        - link "Oikonomia" [ref=f10e6] [cursor=pointer]:
+          - /url: /
+        - navigation "Primary navigation" [ref=f10e12]:
+          - link "Overview" [ref=f10e13] [cursor=pointer]:
+            - /url: /
+          - link "Data & Integrations" [ref=f10e20] [cursor=pointer]:
+            - /url: /data
+          - link "Planning" [ref=f10e26] [cursor=pointer]:
+            - /url: /planning
+          - link "Method" [ref=f10e31] [cursor=pointer]:
+            - /url: /method
+    - main [ref=f10e35]:
+      - generic [ref=f10e36]:
+        - generic [ref=f10e38]:
+          - generic [ref=f10e45]:
+            - strong [ref=f10e46]: "View by WHO Region:"
+            - text: Select a region to update the resource portfolio, findings, detailed charts, and action priorities.
+          - group "Filter by WHO region" [ref=f10e47]:
+            - button "Global" [pressed] [ref=f10e48]
+            - button "Europe" [ref=f10e49]
+            - button "Americas" [ref=f10e50]
+            - button "Africa" [ref=f10e51]
+            - button "Western Pacific" [ref=f10e52]
+            - button "South-East Asia" [ref=f10e53]
+            - button "Eastern Mediterranean" [ref=f10e54]
+        - generic [ref=f10e55]:
+          - generic [ref=f10e56]:
+            - heading "Resource portfolio" [level=1] [ref=f10e57]
+            - paragraph [ref=f10e58]: Review manpower, materials, money, and health need together for Global. Figures are synthetic planning examples, not current operational data.
+          - generic [ref=f10e59]:
+            - generic [ref=f10e60]:
+              - generic [ref=f10e61]:
+                - heading "Quarterly resource outlook" [level=3] [ref=f10e62]
+                - generic [ref=f10e63]: Existing 2025 forecast
+              - paragraph [ref=f10e64]: "Global: hospital pressure and estimated consumable demand by quarter. Staffing, spending, disease measures, and real stock are not forecast here."
+            - generic [ref=f10e65]:
+              - generic [ref=f10e66]:
+                - paragraph [ref=f10e67]: The 2025 projection was built from synthetic data through 2024. It is an example of quarterly planning, not a current forecast.
+                - paragraph [ref=f10e68]: Supply quantities are modelled from bed-days, assumed 85% general-bed occupancy, and assumed use per bed-day. Their range reflects ICU forecast uncertainty only. They do not predict facility stock or stockouts.
+              - generic [ref=f10e69]:
+                - generic [ref=f10e70]: Estimated consumable demand
+                - generic [ref=f10e72]: Historical / forecast centre
+                - generic [ref=f10e74]: "Shaded range: 80% forecast interval, where available"
+              - img "Estimated consumable demand by quarter" [ref=f10e75]:
+                - application [ref=f10e78]:
+                  - generic [ref=f10e101]:
+                    - generic [ref=f10e102]:
+                      - generic [ref=f10e103]: 2024 Q1
+                      - generic [ref=f10e105]: 2024 Q2
+                      - generic [ref=f10e107]: 2024 Q3
+                      - generic [ref=f10e109]: 2024 Q4
+                      - generic [ref=f10e111]: 2025 Q1
+                      - generic [ref=f10e113]: 2025 Q2
+                      - generic [ref=f10e115]: 2025 Q3
+                      - generic [ref=f10e117]: 2025 Q4
+                    - generic [ref=f10e119]:
+                      - generic [ref=f10e120]: "0"
+                      - generic [ref=f10e122]: 5.5B
+                      - generic [ref=f10e124]: 11B
+                      - generic [ref=f10e126]: 16.5B
+                      - generic [ref=f10e128]: 22B
+              - region "Quarterly resource outlook table" [ref=f10e130]:
+                - table [ref=f10e131]:
+                  - rowgroup [ref=f10e132]:
+                    - row [ref=f10e133]:
+                      - columnheader "Quarter" [ref=f10e134]
+                      - columnheader "Elective wait" [ref=f10e135]
+                      - columnheader "ED within 4 hours" [ref=f10e136]
+                      - columnheader "ICU occupancy" [ref=f10e137]
+                      - columnheader "Estimated consumable demand" [ref=f10e138]
+                  - rowgroup [ref=f10e139]:
+                    - row [ref=f10e140]:
+                      - rowheader "2024 Q1" [ref=f10e141]
+                      - cell "12.5 weeks" [ref=f10e142]
+                      - cell "69%" [ref=f10e143]
+                      - cell "70.1%" [ref=f10e144]
+                      - cell "21.7B units" [ref=f10e145]
+                    - row [ref=f10e146]:
+                      - rowheader "2024 Q2" [ref=f10e147]
+                      - cell "12.4 weeks" [ref=f10e148]
+                      - cell "69.7%" [ref=f10e149]
+                      - cell "70.5%" [ref=f10e150]
+                      - cell "21.7B units" [ref=f10e151]
+                    - row [ref=f10e152]:
+                      - rowheader "2024 Q3" [ref=f10e153]
+                      - cell "11.9 weeks" [ref=f10e154]
+                      - cell "70%" [ref=f10e155]
+                      - cell "70.6%" [ref=f10e156]
+                      - cell "21.7B units" [ref=f10e157]
+                    - row [ref=f10e158]:
+                      - rowheader "2024 Q4" [ref=f10e159]
+                      - cell "11.8 weeks" [ref=f10e160]
+                      - cell "70.5%" [ref=f10e161]
+                      - cell "70.9%" [ref=f10e162]
+                      - cell "21.7B units" [ref=f10e163]
+                    - row [ref=f10e164]:
+                      - rowheader "2025 Q1Forecast" [ref=f10e165]
+                      - cell "11.6 weeks 80% range 10-13.2" [ref=f10e166]:
+                        - text: 11.6 weeks
+                        - generic [ref=f10e167]: 80% range 10-13.2
+                      - cell "70.8% 80% range 67.4-74.3%" [ref=f10e168]:
+                        - text: 70.8%
+                        - generic [ref=f10e169]: 80% range 67.4-74.3%
+                      - cell "70.7% 80% range 66.4-75%" [ref=f10e170]:
+                        - text: 70.7%
+                        - generic [ref=f10e171]: 80% range 66.4-75%
+                      - cell "21.7B units Modelled range 21.6B-21.7B units" [ref=f10e172]:
+                        - text: 21.7B units
+                        - generic [ref=f10e173]: Modelled range 21.6B-21.7B units
+                    - row [ref=f10e174]:
+                      - rowheader "2025 Q2Forecast" [ref=f10e175]
+                      - cell "11.5 weeks 80% range 10.2-12.7" [ref=f10e176]:
+                        - text: 11.5 weeks
+                        - generic [ref=f10e177]: 80% range 10.2-12.7
+                      - cell "71.1% 80% range 68-74.3%" [ref=f10e178]:
+                        - text: 71.1%
+                        - generic [ref=f10e179]: 80% range 68-74.3%
+                      - cell "70.8% 80% range 66.3-75.3%" [ref=f10e180]:
+                        - text: 70.8%
+                        - generic [ref=f10e181]: 80% range 66.3-75.3%
+                      - cell "21.7B units Modelled range 21.6B-21.7B units" [ref=f10e182]:
+                        - text: 21.7B units
+                        - generic [ref=f10e183]: Modelled range 21.6B-21.7B units
+                    - row [ref=f10e184]:
+                      - rowheader "2025 Q3Forecast" [ref=f10e185]
+                      - cell "11.4 weeks 80% range 9.8-12.9" [ref=f10e186]:
+                        - text: 11.4 weeks
+                        - generic [ref=f10e187]: 80% range 9.8-12.9
+                      - cell "71.5% 80% range 68.1-74.9%" [ref=f10e188]:
+                        - text: 71.5%
+                        - generic [ref=f10e189]: 80% range 68.1-74.9%
+                      - cell "70.9% 80% range 66.4-75.5%" [ref=f10e190]:
+                        - text: 70.9%
+                        - generic [ref=f10e191]: 80% range 66.4-75.5%
+                      - cell "21.7B units Modelled range 21.6B-21.7B units" [ref=f10e192]:
+                        - text: 21.7B units
+                        - generic [ref=f10e193]: Modelled range 21.6B-21.7B units
+                    - row [ref=f10e194]:
+                      - rowheader "2025 Q4Forecast" [ref=f10e195]
+                      - cell "11.1 weeks 80% range 9.7-12.6" [ref=f10e196]:
+                        - text: 11.1 weeks
+                        - generic [ref=f10e197]: 80% range 9.7-12.6
+                      - cell "71.9% 80% range 68.4-75.4%" [ref=f10e198]:
+                        - text: 71.9%
+                        - generic [ref=f10e199]: 80% range 68.4-75.4%
+                      - cell "71% 80% range 66.3-75.6%" [ref=f10e200]:
+                        - text: 71%
+                        - generic [ref=f10e201]: 80% range 66.3-75.6%
+                      - cell "21.7B units Modelled range 21.6B-21.7B units" [ref=f10e202]:
+                        - text: 21.7B units
+                        - generic [ref=f10e203]: Modelled range 21.6B-21.7B units
+          - generic [ref=f10e204]:
+            - generic [ref=f10e205]:
+              - heading "Evidence from the current prototype" [level=3] [ref=f10e206]
+              - generic [ref=f10e207]: Synthetic-data backtests
+            - generic [ref=f10e208]:
+              - generic [ref=f10e209]:
+                - paragraph [ref=f10e210]: Hospital forecast accuracy
+                - paragraph [ref=f10e211]: 22.7%
+                - paragraph [ref=f10e212]: Lower average error for elective waits
+                - paragraph [ref=f10e213]: "Across 1-4 quarter forecasts, compared with a no-change baseline. ED access: 27.2% lower error; ICU occupancy: 17.2%. Tested on synthetic 2024 data."
+              - generic [ref=f10e214]:
+                - paragraph [ref=f10e215]: Supply-ordering backtest
+                - paragraph [ref=f10e216]: 11.1% to 2.2%
+                - paragraph [ref=f10e217]: Rule-of-thumb to forecast-led excess, as share of modelled use
+                - paragraph [ref=f10e218]: Forecast-led ordering reduced modelled excess by 80%. 6 of 212 regions had a modelled shortfall (0% of use). Synthetic 2024 backtest, not observed inventory.
+              - generic [ref=f10e219]:
+                - paragraph [ref=f10e220]: What this does not prove yet
+                - paragraph [ref=f10e221]: Pilot needed
+                - paragraph [ref=f10e222]: Operational outcomes have not been measured
+                - paragraph [ref=f10e223]: Patient activity, real stockouts, expiry, and waste records are not in the dataset. A local pilot must compare these outcomes before and after decisions.
+            - paragraph [ref=f10e224]: These backtests show how the models performed on synthetic historical data. They do not show that using the recommendations has served more patients, prevented real stockouts, or reduced actual waste.
+          - generic [ref=f10e225]:
+            - generic [ref=f10e226]:
+              - generic [ref=f10e228]:
+                - heading "Manpower" [level=3] [ref=f10e236]
+                - generic [ref=f10e237]: Synthetic, 2024
+              - generic [ref=f10e238]:
+                - paragraph [ref=f10e239]: Annual workforce context at fictional regional level. It does not show rosters, shifts, specialty mix, or safe staffed capacity.
+                - generic [ref=f10e240]:
+                  - generic [ref=f10e241]:
+                    - term [ref=f10e243]: Doctors per 1,000 people
+                    - definition [ref=f10e244]: "2.7"
+                  - generic [ref=f10e245]:
+                    - term [ref=f10e247]: Nurses per 1,000 people
+                    - definition [ref=f10e248]: "7.9"
+                  - generic [ref=f10e249]:
+                    - term [ref=f10e251]: Vacancy rate
+                    - definition [ref=f10e252]: 8.3%
+                  - generic [ref=f10e253]:
+                    - term [ref=f10e255]: Burnout index
+                    - definition [ref=f10e256]: 63.4 / 100
+                  - generic [ref=f10e257]:
+                    - term [ref=f10e259]: International recruitment
+                    - definition [ref=f10e260]: 13.1%
+            - generic [ref=f10e261]:
+              - generic [ref=f10e263]:
+                - heading "Materials" [level=3] [ref=f10e276]
+                - generic [ref=f10e277]: Modelled
+              - generic [ref=f10e278]:
+                - paragraph [ref=f10e279]: Consumable estimates come from bed-days and assumed use, not real purchase orders or inventory.
+                - generic [ref=f10e280]:
+                  - generic [ref=f10e281]:
+                    - generic [ref=f10e282]:
+                      - term [ref=f10e283]: Over-ordering, rule-of-thumb baseline
+                      - paragraph [ref=f10e284]: 2024 backtest
+                    - definition [ref=f10e285]: 11.1% of modelled use
+                  - generic [ref=f10e286]:
+                    - generic [ref=f10e287]:
+                      - term [ref=f10e288]: Over-ordering, forecast-led estimate
+                      - paragraph [ref=f10e289]: 2024 backtest; not observed savings
+                    - definition [ref=f10e290]: 2.2% of modelled use
+                  - generic [ref=f10e291]:
+                    - generic [ref=f10e292]:
+                      - term [ref=f10e293]: Regions with modelled shortfall
+                      - paragraph [ref=f10e294]: Not observed stockout events
+                    - definition [ref=f10e295]: 6 of 212
+                - paragraph [ref=f10e296]: "Missing: product catalogues, usable stock, actual consumption, supplier lead times, lot/expiry details, and stockout duration."
+            - generic [ref=f10e297]:
+              - generic [ref=f10e299]:
+                - heading "Money" [level=3] [ref=f10e305]
+                - generic [ref=f10e306]: Synthetic, 2024 Q4
+              - generic [ref=f10e307]:
+                - paragraph [ref=f10e308]: Simulated national health spending is shown as context, not a facility budget, insurance record, or explanation of outcomes.
+                - generic [ref=f10e310]:
+                  - generic [ref=f10e311]:
+                    - term [ref=f10e312]: Health spending per person
+                    - paragraph [ref=f10e313]: Annualised USD
+                  - definition [ref=f10e314]: $4,194 / year
+                - generic [ref=f10e315]:
+                  - generic [ref=f10e316]:
+                    - heading "Income groups" [level=4] [ref=f10e317]
+                    - generic [ref=f10e318]:
+                      - generic [ref=f10e319]:
+                        - term [ref=f10e320]: High income
+                        - definition [ref=f10e321]: "19"
+                      - generic [ref=f10e322]:
+                        - term [ref=f10e323]: Low income
+                        - definition [ref=f10e324]: "4"
+                      - generic [ref=f10e325]:
+                        - term [ref=f10e326]: Lower middle income
+                        - definition [ref=f10e327]: "4"
+                      - generic [ref=f10e328]:
+                        - term [ref=f10e329]: Upper middle income
+                        - definition [ref=f10e330]: "5"
+                  - generic [ref=f10e331]:
+                    - heading "Healthcare model labels" [level=4] [ref=f10e332]
+                    - generic [ref=f10e333]:
+                      - generic [ref=f10e334]:
+                        - term [ref=f10e335]: Beveridge
+                        - definition [ref=f10e336]: "12"
+                      - generic [ref=f10e337]:
+                        - term [ref=f10e338]: Bismarck
+                        - definition [ref=f10e339]: "8"
+                      - generic [ref=f10e340]:
+                        - term [ref=f10e341]: National Health Insurance
+                        - definition [ref=f10e342]: "6"
+                      - generic [ref=f10e343]:
+                        - term [ref=f10e344]: Out-of-Pocket Led
+                        - definition [ref=f10e345]: "5"
+                      - generic [ref=f10e346]:
+                        - term [ref=f10e347]: Private Insurance Led
+                        - definition [ref=f10e348]: "1"
+                - paragraph [ref=f10e349]: Healthcare model labels are simplified editorial classifications. Budgets, payer mix, insurance coverage, and out-of-pocket burden are absent.
+            - generic [ref=f10e350]:
+              - generic [ref=f10e352]:
+                - heading "Demand and health need" [level=3] [ref=f10e358]
+                - generic [ref=f10e359]: Synthetic, 2024 Q4
+              - generic [ref=f10e360]:
+                - paragraph [ref=f10e361]: Disease measures are not interchangeable. Recorded rates reflect diagnostic access and reporting as well as underlying need.
+                - generic [ref=f10e362]:
+                  - generic [ref=f10e363]:
+                    - term [ref=f10e365]: Recorded cardiovascular prevalence
+                    - definition [ref=f10e366]: 8.6%
+                  - generic [ref=f10e367]:
+                    - term [ref=f10e369]: Diabetes prevalence, age-adjusted
+                    - definition [ref=f10e370]: 8.1%
+                  - generic [ref=f10e371]:
+                    - term [ref=f10e373]: Cancer incidence per 100,000
+                    - definition [ref=f10e374]: "469.5"
+                  - generic [ref=f10e375]:
+                    - term [ref=f10e377]: Respiratory illness consultations
+                    - definition [ref=f10e378]: 8.6%
+                - paragraph [ref=f10e379]: Cardiovascular and cancer figures are crude, not age-standardised. Diabetes is age-adjusted for adults aged 20 to 79.
+            - generic [ref=f10e380]:
+              - generic [ref=f10e382]:
+                - heading "Impact and recovery" [level=3] [ref=f10e387]
+                - generic [ref=f10e388]: Synthetic and scenario-based
+              - generic [ref=f10e389]:
+                - paragraph [ref=f10e390]: These recovery indicators are synthetic. Scenario values are potential annual estimates, not measured savings or released capacity.
+                - generic [ref=f10e391]:
+                  - generic [ref=f10e392]:
+                    - term [ref=f10e394]: Emergency patients seen within 4 hours
+                    - definition [ref=f10e395]: 70.5%
+                  - generic [ref=f10e396]:
+                    - term [ref=f10e398]: Elective wait
+                    - definition [ref=f10e399]: 11.8 weeks
+                  - generic [ref=f10e400]:
+                    - term [ref=f10e402]: 30-day readmission rate
+                    - definition [ref=f10e403]: 13.2%
+                  - generic [ref=f10e404]:
+                    - term [ref=f10e406]: Excess mortality per 100,000 this quarter
+                    - definition [ref=f10e407]: "6"
+                - generic [ref=f10e408]:
+                  - generic [ref=f10e409]:
+                    - generic [ref=f10e410]:
+                      - term [ref=f10e411]: Potential beds-worth capacity
+                      - paragraph [ref=f10e412]: If scenario assumptions hold
+                    - definition [ref=f10e413]: 1,092,922
+                  - generic [ref=f10e414]:
+                    - generic [ref=f10e415]:
+                      - term [ref=f10e416]: Potential CO₂e avoided
+                      - paragraph [ref=f10e417]: Only if capacity is not refilled
+                    - definition [ref=f10e418]: 13,968,693 t/year
+                  - generic [ref=f10e419]:
+                    - generic [ref=f10e420]:
+                      - term [ref=f10e421]: Potential waste avoided
+                      - paragraph [ref=f10e422]: Modelled from bed-days
+                    - definition [ref=f10e423]: 1,864,935 t/year
+                - paragraph [ref=f10e424]: "Scenario inputs: 2025 ICU forecast, 85% general-bed occupancy, a 0.5-day shorter stay, and a 12.5% readmission target."
+        - generic [ref=f10e431]:
+          - paragraph [ref=f10e432]: Recovery planning brief
+          - heading "Plan capacity around the care people need" [level=2] [ref=f10e433]
+          - paragraph [ref=f10e434]: This prototype reviews health-system data from 2018 Q1 to 2024 Q4 and illustrates forecasts through 2025 Q4. Use it to explore patient access, hospital capacity, workforce, and essential supplies, then validate options with local teams.
+          - paragraph [ref=f10e435]: "Synthetic data: simulated for the 10Alytics 2026 hackathon, not real performance. Forecasts and what-if scenarios support planning; they are not guaranteed outcomes or automatic allocation instructions."
+        - generic [ref=f10e436]:
+          - generic [ref=f10e438]:
+            - generic [ref=f10e439]:
+              - generic [ref=f10e440]:
+                - generic [ref=f10e441]: Forecast outlook
+                - generic [ref=f10e442]: Global
+              - heading "Forecasts and recent hospital trends" [level=3] [ref=f10e443]
+              - paragraph [ref=f10e444]: This chart shows how hospitals performed each quarter from 2018 to 2024, with colour-coded bands for different pandemic periods. The dashed line shows this prototype's 2025 forecast, with a shaded range showing the model's 80% interval.
+            - tablist "Capacity indicator" [ref=f10e445]:
+              - tab "Elective Wait" [selected] [ref=f10e446]
+              - tab "ED 4-Hour %" [ref=f10e447]
+              - tab "ICU Occupancy" [ref=f10e448]
+          - generic [ref=f10e449]:
+            - generic [ref=f10e450]:
+              - generic [ref=f10e451]:
+                - generic [ref=f10e452]: Elective wait (weeks)
+                - generic [ref=f10e453]:
+                  - generic [ref=f10e454]: Actual
+                  - generic [ref=f10e456]: 2025 Forecast
+                  - generic [ref=f10e458]: 80% interval
+              - application [ref=f10e463]:
+                - generic [ref=f10e525]:
+                  - generic [ref=f10e526]:
+                    - generic [ref=f10e527]: 2018 Q1
+                    - generic [ref=f10e529]: 2019 Q1
+                    - generic [ref=f10e531]: 2020 Q1
+                    - generic [ref=f10e533]: 2021 Q1
+                    - generic [ref=f10e535]: 2022 Q1
+                    - generic [ref=f10e537]: 2023 Q1
+                    - generic [ref=f10e539]: 2024 Q1
+                    - generic [ref=f10e541]: 2025 Q1
+                  - generic [ref=f10e543]:
+                    - generic [ref=f10e544]: "9"
+                    - generic [ref=f10e546]: "12"
+                    - generic [ref=f10e548]: "15"
+                    - generic [ref=f10e550]: "18"
+                    - generic [ref=f10e552]: "21"
+              - generic [ref=f10e554]:
+                - generic [ref=f10e555]: Pre-Pandemic
+                - generic [ref=f10e557]: Acute
+                - generic [ref=f10e559]: Recovery
+                - generic [ref=f10e561]: Post-Pandemic
+                - generic [ref=f10e563]: 2025 Forecast
+              - generic [ref=f10e565]:
+                - generic [ref=f10e566]: Better than baseline
+                - generic [ref=f10e568]: Within 5% of baseline
+                - generic [ref=f10e570]: Worse than baseline
+            - generic [ref=f10e572]:
+              - generic [ref=f10e573]:
+                - generic [ref=f10e574]:
+                  - generic [ref=f10e575]: Pressure signals by area (2024)
+                  - generic [ref=f10e576]: Score 51.4 / 100
+                - generic [ref=f10e577]:
+                  - generic [ref=f10e578]:
+                    - generic [ref=f10e579]: Under strain
+                    - generic [ref=f10e580]: "47"
+                    - generic [ref=f10e581]: 1535M pop
+                  - generic [ref=f10e582]:
+                    - generic [ref=f10e583]: Stretched
+                    - generic [ref=f10e584]: "26"
+                    - generic [ref=f10e585]: 1803M pop
+                  - generic [ref=f10e586]:
+                    - generic [ref=f10e587]: Resilient
+                    - generic [ref=f10e588]: "139"
+                    - generic [ref=f10e589]: 1591M pop
+              - generic [ref=f10e590]:
+                - generic [ref=f10e591]: Most pressured regions (Global)
+                - generic [ref=f10e592]:
+                  - generic [ref=f10e593]:
+                    - generic [ref=f10e594]:
+                      - generic [ref=f10e595]: GBR-R05 · United Kingdom
+                      - generic [ref=f10e596]: "Driver: Staff vacancy rate"
+                    - generic [ref=f10e597]: "100.0"
+                  - generic [ref=f10e598]:
+                    - generic [ref=f10e599]:
+                      - generic [ref=f10e600]: GBR-R07 · United Kingdom
+                      - generic [ref=f10e601]: "Driver: Staff vacancy rate"
+                    - generic [ref=f10e602]: "96.0"
+                  - generic [ref=f10e603]:
+                    - generic [ref=f10e604]:
+                      - generic [ref=f10e605]: GBR-R12 · United Kingdom
+                      - generic [ref=f10e606]: "Driver: Staff vacancy rate"
+                    - generic [ref=f10e607]: "94.9"
+                  - generic [ref=f10e608]:
+                    - generic [ref=f10e609]:
+                      - generic [ref=f10e610]: UGA-R03 · Uganda
+                      - generic [ref=f10e611]: "Driver: ED 4-hour performance"
+                    - generic [ref=f10e612]: "89.3"
+                  - generic [ref=f10e613]:
+                    - generic [ref=f10e614]:
+                      - generic [ref=f10e615]: GBR-R08 · United Kingdom
+                      - generic [ref=f10e616]: "Driver: Staff vacancy rate"
+                    - generic [ref=f10e617]: "87.6"
+        - generic [ref=f10e618]:
+          - generic [ref=f10e619]:
+            - generic [ref=f10e620]:
+              - heading "Key findings for health leaders" [level=2] [ref=f10e621]
+              - paragraph [ref=f10e622]: Compare WHO regions to find where patient access, hospital capacity, staffing, or essential supplies may need closer review.
+            - generic [ref=f10e623]:
+              - link "View the data" [ref=f10e624] [cursor=pointer]:
+                - /url: "#detailed-analysis"
+              - link "See suggested actions" [ref=f10e628] [cursor=pointer]:
+                - /url: "#actionable-insights"
+          - generic [ref=f10e633]:
+            - generic [ref=f10e634]: Decision context
+            - heading "Use these comparisons to identify where local review could help protect access to care, capacity, and essential supplies." [level=3] [ref=f10e641]
+          - generic [ref=f10e642]:
+            - generic [ref=f10e643]:
+              - generic [ref=f10e644]:
+                - generic [ref=f10e645]:
+                  - generic [ref=f10e646]: 1. Pandemic shock in acute care
+                  - generic [ref=f10e647]:
+                    - generic [ref=f10e648]: Global
+                    - generic [ref=f10e649]: Capacity decisions
+                - heading "ICU occupancy by WHO region across the pandemic phases" [level=3] [ref=f10e650]
+              - generic [ref=f10e651]:
+                - paragraph [ref=f10e652]: Compare mean ICU occupancy in each phase. A fall after the acute phase shows improvement; compare post-pandemic levels with the pre-pandemic baseline to see how far systems have recovered.
+                - generic "Pandemic phases" [ref=f10e653]:
+                  - generic [ref=f10e654]: Before COVID
+                  - generic [ref=f10e656]: COVID peak
+                  - generic [ref=f10e658]: Recovery
+                  - generic [ref=f10e660]: After COVID
+                - img "Mean ICU occupancy by pandemic phase for WHO regions" [ref=f10e662]:
+                  - application [ref=f10e665]:
+                    - generic [ref=f10e669]:
+                      - generic [ref=f10e670]:
+                        - generic [ref=f10e671]: 0%
+                        - generic [ref=f10e673]: 25%
+                        - generic [ref=f10e675]: 50%
+                        - generic [ref=f10e677]: 75%
+                        - generic [ref=f10e679]: 100%
+                      - generic [ref=f10e681]:
+                        - generic [ref=f10e682]: Europe
+                        - generic [ref=f10e684]: Americas
+                        - generic [ref=f10e686]: Africa
+                        - generic [ref=f10e688]: Western Pacific
+                        - generic [ref=f10e690]: South-East Asia
+                        - generic [ref=f10e692]: EasternMediterranean
+            - generic [ref=f10e694]:
+              - generic [ref=f10e695]:
+                - generic [ref=f10e696]:
+                  - generic [ref=f10e697]: 2. Elective backlog and recovery
+                  - generic [ref=f10e698]:
+                    - generic [ref=f10e699]: Global
+                    - generic [ref=f10e700]: Capacity decisions
+                - heading "Elective waits by pandemic phase across WHO regions" [level=3] [ref=f10e701]
+              - generic [ref=f10e703]:
+                - paragraph [ref=f10e704]: Each bar shows the average number of weeks patients waited for planned care. Longer bars mean longer waits. Compare the latest period with before COVID to see whether access has returned to its earlier level.
+                - generic [ref=f10e705]:
+                  - generic [ref=f10e706]:
+                    - generic [ref=f10e709]:
+                      - strong [ref=f10e710]: Before COVID
+                      - generic [ref=f10e711]: (2018 Q1 to 2020 Q1)
+                    - generic [ref=f10e714]:
+                      - strong [ref=f10e715]: COVID peak
+                      - generic [ref=f10e716]: (2020 Q2 to 2021 Q3)
+                    - generic [ref=f10e719]:
+                      - strong [ref=f10e720]: Recovery
+                      - generic [ref=f10e721]: (2021 Q4 to 2022 Q4)
+                    - generic [ref=f10e724]:
+                      - strong [ref=f10e725]: After COVID
+                      - generic [ref=f10e726]: (2023 Q1 to 2024 Q4)
+                  - img "Elective waiting times by pandemic phase for WHO regions" [ref=f10e727]:
+                    - application [ref=f10e730]:
+                      - generic [ref=f10e734]:
+                        - generic [ref=f10e735]:
+                          - generic [ref=f10e736]: 0 weeks
+                          - generic [ref=f10e738]: 5 weeks
+                          - generic [ref=f10e740]: 10 weeks
+                          - generic [ref=f10e742]: 15 weeks
+                          - generic [ref=f10e744]: 20 weeks
+                        - generic [ref=f10e746]:
+                          - generic [ref=f10e747]: Europe
+                          - generic [ref=f10e749]: Americas
+                          - generic [ref=f10e751]: Africa
+                          - generic [ref=f10e753]: Western Pacific
+                          - generic [ref=f10e755]: South-East Asia
+                          - generic [ref=f10e757]: EasternMediterranean
+                - generic [ref=f10e759]:
+                  - text: "Biggest wait still to address:"
+                  - strong [ref=f10e760]: South-East Asia
+                  - text: patients waited 4.2 weeks longer than before COVID.
+                - paragraph [ref=f10e761]: These are average waits, not the number of people waiting. Use local waiting-list counts and patient safety data before moving staff or operating capacity.
+            - generic [ref=f10e762]:
+              - generic [ref=f10e763]:
+                - generic [ref=f10e764]:
+                  - generic [ref=f10e765]: 3. Health spending and the workforce
+                  - generic [ref=f10e766]: Capacity decisions
+                - heading "Workforce pressures across WHO regions" [level=3] [ref=f10e768]
+              - generic [ref=f10e770]:
+                - paragraph [ref=f10e771]: This comparison helps identify where to investigate recruitment, retention, or staff wellbeing support. A higher vacancy rate means more funded posts are unfilled. A higher burnout score means greater reported staff pressure.
+                - region "Workforce comparison table" [ref=f10e772]:
+                  - table [ref=f10e773]:
+                    - rowgroup [ref=f10e774]:
+                      - row [ref=f10e775]:
+                        - columnheader "WHO region" [ref=f10e776]
+                        - columnheader "Unfilled posts" [ref=f10e777]
+                        - columnheader "Burnout score" [ref=f10e778]
+                        - columnheader "Regions flagged" [ref=f10e779]
+                    - rowgroup [ref=f10e780]:
+                      - row [ref=f10e781]:
+                        - rowheader "Europe" [ref=f10e782]
+                        - cell "7.7%" [ref=f10e783]
+                        - cell "63.8" [ref=f10e784]
+                        - cell "25.9%" [ref=f10e785]
+                      - row [ref=f10e786]:
+                        - rowheader "Americas" [ref=f10e787]
+                        - cell "7.9%" [ref=f10e788]
+                        - cell "64.4" [ref=f10e789]
+                        - cell "31.3%" [ref=f10e790]
+                      - row [ref=f10e791]:
+                        - rowheader "Africa" [ref=f10e792]
+                        - cell "9.2%" [ref=f10e793]
+                        - cell "62.0" [ref=f10e794]
+                        - cell "21.4%" [ref=f10e795]
+                      - row [ref=f10e796]:
+                        - rowheader "Western Pacific" [ref=f10e797]
+                        - cell "7.9%" [ref=f10e798]
+                        - cell "62.8" [ref=f10e799]
+                        - cell "15.0%" [ref=f10e800]
+                      - row [ref=f10e801]:
+                        - rowheader "South-East Asia" [ref=f10e802]
+                        - cell "10.5%" [ref=f10e803]
+                        - cell "65.4" [ref=f10e804]
+                        - cell "25.0%" [ref=f10e805]
+                      - row [ref=f10e806]:
+                        - rowheader "Eastern Mediterranean" [ref=f10e807]
+                        - cell "10.1%" [ref=f10e808]
+                        - cell "64.4" [ref=f10e809]
+                        - cell "0.0%" [ref=f10e810]
+                - paragraph [ref=f10e811]: “Regions flagged” is the share of local health regions showing high pressure across staffing and patient-flow measures. It points to where leaders should investigate, not how many staff to assign.
+                - paragraph [ref=f10e812]: Each country value averages its health regions. A WHO-region value gives each country equal weight. The data does not show staff numbers, pay, or recruitment costs, so it cannot set a hiring budget.
+            - generic [ref=f10e813]:
+              - generic [ref=f10e814]:
+                - generic [ref=f10e815]:
+                  - generic [ref=f10e816]: 4. Long-running disease trends
+                  - generic [ref=f10e817]: Capacity decisions
+                - heading "Recorded cardiovascular change by WHO region, 2018-2024" [level=3] [ref=f10e819]
+              - generic [ref=f10e821]:
+                - paragraph [ref=f10e822]: This shows how the recorded heart-disease rate changed. A rise of 0.90 percentage points means 0.90 more recorded cases per 100 people, not a 0.90% increase in the rate.
+                - generic [ref=f10e823]:
+                  - generic [ref=f10e824]: Change in recorded heart-disease rate, 2018 to 2024 (percentage points)
+                  - generic [ref=f10e825]:
+                    - generic [ref=f10e826]: Eastern Mediterranean
+                    - generic [ref=f10e829]: "0.79"
+                  - generic [ref=f10e830]:
+                    - generic [ref=f10e831]: Western Pacific
+                    - generic [ref=f10e834]: "0.83"
+                  - generic [ref=f10e835]:
+                    - generic [ref=f10e836]: Africa
+                    - generic [ref=f10e839]: "0.83"
+                  - generic [ref=f10e840]:
+                    - generic [ref=f10e841]: Americas
+                    - generic [ref=f10e844]: "0.85"
+                  - generic [ref=f10e845]:
+                    - generic [ref=f10e846]: Europe
+                    - generic [ref=f10e849]: "0.90"
+                  - generic [ref=f10e850]:
+                    - generic [ref=f10e851]: South-East Asia
+                    - generic [ref=f10e854]: "1.14"
+                - paragraph [ref=f10e855]: Country-level disease data is not available here, so selecting a WHO region shows that region’s figure only. The comparison does not adjust for age or differences in diagnosis and reporting. Check local data before changing services.
+            - generic [ref=f10e856]:
+              - generic [ref=f10e857]:
+                - generic [ref=f10e858]:
+                  - generic [ref=f10e859]: 5. Supplies, procurement and environmental impact
+                  - generic [ref=f10e860]: Procurement · Sustainability decisions
+                - heading "Procurement and capacity scenario across WHO regions" [level=3] [ref=f10e862]
+              - generic [ref=f10e864]:
+                - paragraph [ref=f10e865]: The bars estimate how much more was ordered than used. The green bar shows the estimate using forecast-based orders. A shorter green bar suggests less purchasing beyond need, but orders must still be checked for shortages.
+                - generic [ref=f10e866]:
+                  - generic [ref=f10e867]: Previous ordering approach
+                  - generic [ref=f10e869]: Forecast-based ordering
+                - img "Estimated procurement excess by WHO regions" [ref=f10e871]:
+                  - application [ref=f10e874]:
+                    - generic [ref=f10e878]:
+                      - generic [ref=f10e879]:
+                        - generic [ref=f10e880]: 0%
+                        - generic [ref=f10e882]: 4%
+                        - generic [ref=f10e884]: 8%
+                        - generic [ref=f10e886]: 12%
+                        - generic [ref=f10e888]: 16%
+                      - generic [ref=f10e890]:
+                        - generic [ref=f10e891]: Europe
+                        - generic [ref=f10e893]: Americas
+                        - generic [ref=f10e895]: Africa
+                        - generic [ref=f10e897]: Western Pacific
+                        - generic [ref=f10e899]: South-East Asia
+                        - generic [ref=f10e901]: EasternMediterranean
+                - generic [ref=f10e903]:
+                  - generic [ref=f10e904]:
+                    - generic [ref=f10e905]: Regions with a possible supply shortfall
+                    - generic [ref=f10e906]: 6 / 212
+                  - generic [ref=f10e907]:
+                    - generic [ref=f10e908]: Beds’ worth of capacity freed each year
+                    - generic [ref=f10e909]: 1,092,922
+                  - generic [ref=f10e910]:
+                    - generic [ref=f10e911]: Climate pollution avoided if beds stay unused
+                    - generic [ref=f10e912]: 13,968,693 tonnes CO₂e
+                  - generic [ref=f10e913]:
+                    - generic [ref=f10e914]: Clinical waste avoided if beds stay unused
+                    - generic [ref=f10e915]: 1,864,935 tonnes
+                - paragraph [ref=f10e916]: These are estimates, not guaranteed savings. They assume patients stay half a day less and fewer return within 30 days. The pollution and waste savings only happen if the freed capacity is not used for other care. Check actual purchasing and waste records first.
+        - separator [ref=f10e917]
+        - generic [ref=f10e918]:
+          - generic [ref=f10e919]:
+            - generic [ref=f10e920]:
+              - heading "Detailed Analysis" [level=2] [ref=f10e921]
+              - paragraph [ref=f10e922]: Explore hospital capacity, supply needs, ordering waste, and environmental impact. Use the sticky region filter above, or drill down to a country here.
+            - generic [ref=f10e924]:
+              - generic [ref=f10e930]: Country filter
+              - combobox "Country scope" [ref=f10e931]:
+                - option "All 32 Countries" [selected]
+                - option "Australia (AUS)"
+                - option "Austria (AUT)"
+                - option "Brazil (BRA)"
+                - option "Canada (CAN)"
+                - option "China (CHN)"
+                - option "Denmark (DNK)"
+                - option "Egypt (EGY)"
+                - option "Ethiopia (ETH)"
+                - option "Finland (FIN)"
+                - option "France (FRA)"
+                - option "Germany (DEU)"
+                - option "India (IND)"
+                - option "Ireland (IRL)"
+                - option "Italy (ITA)"
+                - option "Japan (JPN)"
+                - option "Kenya (KEN)"
+                - option "Malawi (MWI)"
+                - option "Mexico (MEX)"
+                - option "Netherlands (NLD)"
+                - option "New Zealand (NZL)"
+                - option "Nigeria (NGA)"
+                - option "Norway (NOR)"
+                - option "Rwanda (RWA)"
+                - option "South Africa (ZAF)"
+                - option "South Korea (KOR)"
+                - option "Spain (ESP)"
+                - option "Sweden (SWE)"
+                - option "Switzerland (CHE)"
+                - option "Türkiye (TUR)"
+                - option "Uganda (UGA)"
+                - option "United Kingdom (GBR)"
+                - option "United States (USA)"
+          - generic [ref=f10e932]:
+            - generic [ref=f10e933]:
+              - generic [ref=f10e934]:
+                - generic [ref=f10e935]:
+                  - generic [ref=f10e936]: 2. Supply Availability
+                  - generic [ref=f10e937]: All 32 Countries (212 regions)
+                - heading "Modelled Supply Needs in 2025" [level=3] [ref=f10e938]
+                - paragraph [ref=f10e939]: Synthetic supply estimates use projected bed-days and assumed consumables per bed-day. They do not use item-level inventory or purchasing data.
+              - generic [ref=f10e940]:
+                - generic [ref=f10e941]:
+                  - generic [ref=f10e942]:
+                    - generic [ref=f10e943]: Total hospital beds
+                    - generic [ref=f10e944]: 14,068,753
+                    - generic [ref=f10e945]: 4332.8M total bed-days expected in 2025
+                  - generic [ref=f10e946]:
+                    - generic [ref=f10e947]: Supplies needed (2025)
+                    - generic [ref=f10e948]: 86.66B
+                    - generic [ref=f10e949]: single-use medical items
+                  - generic [ref=f10e950]:
+                    - generic [ref=f10e951]: Modelled demand covered
+                    - generic [ref=f10e952]: 99.99%
+                    - generic [ref=f10e953]: "estimated shortfall: 0.01% of modelled use"
+                  - generic [ref=f10e954]:
+                    - generic [ref=f10e955]: Regions with modelled shortfall
+                    - generic [ref=f10e956]: 6 / 212
+                    - generic [ref=f10e957]: synthetic 2024 backtest
+                - generic [ref=f10e958]:
+                  - generic [ref=f10e959]: Where the Bed Activity Comes From (Million Bed-Days in 2025)
+                  - application [ref=f10e963]:
+                    - generic [ref=f10e971]:
+                      - generic [ref=f10e972]:
+                        - generic [ref=f10e973]: "0"
+                        - generic [ref=f10e975]: "1500"
+                        - generic [ref=f10e977]: "3000"
+                        - generic [ref=f10e979]: "4500"
+                        - generic [ref=f10e981]: "6000"
+                      - generic [ref=f10e983]:
+                        - generic [ref=f10e984]: General & Acute
+                        - generic [ref=f10e986]: Intensive Care(ICU)
+            - generic [ref=f10e988]:
+              - generic [ref=f10e989]:
+                - generic [ref=f10e990]:
+                  - generic [ref=f10e991]: 3. Wastage & Procurement
+                  - generic [ref=f10e992]: All 32 Countries (212 regions)
+                - heading "Ordering Scenarios Against Synthetic 2024 Use" [level=3] [ref=f10e993]
+                - paragraph [ref=f10e994]: The synthetic 2024 backtest compares a rule-of-thumb order ("last year + 10%") with a forecast-led estimate against modelled use. Showing countries in scope with the most excess.
+              - generic [ref=f10e995]:
+                - generic [ref=f10e996]:
+                  - generic [ref=f10e997]:
+                    - generic [ref=f10e998]: Old method (order +10%)
+                    - generic [ref=f10e999]: 11.1%
+                    - generic [ref=f10e1000]: above modelled use
+                  - generic [ref=f10e1001]:
+                    - generic [ref=f10e1002]: Smart ordering
+                    - generic [ref=f10e1003]: 2.2%
+                    - generic [ref=f10e1004]: above modelled use
+                  - generic [ref=f10e1005]:
+                    - generic [ref=f10e1006]: Modelled excess reduction
+                    - generic [ref=f10e1007]: −80%
+                    - generic [ref=f10e1008]: vs. rule-of-thumb baseline
+                - generic [ref=f10e1009]:
+                  - generic [ref=f10e1010]: How Much Extra Was Ordered (Millions of Supply Units)
+                  - generic [ref=f10e1013]:
+                    - list [ref=f10e1015]:
+                      - listitem [ref=f10e1016]:
+                        - img "Forecast-led legend icon" [ref=f10e1017]
+                        - text: Forecast-led
+                      - listitem [ref=f10e1019]:
+                        - img "Last year + 10% legend icon" [ref=f10e1020]
+                        - text: Last year + 10%
+                    - application [ref=f10e1022]:
+                      - generic [ref=f10e1026]:
+                        - generic [ref=f10e1027]:
+                          - generic [ref=f10e1028]: CHN
+                          - generic [ref=f10e1030]: IND
+                          - generic [ref=f10e1032]: JPN
+                          - generic [ref=f10e1034]: USA
+                          - generic [ref=f10e1036]: KOR
+                          - generic [ref=f10e1038]: DEU
+                          - generic [ref=f10e1040]: BRA
+                          - generic [ref=f10e1042]: FRA
+                          - generic [ref=f10e1044]: TUR
+                          - generic [ref=f10e1046]: ITA
+                          - generic [ref=f10e1048]: GBR
+                          - generic [ref=f10e1050]: ESP
+                        - generic [ref=f10e1052]:
+                          - generic [ref=f10e1053]: "0"
+                          - generic [ref=f10e1055]: "1000"
+                          - generic [ref=f10e1057]: "2000"
+                          - generic [ref=f10e1059]: "3000"
+                          - generic [ref=f10e1061]: "4000"
+          - generic [ref=f10e1063]:
+            - generic [ref=f10e1065]:
+              - generic [ref=f10e1066]:
+                - generic [ref=f10e1067]:
+                  - generic [ref=f10e1068]: 4. Environmental Impact
+                  - generic [ref=f10e1072]: All 32 Countries (212 regions)
+                - heading "Environmental Footprint & \"What If\" Scenario" [level=3] [ref=f10e1073]
+                - paragraph [ref=f10e1074]: Every hospital bed-day produces carbon emissions and clinical waste. This section shows the total environmental cost for 2025, and lets you explore what happens if patients go home sooner or fewer come back for unplanned readmissions.
+              - button "Reset levers" [ref=f10e1075]
+            - generic [ref=f10e1079]:
+              - generic [ref=f10e1080]:
+                - generic [ref=f10e1081]: Try Different Scenarios
+                - generic [ref=f10e1082]:
+                  - generic [ref=f10e1083]:
+                    - generic [ref=f10e1084]: How full are general beds?
+                    - generic [ref=f10e1085]: 85%
+                  - slider "How full are general beds?" [ref=f10e1086]: "0.85"
+                - generic [ref=f10e1087]:
+                  - generic [ref=f10e1088]:
+                    - generic [ref=f10e1089]: Reduce average stay by
+                    - generic [ref=f10e1090]: −0.5 days
+                  - slider "Reduce average stay by" [ref=f10e1091]: "0.5"
+                - generic [ref=f10e1092]:
+                  - generic [ref=f10e1093]:
+                    - generic [ref=f10e1094]: Target for patients returning within 30 days
+                    - generic [ref=f10e1095]: 12.5%
+                  - slider "Target for patients returning within 30 days" [ref=f10e1096]: "12.5"
+                - paragraph [ref=f10e1097]: "*Carbon and waste savings assume freed beds are not refilled with new patients. If they are refilled, you treat more patients without building new hospitals."
+              - generic [ref=f10e1098]:
+                - generic [ref=f10e1099]:
+                  - generic [ref=f10e1100]:
+                    - generic [ref=f10e1101]: Bed-days freed per year
+                    - generic [ref=f10e1102]: 296.31M
+                    - generic [ref=f10e1103]: 6.8% of total activity
+                  - generic [ref=f10e1104]:
+                    - generic [ref=f10e1105]: Beds made available
+                    - generic [ref=f10e1106]: 955,082
+                    - generic [ref=f10e1107]: without building anything new
+                  - generic [ref=f10e1108]:
+                    - generic [ref=f10e1109]: CO₂ saved*
+                    - generic [ref=f10e1110]: 12206.2k
+                    - generic [ref=f10e1111]: tCO₂e (of 178482k)
+                  - generic [ref=f10e1112]:
+                    - generic [ref=f10e1113]: Waste saved*
+                    - generic [ref=f10e1114]: 1629.7k
+                    - generic [ref=f10e1115]: tonnes (of 23830k)
+                - generic [ref=f10e1116]:
+                  - generic [ref=f10e1117]: "2025 Footprint: Before vs. After Improvements"
+                  - generic [ref=f10e1120]:
+                    - list [ref=f10e1122]:
+                      - listitem [ref=f10e1123]:
+                        - img "2025 Baseline legend icon" [ref=f10e1124]
+                        - text: 2025 Baseline
+                      - listitem [ref=f10e1126]:
+                        - img "With Scenario Levers legend icon" [ref=f10e1127]
+                        - text: With Scenario Levers
+                    - application [ref=f10e1129]:
+                      - generic [ref=f10e1133]:
+                        - generic [ref=f10e1134]:
+                          - generic [ref=f10e1135]: Carbon (k tCO₂e)
+                          - generic [ref=f10e1137]: Waste (k tonnes)
+                        - generic [ref=f10e1139]:
+                          - generic [ref=f10e1140]: "0"
+                          - generic [ref=f10e1142]: "45000"
+                          - generic [ref=f10e1144]: "90000"
+                          - generic [ref=f10e1146]: "135000"
+                          - generic [ref=f10e1148]: "180000"
+        - separator [ref=f10e1150]
+        - generic [ref=f10e1151]:
+          - generic [ref=f10e1152]:
+            - heading "Priority Action Plan" [level=2] [ref=f10e1153]
+            - paragraph [ref=f10e1154]: Select a WHO region to review its planning priorities, supporting evidence, and data limitations.
+          - generic [ref=f10e1155]:
+            - heading "Priority Action Plan by WHO Region" [level=3] [ref=f10e1157]
+            - generic [ref=f10e1161]:
+              - button "View the Europe priority action plan" [ref=f10e1162] [cursor=pointer]:
+                - generic [ref=f10e1163]:
+                  - generic [ref=f10e1164]:
+                    - heading "Europe" [level=3] [ref=f10e1165]
+                    - generic [ref=f10e1166]: 14 countries · 112 regions
+                  - generic [ref=f10e1167]:
+                    - generic [ref=f10e1168]:
+                      - generic [ref=f10e1169]: Under strain
+                      - generic [ref=f10e1170]: 28%
+                    - generic [ref=f10e1171]:
+                      - generic [ref=f10e1172]: Wait reversed
+                      - generic [ref=f10e1173]: 73%
+                    - generic [ref=f10e1174]:
+                      - generic [ref=f10e1175]: Over-ordering
+                      - generic [ref=f10e1176]: 2.0%
+                    - generic [ref=f10e1177]:
+                      - generic [ref=f10e1178]: Beds freed
+                      - generic [ref=f10e1179]: 142,845
+                - generic [ref=f10e1180]:
+                  - list [ref=f10e1181]:
+                    - listitem [ref=f10e1182]:
+                      - generic [ref=f10e1186]: "Relieve capacity strain first: 28% of health regions are under strain, driven mainly by elective waits; start with United Kingdom (score 79)."
+                    - listitem [ref=f10e1187]:
+                      - generic [ref=f10e1191]: "Order consumables to forecast: over-ordering 10.7% → 2.0% of use, with 96% of health regions fully supplied in the 2024 backtest."
+                    - listitem [ref=f10e1192]:
+                      - generic [ref=f10e1196]: "Free capacity through flow: −0.5 day stays and readmissions to 12.5% frees ≈142,845 beds' worth a year (1.8M tCO₂e avoidable)."
+                    - listitem [ref=f10e1197]:
+                      - generic [ref=f10e1201]: "Benchmark Austria (efficiency 0.33) against its peers: Egypt, New Zealand, Rwanda, Türkiye."
+                  - generic [ref=f10e1202]:
+                    - strong [ref=f10e1203]: "Note:"
+                    - text: Regional figures are simple means of countries; check country rows before acting.
+              - button "View the Americas priority action plan" [ref=f10e1204] [cursor=pointer]:
+                - generic [ref=f10e1205]:
+                  - generic [ref=f10e1206]:
+                    - heading "Americas" [level=3] [ref=f10e1207]
+                    - generic [ref=f10e1208]: 4 countries · 28 regions
+                  - generic [ref=f10e1209]:
+                    - generic [ref=f10e1210]:
+                      - generic [ref=f10e1211]: Under strain
+                      - generic [ref=f10e1212]: 18%
+                    - generic [ref=f10e1213]:
+                      - generic [ref=f10e1214]: Wait reversed
+                      - generic [ref=f10e1215]: 64%
+                    - generic [ref=f10e1216]:
+                      - generic [ref=f10e1217]: Over-ordering
+                      - generic [ref=f10e1218]: 2.0%
+                    - generic [ref=f10e1219]:
+                      - generic [ref=f10e1220]: Beds freed
+                      - generic [ref=f10e1221]: 150,888
+                - generic [ref=f10e1222]:
+                  - list [ref=f10e1223]:
+                    - listitem [ref=f10e1224]:
+                      - generic [ref=f10e1228]: "Clear the elective backlog: only 64% of the post-shock rise in waits has been reversed on average."
+                    - listitem [ref=f10e1229]:
+                      - generic [ref=f10e1233]: "Order consumables to forecast: over-ordering 10.7% → 2.0% of use, with 93% of health regions fully supplied in the 2024 backtest."
+                    - listitem [ref=f10e1234]:
+                      - generic [ref=f10e1238]: "Free capacity through flow: −0.5 day stays and readmissions to 12.5% frees ≈150,888 beds' worth a year (1.9M tCO₂e avoidable)."
+                    - listitem [ref=f10e1239]:
+                      - generic [ref=f10e1243]: "Benchmark Brazil (efficiency 0.26) against its peers: Ethiopia, Mexico, Nigeria, Uganda."
+                  - generic [ref=f10e1244]:
+                    - strong [ref=f10e1245]: "Note:"
+                    - text: Regional figures are simple means of countries; check country rows before acting.
+              - button "View the Africa priority action plan" [ref=f10e1246] [cursor=pointer]:
+                - generic [ref=f10e1247]:
+                  - generic [ref=f10e1248]:
+                    - heading "Africa" [level=3] [ref=f10e1249]
+                    - generic [ref=f10e1250]: 7 countries · 28 regions
+                  - generic [ref=f10e1251]:
+                    - generic [ref=f10e1252]:
+                      - generic [ref=f10e1253]: Under strain
+                      - generic [ref=f10e1254]: 21%
+                    - generic [ref=f10e1255]:
+                      - generic [ref=f10e1256]: Wait reversed
+                      - generic [ref=f10e1257]: 63%
+                    - generic [ref=f10e1258]:
+                      - generic [ref=f10e1259]: Over-ordering
+                      - generic [ref=f10e1260]: 2.5%
+                    - generic [ref=f10e1261]:
+                      - generic [ref=f10e1262]: Beds freed
+                      - generic [ref=f10e1263]: 40,466
+                - generic [ref=f10e1264]:
+                  - list [ref=f10e1265]:
+                    - listitem [ref=f10e1266]:
+                      - generic [ref=f10e1270]: "Clear the elective backlog: only 63% of the post-shock rise in waits has been reversed on average."
+                    - listitem [ref=f10e1271]:
+                      - generic [ref=f10e1275]: "Order consumables to forecast: over-ordering 11.4% → 2.5% of use, with 100% of health regions fully supplied in the 2024 backtest."
+                    - listitem [ref=f10e1276]:
+                      - generic [ref=f10e1280]: "Free capacity through flow: −0.5 day stays and readmissions to 12.5% frees ≈40,466 beds' worth a year (517.0k tCO₂e avoidable)."
+                  - generic [ref=f10e1281]:
+                    - strong [ref=f10e1282]: "Note:"
+                    - text: Regional figures are simple means of countries; check country rows before acting.
+              - button "View the Western Pacific priority action plan" [ref=f10e1283] [cursor=pointer]:
+                - generic [ref=f10e1284]:
+                  - generic [ref=f10e1285]:
+                    - heading "Western Pacific" [level=3] [ref=f10e1286]
+                    - generic [ref=f10e1287]: 5 countries · 36 regions
+                  - generic [ref=f10e1288]:
+                    - generic [ref=f10e1289]:
+                      - generic [ref=f10e1290]: Under strain
+                      - generic [ref=f10e1291]: 11%
+                    - generic [ref=f10e1292]:
+                      - generic [ref=f10e1293]: Wait reversed
+                      - generic [ref=f10e1294]: 68%
+                    - generic [ref=f10e1295]:
+                      - generic [ref=f10e1296]: Over-ordering
+                      - generic [ref=f10e1297]: 2.0%
+                    - generic [ref=f10e1298]:
+                      - generic [ref=f10e1299]: Beds freed
+                      - generic [ref=f10e1300]: 543,355
+                - generic [ref=f10e1301]:
+                  - list [ref=f10e1302]:
+                    - listitem [ref=f10e1303]:
+                      - generic [ref=f10e1307]: "Clear the elective backlog: only 68% of the post-shock rise in waits has been reversed on average."
+                    - listitem [ref=f10e1308]:
+                      - generic [ref=f10e1312]: "Order consumables to forecast: over-ordering 11.0% → 2.0% of use, with 100% of health regions fully supplied in the 2024 backtest."
+                    - listitem [ref=f10e1313]:
+                      - generic [ref=f10e1317]: "Free capacity through flow: −0.5 day stays and readmissions to 12.5% frees ≈543,355 beds' worth a year (6.9M tCO₂e avoidable)."
+                    - listitem [ref=f10e1318]:
+                      - generic [ref=f10e1322]: "Benchmark South Korea (efficiency 0.16) against its peers: Nigeria, South Africa."
+                  - generic [ref=f10e1323]:
+                    - strong [ref=f10e1324]: "Note:"
+                    - text: Regional figures are simple means of countries; check country rows before acting.
+              - button "View the South-East Asia priority action plan" [ref=f10e1325] [cursor=pointer]:
+                - generic [ref=f10e1326]:
+                  - generic [ref=f10e1327]:
+                    - heading "South-East Asia" [level=3] [ref=f10e1328]
+                    - generic [ref=f10e1329]: 1 country · 4 regions
+                  - generic [ref=f10e1330]:
+                    - generic [ref=f10e1331]:
+                      - generic [ref=f10e1332]: Under strain
+                      - generic [ref=f10e1333]: 25%
+                    - generic [ref=f10e1334]:
+                      - generic [ref=f10e1335]: Wait reversed
+                      - generic [ref=f10e1336]: 65%
+                    - generic [ref=f10e1337]:
+                      - generic [ref=f10e1338]: Over-ordering
+                      - generic [ref=f10e1339]: 3.5%
+                    - generic [ref=f10e1340]:
+                      - generic [ref=f10e1341]: Beds freed
+                      - generic [ref=f10e1342]: 194,330
+                - generic [ref=f10e1343]:
+                  - list [ref=f10e1344]:
+                    - listitem [ref=f10e1345]:
+                      - generic [ref=f10e1349]: "Relieve capacity strain first: 25% of health regions are under strain, driven mainly by staff vacancies; start with India (score 60)."
+                    - listitem [ref=f10e1350]:
+                      - generic [ref=f10e1354]: "Order consumables to forecast: over-ordering 12.4% → 3.5% of use, with 100% of health regions fully supplied in the 2024 backtest."
+                    - listitem [ref=f10e1355]:
+                      - generic [ref=f10e1359]: "Free capacity through flow: −0.5 day stays and readmissions to 12.5% frees ≈194,330 beds' worth a year (2.5M tCO₂e avoidable)."
+                  - generic [ref=f10e1360]:
+                    - strong [ref=f10e1361]: "Note:"
+                    - text: "Single-country region: these figures are one country's, not a regional pattern."
+              - button "View the Eastern Mediterranean priority action plan" [ref=f10e1362] [cursor=pointer]:
+                - generic [ref=f10e1363]:
+                  - generic [ref=f10e1364]:
+                    - heading "Eastern Mediterranean" [level=3] [ref=f10e1365]
+                    - generic [ref=f10e1366]: 1 country · 4 regions
+                  - generic [ref=f10e1367]:
+                    - generic [ref=f10e1368]:
+                      - generic [ref=f10e1369]: Under strain
+                      - generic [ref=f10e1370]: 0%
+                    - generic [ref=f10e1371]:
+                      - generic [ref=f10e1372]: Wait reversed
+                      - generic [ref=f10e1373]: 65%
+                    - generic [ref=f10e1374]:
+                      - generic [ref=f10e1375]: Over-ordering
+                      - generic [ref=f10e1376]: 1.9%
+                    - generic [ref=f10e1377]:
+                      - generic [ref=f10e1378]: Beds freed
+                      - generic [ref=f10e1379]: 16,544
+                - generic [ref=f10e1380]:
+                  - list [ref=f10e1381]:
+                    - listitem [ref=f10e1382]:
+                      - generic [ref=f10e1386]: "Clear the elective backlog: only 65% of the post-shock rise in waits has been reversed on average."
+                    - listitem [ref=f10e1387]:
+                      - generic [ref=f10e1391]: "Order consumables to forecast: over-ordering 10.6% → 1.9% of use, with 100% of health regions fully supplied in the 2024 backtest."
+                    - listitem [ref=f10e1392]:
+                      - generic [ref=f10e1396]: "Free capacity through flow: −0.5 day stays and readmissions to 12.5% frees ≈16,544 beds' worth a year (207.3k tCO₂e avoidable)."
+                  - generic [ref=f10e1397]:
+                    - strong [ref=f10e1398]: "Note:"
+                    - text: "Single-country region: these figures are one country's, not a regional pattern."
+          - generic [ref=f10e1399]:
+            - heading "What the Data Cannot Show" [level=3] [ref=f10e1401]
+            - list [ref=f10e1403]:
+              - listitem [ref=f10e1404]:
+                - generic [ref=f10e1406]: "Synthetic data: figures describe the scenario, not real-world performance."
+              - listitem [ref=f10e1407]:
+                - generic [ref=f10e1409]: Supplies, procurement, waste and carbon are modelled from bed activity with stated, editable factors; the data holds no supply records.
+              - listitem [ref=f10e1410]:
+                - generic [ref=f10e1412]: Correlations do not show cause.
+              - listitem [ref=f10e1413]:
+                - generic [ref=f10e1415]: Crude disease and mortality rates are not age-standardised; diabetes is age-adjusted.
+              - listitem [ref=f10e1416]:
+                - generic [ref=f10e1418]: Regions with one country (e.g. South-East Asia, Eastern Mediterranean here) are single-country averages.
+              - listitem [ref=f10e1419]:
+                - generic [ref=f10e1421]: Resourcing (spend, beds, staff) did not predict elective waits when whole countries were held out; recovery looks country-specific.
+    - contentinfo [ref=f10e1422]:
+      - generic [ref=f10e1423]:
+        - generic [ref=f10e1424]: "Synthetic data: simulated for the 10Alytics 2026 hackathon, not real performance."
+        - generic [ref=f10e1428]: 212 regions · 32 countries · 2018–2024 actuals + 2025 forecast
+  - generic [aria-hidden] [ref=f10e1429]: "45000"

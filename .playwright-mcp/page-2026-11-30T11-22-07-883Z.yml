@@ -1,0 +1,58 @@
+- generic [ref=f4e3]:
+  - banner [ref=f4e4]:
+    - generic [ref=f4e5]:
+      - link "Oikonomia" [ref=f4e6] [cursor=pointer]:
+        - /url: /
+      - navigation "Primary navigation" [ref=f4e12]:
+        - link "Overview" [ref=f4e13] [cursor=pointer]:
+          - /url: /
+        - link "Method" [ref=f4e20] [cursor=pointer]:
+          - /url: /method
+        - link "Data & Integrations" [ref=f4e24] [cursor=pointer]:
+          - /url: /data
+  - main [ref=f4e30]:
+    - generic [ref=f4e31]:
+      - generic [ref=f4e39]:
+        - generic [ref=f4e40]: Data & Integrations
+        - heading "Connect health-system data" [level=1] [ref=f4e41]
+        - paragraph [ref=f4e42]: Explore the API or upload a dataset for validation and analysis. The current dashboard still displays its bundled demo data; uploaded datasets are registered with the API for API clients.
+      - generic [ref=f4e43]:
+        - generic [ref=f4e44]:
+          - generic [ref=f4e45]:
+            - heading "API access" [level=3] [ref=f4e46]
+            - paragraph [ref=f4e47]: Set the address of the HealthCap API, check that it is reachable, and open its interactive documentation.
+          - generic [ref=f4e48]:
+            - generic [ref=f4e49]:
+              - text: API base address
+              - textbox "API base address" [ref=f4e50]:
+                - /placeholder: http://localhost:8000
+                - text: http://localhost:8000
+              - paragraph [ref=f4e51]:
+                - text: For local development, start the API at this address or set
+                - code [ref=f4e52]: VITE_API_BASE_URL
+                - text: before building the frontend.
+            - generic [ref=f4e53]:
+              - button "Check connection" [ref=f4e54]
+              - link "API documentation" [ref=f4e55] [cursor=pointer]:
+                - /url: http://localhost:8000/docs
+            - paragraph [ref=f4e60]: Do not put an API key in this browser page. If the API requires a key, route requests through a trusted server-side integration.
+        - generic [ref=f4e61]:
+          - generic [ref=f4e62]:
+            - heading "Upload local data" [level=3] [ref=f4e63]
+            - paragraph [ref=f4e64]: Send one ZIP containing the five required CSV tables, or select the CSV files individually. The API validates the data and runs its analysis pipeline.
+          - generic [ref=f4e66]:
+            - generic [ref=f4e67]:
+              - text: Dataset name
+              - textbox "Dataset name" [ref=f4e68]: My health dataset
+            - generic [ref=f4e69]:
+              - text: ZIP or CSV files
+              - button "ZIP or CSV files" [ref=f4e70]
+              - paragraph [ref=f4e71]: Required tables and columns are listed in the API documentation.
+            - generic [ref=f4e72]:
+              - checkbox "Mark this dataset as synthetic or simulated" [checked] [ref=f4e73]
+              - generic [ref=f4e74]: Mark this dataset as synthetic or simulated
+            - button "Upload and analyse" [ref=f4e75]
+  - contentinfo [ref=f4e79]:
+    - generic [ref=f4e80]:
+      - generic [ref=f4e81]: "Synthetic data: simulated for the 10Alytics 2026 hackathon, not real performance."
+      - generic [ref=f4e85]: 212 regions · 32 countries · 2018–2024 actuals + 2025 forecast
