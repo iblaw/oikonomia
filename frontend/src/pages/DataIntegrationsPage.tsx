@@ -18,6 +18,10 @@ function isRecord(value: unknown): value is Record<string, unknown> {
 }
 
 function resolveApiBase(value: string): string {
+  if (!value.trim()) {
+    throw new Error('Enter the base address of your HealthCap API.')
+  }
+
   const parsed = new URL(value.trim())
   if (parsed.protocol !== 'http:' && parsed.protocol !== 'https:') {
     throw new Error('Use an HTTP or HTTPS API address.')
@@ -38,7 +42,8 @@ function describeApiError(payload: unknown): string {
   return 'The API could not process this request. Check the API logs and upload requirements.'
 }
 
-const API_BASE_DEFAULT = import.meta.env.VITE_API_BASE_URL || 'http://localhost:8000'
+const API_BASE_DEFAULT =
+  import.meta.env.VITE_API_BASE_URL || (import.meta.env.DEV ? 'http://localhost:8000' : '')
 
 export function DataIntegrationsPage() {
   const [apiBase, setApiBase] = useState(API_BASE_DEFAULT)
@@ -188,12 +193,12 @@ export function DataIntegrationsPage() {
                 type="url"
                 value={apiBase}
                 onChange={(event) => setApiBase(event.target.value)}
-                placeholder="http://localhost:8000"
+                placeholder="https://your-healthcap-api.example"
                 className="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 outline-none focus-visible:ring-2 focus-visible:ring-slate-500"
               />
               <p className="text-xs leading-relaxed text-slate-600">
-                For local development, start the API at this address or set{' '}
-                <code>VITE_API_BASE_URL</code> before building the frontend.
+                For local development, this defaults to localhost. In a deployed build, set{' '}
+                <code>VITE_API_BASE_URL</code> to your deployed API address.
               </p>
             </div>
             <div className="flex flex-wrap items-center gap-3">

@@ -1,32 +1,20 @@
-# React + TypeScript + Vite
+# Oikonomia frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Oikonomia is a React and Vite prototype for health-system planning. The dashboard
+uses bundled demo data; uploading a dataset registers it with the API but does
+not replace the dashboard data.
 
-Currently, two official plugins are available:
+## Local development
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+From this directory, install dependencies with `npm install`, then run
+`npm run dev`. The Data & Integrations page defaults to `http://localhost:8000`
+for local API development.
 
-## React Compiler
+## Vercel deployment
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Deploy this directory as the Vercel project root. The included `vercel.json`
+rewrite supports direct navigation and refreshes on the client-side routes.
 
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
-
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+If a HealthCap API has been deployed, configure `VITE_API_BASE_URL` as a
+production environment variable in Vercel and redeploy. Without that API, the
+frontend still runs, but API health checks and dataset uploads are unavailable.
