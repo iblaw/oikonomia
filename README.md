@@ -1,41 +1,53 @@
 # Oikonomia
 
-Oikonomia is a healthcare resource-planning prototype. It helps health-system
-leaders explore how capacity, workforce, essential supplies, procurement, and
-recovery measures relate to serving more patients safely, keeping critical
-supplies available, and reducing avoidable waste.
+**Plan health-system capacity and essential resources with a clear view of
+pressure, workforce, supplies, and recovery.**
 
-The current product is a prototype, not a live allocation or procurement
-system. Its bundled performance, workforce, spending, and fictional regional
-data are synthetic. Historical examples cover 2018 Q1 to 2024 Q4; illustrative
-forecasts end in 2025 Q4 and are not current forecasts. Supply, capacity,
-environmental, and procurement results include modeled scenarios and stated
-assumptions. They are not observed real-world impact.
+Oikonomia is an interactive health-system planning and analysis application.
+It brings regional performance indicators, quarterly outlooks, resource
+estimates, and scenario controls together so health leaders can explore
+pressures and discuss possible responses.
 
-## Current experience
+The application is live and usable as a planning demonstration. Its bundled
+health-system figures are simulated, and its estimates are not connected to
+real facility operations. That boundary is important: Oikonomia supports
+exploration and discussion; it does not allocate resources, place orders, or
+prove that a scenario will improve care.
+
+The dashboard's historical examples cover 2018 Q1 to 2024 Q4. Its forecast
+examples end in 2025 Q4, so they are not current forecasts. Supply, capacity,
+carbon, waste, and procurement figures are calculated estimates based on the
+assumptions described on the Method page.
+
+## Explore Oikonomia
 
 The deployed React frontend is available at
 [oikonomia-lovat.vercel.app](https://oikonomia-lovat.vercel.app/).
 
-| Area | What it currently provides |
+| Area | What you can explore |
 |---|---|
-| Overview | Forecast outlook, health-system findings, pandemic-phase comparisons, and WHO-region priority action plans |
-| Resource portfolio | Region-scoped Manpower, Materials, Money, Demand, and Impact measures, a quarterly hospital and modelled consumable outlook, and a browser-local materials need / surplus board |
-| Detailed analysis | Country drill-downs for modeled supply needs, procurement, capacity, waste, and environmental scenarios |
-| Data & Integrations | API health check, API documentation link, and dataset upload to the API |
-| Method | Definitions, formulas, assumptions, validation notes, and limitations |
+| Overview | Regional health-system findings, comparisons across pandemic phases, forecasts, and priority actions |
+| Resource portfolio | A regional view of manpower, materials, money, health needs, and recovery, including a quarterly hospital-pressure and estimated-supply outlook |
+| Materials board | Buttons to record a supply need or surplus in a pop-up form; entries remain in the current browser |
+| Detailed analysis | Country-level views of supply estimates, procurement backtests, capacity, waste, and environmental scenarios |
+| Data & Integrations | API connection status, API documentation, and dataset upload when a reachable API is configured |
+| Method | Plain-language explanations of the data, calculations, assumptions, and limitations |
 
-The frontend reads bundled demo snapshots. Uploading a dataset registers and
-validates it through the API, but does **not** make it the dataset shown on the
-Overview. The public frontend does not currently have a deployed API configured,
-so API health checks and uploads require a reachable API address.
+## Project team
 
-The repository also contains a legacy Streamlit analysis app and a FastAPI
-backend. The longer-term direction is to connect Manpower, Materials, Money,
-demand, and impact tracking, with controlled resource transfers considered for
-a later phase. Those capabilities are not all implemented in the current app.
+| Team member | Role | Contribution |
+|---|---|---|
+| Lawal Ibrahim Olawale | Team Lead; UI/UX Design | Leads the team and the product's user experience and interface design. |
+| Ferdinand Ekpo | AI and Data Specialist | Leads the data and AI work, including analytical methods and forecast exploration. |
+| Joseph James | Member | |
 
-## Data and evidence boundaries
+## Data and how to interpret it
+
+Oikonomia's dashboard uses bundled data snapshots to provide a consistent
+experience. A companion FastAPI service validates and registers uploaded
+datasets; the dashboard continues to use its bundled snapshots. API checks and
+uploads work when a reachable API address is configured. The repository also
+includes a Streamlit analysis interface for the Python analysis workflow.
 
 - The bundled five-table dataset contains 32 countries and 212 fictional
   health-system regions. Country names and some reference classifications are
@@ -47,18 +59,19 @@ a later phase. Those capabilities are not all implemented in the current app.
   existing projections through 2025 Q4. It is not a current forecast. Quarterly
   consumable quantities are derived from bed-days and assumed use, not actual
   orders, stock, or observed consumption.
+- The materials need and surplus board saves entries only in the browser where
+  they were entered. Entries are not shared, checked against inventory, matched,
+  approved, reserved, or transferred between facilities.
 - The dataset has no item-level stock, actual procurement, patient activity,
   facility budgets, or patient insurance records. Derived supply needs and
   waste estimates cannot replace those operational records.
-- Materials need and surplus entries are stored only in the current browser.
-  They are not shared across facilities and do not trigger matching or stock movement.
 - Correlations are not causal evidence. Review safety, equity, data quality,
   and local context before acting on any finding.
 
-See [DATA_DICTIONARY.md](DATA_DICTIONARY.md),
-[METHOD.md](METHOD.md), and
-[FORECASTS_FIRST_REVIEW.md](FORECASTS_FIRST_REVIEW.md) for field definitions,
-methods, model evaluation, and caveats.
+See the in-app Method page for a plain-language explanation of the dashboard's
+calculations and assumptions. [DATA_DICTIONARY.md](DATA_DICTIONARY.md),
+[METHOD.md](METHOD.md), and [FORECASTS_FIRST_REVIEW.md](FORECASTS_FIRST_REVIEW.md)
+provide detailed field definitions, methods, model evaluation, and caveats.
 
 ## Run locally
 
@@ -101,7 +114,7 @@ python scripts\export_resource_portfolio.py
 The exported values remain synthetic and are grouped using the same population-weighted
 regional-to-country and equal-country aggregation described in the Method page.
 
-Run the legacy Streamlit app:
+Run the Streamlit analysis interface:
 
 ```powershell
 streamlit run app/Home.py
@@ -125,7 +138,7 @@ pytest -q
 
 ### Docker
 
-Build and run the legacy Streamlit app:
+Build and run the Streamlit analysis interface:
 
 ```powershell
 docker build -t oikonomia-app .
@@ -154,16 +167,16 @@ train.py        Runs the Python analysis pipeline
 METHOD.md       Measures, formulas, assumptions, and caveats
 ```
 
-## Current analytical capabilities
+## Analysis included in the repository
 
-The Python analysis pipeline includes regional strain summaries, four-quarter
-forecasts for selected capacity indicators, country efficiency comparisons,
-procurement backtests, and capacity/environment scenarios. Forecasts are
-evaluated against a persistence baseline on the supplied synthetic data.
-Procurement, supply, carbon, and waste estimates depend on modeled activity and
-assumptions; they do not represent actual inventory or realized savings.
+The analysis tools include regional pressure summaries, four-quarter forecasts
+for selected capacity measures, country resource comparisons, procurement
+backtests, and capacity and environmental scenarios. Forecasts are evaluated
+against a simple no-change baseline using the supplied simulated data. Supply,
+carbon, and waste figures are estimates based on modeled activity and stated
+assumptions; they are not actual inventory or measured savings.
 
-The React frontend and Python backend share the same analytical intent, but
-uploaded API datasets are not yet wired to replace the React frontend's bundled
-dashboard data. Review the method and data notes before interpreting any
-outputs.
+The React dashboard and Python analysis tools serve related planning workflows.
+Dataset uploads are validated by the API and are separate from the bundled data
+shown in the dashboard. Review the Method page and data notes when interpreting
+results.

@@ -249,6 +249,7 @@ export function EnvironmentalPanel({ scope, scopeLabel }: EnvironmentalPanelProp
                   <Bar
                     dataKey="Scenario"
                     name="With Scenario Levers"
+                    fill={CHART_THEME.status.improving}
                     radius={[4, 4, 0, 0]}
                     barSize={42}
                   >
