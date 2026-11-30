@@ -29,7 +29,7 @@ export function WastageProcurementPanel({
   return (
     <Card className="flex flex-col justify-between overflow-hidden">
       <CardHeader className="border-b border-slate-100 bg-slate-50/50">
-        <div className="flex items-center justify-between gap-2">
+        <div className="flex flex-wrap items-center justify-between gap-2">
           <Badge variant="default">3. Wastage &amp; Procurement</Badge>
           <span className="text-xs text-slate-500">{scopeLabel}</span>
         </div>
@@ -46,7 +46,7 @@ export function WastageProcurementPanel({
       </CardHeader>
 
       <CardContent className="space-y-5 pt-5">
-        <div className="grid grid-cols-3 gap-3">
+        <div className="grid grid-cols-1 gap-3 min-[440px]:grid-cols-3">
           <div className="rounded-lg border border-slate-200/80 bg-slate-50/70 p-3">
             <div className="text-xs text-slate-500">Old method (order +10%)</div>
             <div className="mt-0.5 text-xl font-bold text-slate-800 tabular-nums">
@@ -72,11 +72,11 @@ export function WastageProcurementPanel({
           </div>
         </div>
 
-        <div>
+        <div className="min-w-0">
           <div className="mb-2 text-xs font-medium text-slate-700">
             How Much Extra Was Ordered (Millions of Supply Units)
           </div>
-          <div className="h-56 w-full">
+          <div className="h-52 min-w-0 w-full sm:h-56">
             <ResponsiveContainer width="100%" height="100%">
               <BarChart
                 data={proc.chartRows}

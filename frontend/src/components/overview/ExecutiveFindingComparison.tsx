@@ -9,6 +9,7 @@ import {
 } from 'recharts'
 import type { V3Finding, WhoRegion } from '@/types/healthcap'
 import type { ExecutiveComparisonRow } from '@/types/healthcap'
+import { useCompactViewport } from '@/lib/useCompactViewport'
 
 interface ExecutiveFindingComparisonProps {
   finding: V3Finding
@@ -40,8 +41,10 @@ function PhaseChart({
   title: string
   unit: string
 }) {
+  const compactViewport = useCompactViewport()
+
   return (
-    <div className="space-y-2">
+    <div className="min-w-0 space-y-2">
       <div className="flex flex-wrap gap-x-4 gap-y-1 text-[11px] text-slate-600">
         {PHASES.map((phase) => (
           <span key={phase.key} className="inline-flex items-center gap-1.5">
@@ -54,7 +57,7 @@ function PhaseChart({
         ))}
       </div>
       <div
-        className="w-full"
+        className="min-w-0 w-full"
         style={{ height: Math.max(260, rows.length * 38) }}
         role="img"
         aria-label={title}
@@ -77,7 +80,12 @@ function PhaseChart({
             <YAxis
               type="category"
               dataKey="label"
-              width={155}
+              width={compactViewport ? 104 : 155}
+              tickFormatter={
+                compactViewport
+                  ? (value: string) => (value.length > 13 ? `${value.slice(0, 12)}…` : value)
+                  : undefined
+              }
               interval={0}
               tick={{ fontSize: 10, fill: '#3f3f46' }}
               axisLine={false}
@@ -164,7 +172,12 @@ export function ExecutiveFindingComparison({
           wellbeing support. A higher vacancy rate means more funded posts are unfilled. A higher
           burnout score means greater reported staff pressure.
         </p>
-        <div className="max-h-[34rem] overflow-auto rounded-lg border border-slate-200">
+        <div
+          className="max-h-[34rem] overflow-auto rounded-lg border border-slate-200"
+          role="region"
+          aria-label="Workforce comparison table"
+          tabIndex={0}
+        >
           <table className="w-full min-w-[560px] text-left text-xs">
             <thead className="sticky top-0 bg-slate-100 text-slate-600">
               <tr>
@@ -219,7 +232,7 @@ export function ExecutiveFindingComparison({
           </span>
         </div>
         <div
-          className="w-full"
+          className="min-w-0 w-full"
           style={{ height: Math.max(260, rows.length * 38) }}
           role="img"
           aria-label={`Estimated procurement excess by ${scopeName}`}

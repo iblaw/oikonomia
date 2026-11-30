@@ -155,7 +155,7 @@ export function DataIntegrationsPage() {
 
   return (
     <div className="space-y-6">
-      <section className="motion-reveal rounded-xl bg-white p-5 text-slate-900 sm:p-7">
+      <section className="motion-reveal min-w-0 rounded-xl bg-white p-4 text-slate-900 sm:p-7">
         <div className="flex items-start gap-3">
           <span className="mt-0.5 inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-black text-white">
             <Database className="h-5 w-5" aria-hidden="true" />
@@ -174,7 +174,7 @@ export function DataIntegrationsPage() {
         </div>
       </section>
 
-      <div className="grid gap-5 lg:grid-cols-2">
+      <div className="grid min-w-0 grid-cols-1 gap-4 sm:gap-5 lg:grid-cols-2">
         <Card>
           <CardHeader>
             <CardTitle>API access</CardTitle>
@@ -201,8 +201,8 @@ export function DataIntegrationsPage() {
                 <code>VITE_API_BASE_URL</code> to your deployed API address.
               </p>
             </div>
-            <div className="flex flex-wrap items-center gap-3">
-              <Button type="button" onClick={checkConnection} disabled={checkingConnection}>
+            <div className="flex flex-col gap-2 sm:flex-row sm:flex-wrap sm:items-center sm:gap-3">
+              <Button className="w-full sm:w-auto" type="button" onClick={checkConnection} disabled={checkingConnection}>
                 {checkingConnection ? 'Checking…' : 'Check connection'}
               </Button>
               {docsUrl && (
@@ -210,7 +210,7 @@ export function DataIntegrationsPage() {
                   href={docsUrl}
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex min-h-9 items-center gap-2 rounded-lg border border-slate-300 bg-white px-3 text-sm font-medium text-slate-800 hover:bg-slate-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-500"
+                  className="inline-flex min-h-11 items-center justify-center gap-2 rounded-lg border border-slate-300 bg-white px-3 text-sm font-medium text-slate-800 hover:bg-slate-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-500 sm:min-h-9"
                 >
                   API documentation <ExternalLink className="h-4 w-4" aria-hidden="true" />
                 </a>
@@ -279,7 +279,7 @@ export function DataIntegrationsPage() {
                 />
                 <span>Mark this dataset as synthetic or simulated</span>
               </label>
-              <Button type="submit" disabled={uploadStatus === 'uploading'}>
+              <Button className="w-full sm:w-auto" type="submit" disabled={uploadStatus === 'uploading'}>
                 <Upload className="h-4 w-4" aria-hidden="true" />
                 {uploadStatus === 'uploading' ? 'Validating and analysing…' : 'Upload and analyse'}
               </Button>

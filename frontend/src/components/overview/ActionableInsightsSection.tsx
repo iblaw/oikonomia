@@ -18,7 +18,7 @@ export function ActionableInsightsSection({
   const caveats = getCaveatsV3()
 
   return (
-    <section id="actionable-insights" className="motion-reveal space-y-6">
+    <section id="actionable-insights" className="motion-reveal min-w-0 space-y-6">
       <div className="space-y-1">
         <h2 className="text-xl font-semibold tracking-tight text-slate-900">
           Priority Action Plan
@@ -35,7 +35,7 @@ export function ActionableInsightsSection({
         <div className="flex flex-wrap items-center justify-between gap-2">
           <h3
             aria-live="polite"
-            className="flex items-center gap-2 text-base font-semibold text-slate-900"
+            className="flex min-w-0 items-center gap-2 text-base font-semibold text-slate-900"
           >
             <MapPin className="h-4 w-4 text-teal-700" />
             {selectedRegion === 'ALL'
@@ -46,7 +46,7 @@ export function ActionableInsightsSection({
             <button
               type="button"
               onClick={() => onSelectRegion('ALL')}
-              className="rounded-md border border-slate-200 bg-white px-2.5 py-1 text-xs font-medium text-slate-700 hover:bg-slate-50"
+              className="min-h-11 shrink-0 rounded-md border border-slate-200 bg-white px-3 py-1 text-xs font-medium text-slate-700 hover:bg-slate-50 sm:min-h-9"
             >
               Show all 6 regions
             </button>
@@ -63,7 +63,7 @@ export function ActionableInsightsSection({
             <Card
               key={reg.region}
               className={cn(
-                'flex flex-col justify-between transition-shadow focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-700 focus-visible:ring-offset-2',
+                'flex min-w-0 flex-col justify-between transition-shadow focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-700 focus-visible:ring-offset-2',
                 selectedRegion === 'ALL'
                   ? 'cursor-pointer hover:border-teal-300 hover:shadow-sm'
                   : 'border-l-4 border-l-teal-700',
@@ -91,7 +91,7 @@ export function ActionableInsightsSection({
               }
             >
               <CardHeader className="pb-3">
-                <div className="flex items-center justify-between gap-2">
+                <div className="flex flex-wrap items-center justify-between gap-2">
                   <CardTitle className="text-base text-slate-900">{reg.region}</CardTitle>
                   <Badge variant="neutral">
                     {reg.countries} {reg.countries === 1 ? 'country' : 'countries'} ·{' '}

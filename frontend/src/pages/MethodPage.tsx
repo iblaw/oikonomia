@@ -64,7 +64,7 @@ const FACTORS = [
 
 export function MethodPage() {
   return (
-    <div className="space-y-8">
+    <div className="min-w-0 space-y-6 sm:space-y-8">
       <div className="motion-reveal space-y-2">
         <Badge variant="default">Methodology &amp; Assumptions</Badge>
         <h1 className="text-2xl font-semibold tracking-tight text-slate-900 sm:text-3xl">
@@ -127,7 +127,7 @@ export function MethodPage() {
           </div>
         </CardHeader>
         <CardContent>
-          <div className="overflow-x-auto">
+          <div className="overflow-x-auto" role="region" aria-label="Headline measures table" tabIndex={0}>
             <table className="w-full text-left text-xs">
               <thead>
                 <tr className="border-b border-slate-200 text-slate-500">
@@ -239,7 +239,7 @@ export function MethodPage() {
             </div>
           </div>
 
-          <div className="overflow-x-auto">
+          <div className="overflow-x-auto" role="region" aria-label="Model assumptions table" tabIndex={0}>
             <table className="w-full text-left text-xs">
               <thead>
                 <tr className="border-b border-slate-200 text-slate-500">

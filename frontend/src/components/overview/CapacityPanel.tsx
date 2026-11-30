@@ -75,7 +75,7 @@ export function CapacityPanel({ scope, scopeLabel }: CapacityPanelProps) {
           <div
             role="tablist"
             aria-label="Capacity indicator"
-            className="inline-flex flex-wrap gap-1 rounded-lg border border-slate-200 bg-white p-1"
+            className="inline-flex max-w-full flex-wrap gap-1 rounded-lg border border-slate-200 bg-white p-1"
           >
             {INDICATORS.map((key) => (
               <button
@@ -85,7 +85,7 @@ export function CapacityPanel({ scope, scopeLabel }: CapacityPanelProps) {
                 aria-selected={indicator === key}
                 onClick={() => setIndicator(key)}
                 className={cn(
-                  'rounded-md px-2.5 py-1.5 text-xs font-medium transition-colors',
+                  'min-h-9 shrink-0 whitespace-nowrap rounded-md px-2.5 py-1.5 text-xs font-medium transition-colors',
                   indicator === key
                     ? 'bg-teal-700 text-white'
                     : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900',
@@ -100,7 +100,7 @@ export function CapacityPanel({ scope, scopeLabel }: CapacityPanelProps) {
 
       <CardContent className="grid grid-cols-1 gap-6 pt-5 lg:grid-cols-12">
         {/* Left: Time-series + Forecast Chart */}
-        <div className="lg:col-span-8">
+        <div className="min-w-0 lg:col-span-8">
           <div className="mb-2 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500">
             <span className="font-medium text-slate-700">{meta.label}</span>
             <div className="flex flex-wrap items-center gap-3">
@@ -117,7 +117,7 @@ export function CapacityPanel({ scope, scopeLabel }: CapacityPanelProps) {
             </div>
           </div>
 
-          <div className="h-72 w-full">
+          <div className="h-64 min-w-0 w-full sm:h-72">
             <ResponsiveContainer width="100%" height="100%">
               <ComposedChart data={series} margin={{ top: 10, right: 12, left: 0, bottom: 4 }}>
                 <CartesianGrid strokeDasharray="3 3" stroke={CHART_THEME.grid} vertical={false} />
@@ -303,7 +303,7 @@ export function CapacityPanel({ scope, scopeLabel }: CapacityPanelProps) {
         </div>
 
         {/* Right: Regional Strain Breakdown */}
-        <div className="flex flex-col justify-between gap-4 border-t border-slate-100 pt-4 lg:col-span-4 lg:border-t-0 lg:border-l lg:pt-0 lg:pl-6">
+        <div className="flex min-w-0 flex-col justify-between gap-4 border-t border-slate-100 pt-4 lg:col-span-4 lg:border-t-0 lg:border-l lg:pt-0 lg:pl-6">
           <div>
             <div className="flex items-center justify-between">
               <span className="text-xs font-semibold uppercase tracking-wide text-slate-500">
@@ -314,7 +314,7 @@ export function CapacityPanel({ scope, scopeLabel }: CapacityPanelProps) {
               </span>
             </div>
 
-            <div className="mt-3 grid grid-cols-3 gap-2">
+            <div className="mt-3 grid grid-cols-1 gap-2 min-[400px]:grid-cols-3">
               {(['Under strain', 'Stretched', 'Resilient'] as const).map((grp) => (
                 <div
                   key={grp}

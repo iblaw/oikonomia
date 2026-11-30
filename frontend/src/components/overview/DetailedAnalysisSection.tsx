@@ -44,9 +44,9 @@ export function DetailedAnalysisSection({
       : 'All 32 Countries (212 regions)'
 
   return (
-    <section id="detailed-analysis" className="motion-reveal space-y-5">
-      <div className="flex flex-col gap-3 rounded-xl border border-slate-200/90 bg-white p-4 lg:flex-row lg:items-center lg:justify-between">
-        <div className="space-y-0.5">
+    <section id="detailed-analysis" className="motion-reveal min-w-0 space-y-5">
+      <div className="flex min-w-0 flex-col gap-3 rounded-xl border border-slate-200/90 bg-white p-4 sm:p-5 lg:flex-row lg:items-center lg:justify-between">
+        <div className="min-w-0 space-y-0.5">
           <h2 className="text-xl font-semibold tracking-tight text-slate-900">
             Detailed Analysis
           </h2>
@@ -56,8 +56,8 @@ export function DetailedAnalysisSection({
           </p>
         </div>
 
-        <div className="flex flex-wrap items-center gap-2">
-          <label className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 text-xs text-slate-700">
+        <div className="flex min-w-0 items-center gap-2">
+          <label className="flex min-h-11 w-full min-w-0 items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 text-xs text-slate-700 sm:min-h-9 sm:w-auto">
             <Globe2 className="h-3.5 w-3.5 text-teal-700" />
             <span className="sr-only">Country filter</span>
             <select
@@ -70,7 +70,7 @@ export function DetailedAnalysisSection({
                   countryId: v === 'ALL' ? 'ALL' : Number(v),
                 })
               }}
-              className="bg-transparent text-xs font-medium text-slate-800 focus:outline-none"
+              className="min-w-0 flex-1 bg-transparent text-xs font-medium text-slate-800 focus:outline-none sm:flex-none"
             >
               <option value="ALL">
                 {selectedRegion === 'ALL'
@@ -87,7 +87,7 @@ export function DetailedAnalysisSection({
         </div>
       </div>
 
-      <div className="grid grid-cols-1 gap-5 xl:grid-cols-2">
+      <div className="grid min-w-0 grid-cols-1 gap-4 sm:gap-5 xl:grid-cols-2">
         <SupplyPanel scope={scope} scopeLabel={scopeLabel} />
         <WastageProcurementPanel scope={scope} scopeLabel={scopeLabel} />
       </div>

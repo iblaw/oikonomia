@@ -66,7 +66,7 @@ export function EnvironmentalPanel({ scope, scopeLabel }: EnvironmentalPanelProp
       <CardHeader className="border-b border-slate-100 bg-slate-50/50">
         <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
           <div>
-            <div className="flex items-center gap-2">
+            <div className="flex flex-wrap items-center gap-2">
               <Badge variant="success">
                 <Leaf className="h-3 w-3" /> 4. Environmental Impact
               </Badge>
@@ -81,7 +81,7 @@ export function EnvironmentalPanel({ scope, scopeLabel }: EnvironmentalPanelProp
               patients go home sooner or fewer come back for unplanned readmissions.
             </CardDescription>
           </div>
-          <Button variant="outline" size="sm" onClick={resetDefaults} className="self-start">
+          <Button variant="outline" size="sm" onClick={resetDefaults} className="w-full self-start sm:w-auto">
             <RotateCcw className="h-3.5 w-3.5" /> Reset levers
           </Button>
         </div>
@@ -89,17 +89,17 @@ export function EnvironmentalPanel({ scope, scopeLabel }: EnvironmentalPanelProp
 
       <CardContent className="grid grid-cols-1 gap-6 pt-5 lg:grid-cols-12">
         {/* Scenario Sliders */}
-        <div className="space-y-4 rounded-xl border border-slate-200/80 bg-slate-50/70 p-4 lg:col-span-4">
+        <div className="min-w-0 space-y-4 rounded-xl border border-slate-200/80 bg-slate-50/70 p-4 lg:col-span-4">
           <div className="text-xs font-semibold uppercase tracking-wide text-slate-600">
             Try Different Scenarios
           </div>
 
           <div className="space-y-1.5">
-            <div className="flex items-center justify-between text-xs">
-              <label htmlFor="occ-slider" className="font-medium text-slate-700">
+            <div className="flex items-start justify-between gap-2 text-xs">
+              <label htmlFor="occ-slider" className="min-w-0 font-medium text-slate-700">
                 How full are general beds?
               </label>
-              <span className="font-semibold text-teal-800 tabular-nums">
+              <span className="shrink-0 font-semibold text-teal-800 tabular-nums">
                 {Math.round(occupancy * 100)}%
               </span>
             </div>
@@ -116,11 +116,11 @@ export function EnvironmentalPanel({ scope, scopeLabel }: EnvironmentalPanelProp
           </div>
 
           <div className="space-y-1.5">
-            <div className="flex items-center justify-between text-xs">
-              <label htmlFor="los-slider" className="font-medium text-slate-700">
+            <div className="flex items-start justify-between gap-2 text-xs">
+              <label htmlFor="los-slider" className="min-w-0 font-medium text-slate-700">
                 Reduce average stay by
               </label>
-              <span className="font-semibold text-teal-800 tabular-nums">
+              <span className="shrink-0 font-semibold text-teal-800 tabular-nums">
                 −{losCutDays.toFixed(1)} days
               </span>
             </div>
@@ -137,11 +137,11 @@ export function EnvironmentalPanel({ scope, scopeLabel }: EnvironmentalPanelProp
           </div>
 
           <div className="space-y-1.5">
-            <div className="flex items-center justify-between text-xs">
-              <label htmlFor="readmit-slider" className="font-medium text-slate-700">
+            <div className="flex items-start justify-between gap-2 text-xs">
+              <label htmlFor="readmit-slider" className="min-w-0 font-medium text-slate-700">
                 Target for patients returning within 30 days
               </label>
-              <span className="font-semibold text-teal-800 tabular-nums">
+              <span className="shrink-0 font-semibold text-teal-800 tabular-nums">
                 {readmissionTargetPct.toFixed(1)}%
               </span>
             </div>
@@ -164,7 +164,7 @@ export function EnvironmentalPanel({ scope, scopeLabel }: EnvironmentalPanelProp
         </div>
 
         {/* KPIs + Before/After Bar Chart */}
-        <div className="space-y-5 lg:col-span-8">
+        <div className="min-w-0 space-y-5 lg:col-span-8">
           <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
             <div className="rounded-lg border border-slate-200/80 bg-white p-3">
               <div className="text-xs text-slate-500">Bed-days freed per year</div>
@@ -209,7 +209,7 @@ export function EnvironmentalPanel({ scope, scopeLabel }: EnvironmentalPanelProp
             <div className="mb-2 text-xs font-medium text-slate-700">
               2025 Footprint: Before vs. After Improvements
             </div>
-            <div className="h-52 w-full">
+            <div className="h-52 min-w-0 w-full">
               <ResponsiveContainer width="100%" height="100%">
                 <BarChart data={chartData} margin={{ top: 6, right: 16, left: 0, bottom: 4 }}>
                   <CartesianGrid

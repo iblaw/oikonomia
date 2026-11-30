@@ -12,23 +12,55 @@ export function OverviewPage() {
   const [selectedRegion, setSelectedRegion] = useState<WhoRegion | 'ALL'>('ALL')
 
   return (
-    <div className="space-y-8">
+    <div className="min-w-0 space-y-6 sm:space-y-8">
       {/* Global WHO Region Filter Bar */}
-      <div className="motion-reveal sticky top-[61px] z-20 rounded-xl border border-slate-200/90 bg-white/95 px-4 py-3 shadow-xs backdrop-blur-sm">
-        <div className="flex flex-col gap-2.5 lg:flex-row lg:items-center lg:justify-between">
-          <div className="flex items-center gap-2 text-xs text-slate-600">
+      <div className="motion-reveal sticky top-16 z-20 min-w-0 rounded-xl border border-slate-200/90 bg-white/95 p-3 shadow-xs backdrop-blur-sm sm:p-4">
+        <div className="flex min-w-0 flex-col gap-2.5 lg:flex-row lg:items-center lg:justify-between">
+          <div className="flex min-w-0 items-start gap-2 text-xs text-slate-600">
             <Globe2 className="h-4 w-4 shrink-0 text-teal-700" />
-            <span>
+            <span className="min-w-0">
               <strong className="font-semibold text-slate-900">View by WHO Region:</strong>{' '}
               Select a region to update the findings, detailed charts, and action priorities below.
             </span>
           </div>
-          <div className="flex flex-wrap items-center gap-1 rounded-lg border border-slate-200 bg-slate-50 p-1">
+          <div className="min-w-0 lg:hidden">
+            <label htmlFor="mobile-region-filter" className="sr-only">
+              Filter by WHO region
+            </label>
+            <select
+              id="mobile-region-filter"
+              value={selectedRegion}
+              onChange={(event) => {
+                const value = event.target.value
+                if (value === 'ALL') {
+                  setSelectedRegion('ALL')
+                  return
+                }
+
+                const region = WHO_REGIONS.find((item) => item === value)
+                if (region) setSelectedRegion(region)
+              }}
+              className="min-h-11 w-full rounded-lg border border-slate-200 bg-slate-50 px-3 text-sm font-medium text-slate-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-500"
+            >
+              <option value="ALL">Global</option>
+              {WHO_REGIONS.map((region) => (
+                <option key={region} value={region}>
+                  {region}
+                </option>
+              ))}
+            </select>
+          </div>
+          <div
+            role="group"
+            aria-label="Filter by WHO region"
+            className="hidden min-w-0 flex-wrap items-center gap-1 rounded-lg border border-slate-200 bg-slate-50 p-1 lg:flex lg:max-w-[58%]"
+          >
             <button
               type="button"
+              aria-pressed={selectedRegion === 'ALL'}
               onClick={() => setSelectedRegion('ALL')}
               className={cn(
-                'rounded-md px-2.5 py-1 text-xs font-medium transition-colors',
+                'min-h-9 shrink-0 rounded-md px-3 py-1 text-xs font-medium transition-colors',
                 selectedRegion === 'ALL'
                   ? 'mono-active bg-white text-teal-800 shadow-xs ring-1 ring-slate-200'
                   : 'text-slate-600 hover:text-slate-900',
@@ -40,9 +72,10 @@ export function OverviewPage() {
               <button
                 key={region}
                 type="button"
+                aria-pressed={selectedRegion === region}
                 onClick={() => setSelectedRegion(region)}
                 className={cn(
-                  'rounded-md px-2.5 py-1 text-xs font-medium transition-colors',
+                  'min-h-9 shrink-0 rounded-md px-3 py-1 text-xs font-medium transition-colors',
                   selectedRegion === region
                     ? 'mono-active bg-white text-teal-800 shadow-xs ring-1 ring-slate-200'
                     : 'text-slate-600 hover:text-slate-900',
@@ -55,7 +88,7 @@ export function OverviewPage() {
         </div>
       </div>
 
-      <section className="motion-reveal rounded-xl bg-white p-5 text-slate-900 sm:p-7">
+      <section className="motion-reveal min-w-0 rounded-xl bg-white p-4 text-slate-900 sm:p-7">
         <div className="flex items-start gap-3">
           <span className="mt-0.5 inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-black text-white">
             <ShieldCheck className="h-5 w-5" aria-hidden="true" />

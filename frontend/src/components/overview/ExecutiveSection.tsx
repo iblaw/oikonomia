@@ -11,6 +11,7 @@ import {
 import { Badge } from '@/components/ui/badge'
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
 import { ExecutiveFindingComparison } from '@/components/overview/ExecutiveFindingComparison'
+import { useCompactViewport } from '@/lib/useCompactViewport'
 import { cn } from '@/lib/utils'
 import {
   getBoardRecommendationV3,
@@ -25,6 +26,7 @@ interface ExecutiveSectionProps {
 }
 
 export function ExecutiveSection({ selectedRegion }: ExecutiveSectionProps) {
+  const compactViewport = useCompactViewport()
   const findings = getExecutiveFindingsV3()
   const recommendation = getBoardRecommendationV3(selectedRegion)
   const phaseComparison = getPandemicPhaseComparison(selectedRegion)
@@ -201,7 +203,7 @@ export function ExecutiveSection({ selectedRegion }: ExecutiveSectionProps) {
                     ))}
                   </div>
                   <div
-                    className="w-full"
+                    className="min-w-0 w-full"
                     style={{ height: Math.max(260, phaseComparison.length * 38) }}
                     role="img"
                     aria-label={`Mean ICU occupancy by pandemic phase for ${
@@ -227,7 +229,13 @@ export function ExecutiveSection({ selectedRegion }: ExecutiveSectionProps) {
                         <YAxis
                           type="category"
                           dataKey="label"
-                          width={155}
+                          width={compactViewport ? 104 : 155}
+                          tickFormatter={
+                            compactViewport
+                              ? (value: string) =>
+                                  value.length > 13 ? `${value.slice(0, 12)}…` : value
+                              : undefined
+                          }
                           interval={0}
                           tick={{ fontSize: 10, fill: '#3f3f46' }}
                           axisLine={false}

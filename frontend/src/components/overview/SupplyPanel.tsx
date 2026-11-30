@@ -49,7 +49,7 @@ export function SupplyPanel({ scope, scopeLabel }: SupplyPanelProps) {
   return (
     <Card className="flex flex-col justify-between overflow-hidden">
       <CardHeader className="border-b border-slate-100 bg-slate-50/50">
-        <div className="flex items-center justify-between gap-2">
+        <div className="flex flex-wrap items-center justify-between gap-2">
           <Badge variant="default">2. Supply Availability</Badge>
           <span className="text-xs text-slate-500">{scopeLabel}</span>
         </div>
@@ -102,11 +102,11 @@ export function SupplyPanel({ scope, scopeLabel }: SupplyPanelProps) {
           </div>
         </div>
 
-        <div>
+        <div className="min-w-0">
           <div className="mb-2 text-xs font-medium text-slate-700">
             Where the Bed Activity Comes From (Million Bed-Days in 2025)
           </div>
-          <div className="h-44 w-full">
+          <div className="h-44 min-w-0 w-full">
             <ResponsiveContainer width="100%" height="100%">
               <BarChart
                 data={bedMixData}
