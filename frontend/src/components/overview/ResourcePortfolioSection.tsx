@@ -12,7 +12,9 @@ import { QuarterlyResourceOutlook } from '@/components/overview/QuarterlyResourc
 import {
   calculateEnvironmentalScenario,
   getCountries,
+  getBacktestMetrics,
   getProcurementAnalysis,
+  INDICATOR_META,
   SUPPLY_CONFIG,
 } from '@/services/healthcapApi'
 import {
@@ -89,19 +91,22 @@ function PortfolioCard({
   )
 }
 
-function OutcomeEvidence({
+function EvidenceMetric({
   title,
-  status,
+  value,
+  label,
   detail,
 }: {
   title: string
-  status: string
+  value: string
+  label: string
   detail: string
 }) {
   return (
-    <div className="min-w-0 rounded-lg border border-slate-200 bg-slate-50 p-3">
+    <div className="min-w-0 rounded-lg border border-slate-200 bg-white p-3.5">
       <p className="text-xs font-semibold text-slate-900">{title}</p>
-      <p className="mt-1 text-[11px] font-medium text-slate-700">{status}</p>
+      <p className="mt-2 text-2xl font-semibold tabular-nums tracking-tight text-slate-900">{value}</p>
+      <p className="text-[11px] font-medium text-slate-700">{label}</p>
       <p className="mt-1 text-[11px] leading-relaxed text-slate-600">{detail}</p>
     </div>
   )
@@ -116,6 +121,13 @@ export function ResourcePortfolioSection({
       ? { type: 'all' }
       : { type: 'region', region: selectedRegion }
   const procurement = getProcurementAnalysis(scope)
+  const backtestMetrics = getBacktestMetrics()
+  const averageAccuracyImprovement = (target: keyof typeof INDICATOR_META) => {
+    const targetMetrics = backtestMetrics.filter((metric) => metric.target === target)
+    if (targetMetrics.length === 0) return null
+    return targetMetrics.reduce((total, metric) => total + metric.improvement_pct, 0) /
+      targetMetrics.length
+  }
   const countries = getCountries(selectedRegion)
   const scenario = countries.reduce(
     (total, country) => {
@@ -154,30 +166,38 @@ export function ResourcePortfolioSection({
 
       <QuarterlyResourceOutlook scope={scope} scopeLabel={scopeLabel} />
 
-      <div className="rounded-xl border border-slate-300 bg-white p-3.5 sm:p-4">
+      <div className="rounded-xl border border-slate-300 bg-slate-50 p-3.5 sm:p-4">
         <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
           <h3 className="text-sm font-semibold text-slate-900">
-            Can this prototype verify the intended impact?
+            Evidence from the current prototype
           </h3>
-          <Badge variant="neutral">Evidence coverage</Badge>
+          <Badge variant="neutral">Synthetic-data backtests</Badge>
         </div>
         <div className="grid gap-2.5 md:grid-cols-3">
-          <OutcomeEvidence
-            title="Serve more patients safely"
-            status="Not measurable yet"
-            detail="No patient, encounter, completed-treatment, or unmet-demand counts are included."
+          <EvidenceMetric
+            title="Hospital forecast accuracy"
+            value={`${formatValue(averageAccuracyImprovement('elective_wait_weeks'), '%')}`}
+            label="Lower average error for elective waits"
+            detail={`Across 1-4 quarter forecasts, compared with a no-change baseline. ED access: ${formatValue(averageAccuracyImprovement('ed_4hr_pct'), '%')} lower error; ICU occupancy: ${formatValue(averageAccuracyImprovement('icu_occupancy_pct'), '%')}. Tested on synthetic 2024 data.`}
           />
-          <OutcomeEvidence
-            title="Keep essential supplies available"
-            status="Modelled backtest only"
-            detail={`The ${period} procurement backtest estimates demand from bed-days. No item-level inventory or observed stockouts are available.`}
+          <EvidenceMetric
+            title="Supply-ordering backtest"
+            value={`${formatValue(procurement.naiveExcessPct, '%')} to ${formatValue(procurement.forecastExcessPct, '%')}`}
+            label="Rule-of-thumb to forecast-led excess, as share of modelled use"
+            detail={`Forecast-led ordering reduced modelled excess by ${procurement.excessCutPct}%. ${procurement.stockoutRegionsForecast} of ${procurement.totalRegions} regions had a modelled shortfall (${formatValue(procurement.shortfallPctOfUse, '%')} of use). Synthetic 2024 backtest, not observed inventory.`}
           />
-          <OutcomeEvidence
-            title="Reduce avoidable waste"
-            status="Scenario estimate only"
-            detail="Expiry, write-offs, disposal, and measured waste records are not included."
+          <EvidenceMetric
+            title="What this does not prove yet"
+            value="Pilot needed"
+            label="Operational outcomes have not been measured"
+            detail="Patient activity, real stockouts, expiry, and waste records are not in the dataset. A local pilot must compare these outcomes before and after decisions."
           />
         </div>
+        <p className="mt-3 text-[11px] leading-relaxed text-slate-600">
+          These backtests show how the models performed on synthetic historical data. They do
+          not show that using the recommendations has served more patients, prevented real
+          stockouts, or reduced actual waste.
+        </p>
       </div>
 
       <div className="grid min-w-0 gap-4 lg:grid-cols-2">
