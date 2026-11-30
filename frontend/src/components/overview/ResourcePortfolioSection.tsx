@@ -8,6 +8,7 @@ import {
 import type { ReactNode } from 'react'
 import { Badge } from '@/components/ui/badge'
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
+import { QuarterlyResourceOutlook } from '@/components/overview/QuarterlyResourceOutlook'
 import {
   calculateEnvironmentalScenario,
   getCountries,
@@ -142,14 +143,16 @@ export function ResourcePortfolioSection({
   return (
     <section id="resource-portfolios" className="motion-reveal min-w-0 space-y-4">
       <div className="space-y-1">
-        <h2 className="text-xl font-semibold tracking-tight text-slate-900 sm:text-2xl">
+        <h1 className="text-xl font-semibold tracking-tight text-slate-900 sm:text-2xl">
           Resource portfolio
-        </h2>
+        </h1>
         <p className="max-w-3xl text-sm leading-relaxed text-slate-600">
           Review manpower, materials, money, and health need together for {scopeLabel}.
           Figures are synthetic planning examples, not current operational data.
         </p>
       </div>
+
+      <QuarterlyResourceOutlook scope={scope} scopeLabel={scopeLabel} />
 
       <div className="rounded-xl border border-slate-300 bg-white p-3.5 sm:p-4">
         <div className="mb-3 flex flex-wrap items-center justify-between gap-2">

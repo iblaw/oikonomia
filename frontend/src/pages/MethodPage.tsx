@@ -1,4 +1,4 @@
-import { AlertTriangle, Calculator, Database, FlaskConical, Layers } from 'lucide-react'
+import { AlertTriangle, Calculator, Database, FlaskConical, Layers, ShieldAlert } from 'lucide-react'
 import { Badge } from '@/components/ui/badge'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 
@@ -316,6 +316,27 @@ export function MethodPage() {
               cannot yet verify that more patients were served or waste was reduced.
             </p>
           </div>
+        </CardContent>
+      </Card>
+
+      <Card>
+        <CardHeader>
+          <div className="flex items-center gap-2">
+            <ShieldAlert className="h-4 w-4 text-amber-700" />
+            <CardTitle>Planning and transfer workflow boundary</CardTitle>
+          </div>
+          <CardDescription>
+            The Planning page is a browser-local process demonstration, not an operational inventory system.
+          </CardDescription>
+        </CardHeader>
+        <CardContent className="text-xs leading-relaxed text-slate-700">
+          <ul className="list-disc space-y-1.5 pl-5">
+            <li>Decision records, approvals, and review outcomes are fictional and stored in the current browser only.</li>
+            <li>Approver labels simulate roles; there is no user identity, authorization, or server-side audit log.</li>
+            <li>Transfer matching checks the demo item code and unit plus listed quantity, lot, expiry, storage, sealed packaging, and a demo eligibility flag. It does not make a clinical or regulatory eligibility decision.</li>
+            <li>Dispatch, receipt, and ledger changes affect only fictional local records. No stock is reserved or moved in a real facility.</li>
+            <li>Patient-to-patient donation or resale is not supported.</li>
+          </ul>
         </CardContent>
       </Card>
 

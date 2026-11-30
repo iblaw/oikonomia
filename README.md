@@ -20,7 +20,8 @@ The deployed React frontend is available at
 | Area | What it currently provides |
 |---|---|
 | Overview | Forecast outlook, health-system findings, pandemic-phase comparisons, and WHO-region priority action plans |
-| Resource portfolio | Region-scoped Manpower, Materials, Money, Demand, and Impact measures with evidence status and data gaps |
+| Resource portfolio | Region-scoped Manpower, Materials, Money, Demand, and Impact measures, plus a quarterly hospital and modelled consumable outlook using the existing 2025 forecast |
+| Planning | Local demo decision records and a simulated, two-facility supply transfer workflow |
 | Detailed analysis | Country drill-downs for modeled supply needs, procurement, capacity, waste, and environmental scenarios |
 | Data & Integrations | API health check, API documentation link, and dataset upload to the API |
 | Method | Definitions, formulas, assumptions, validation notes, and limitations |
@@ -43,6 +44,10 @@ a later phase. Those capabilities are not all implemented in the current app.
   simulated.
 - Forecast and scenario outputs should be treated as planning examples, not
   guarantees or automatic allocation instructions.
+- The quarterly resource outlook uses historic synthetic data through 2024 and
+  existing projections through 2025 Q4. It is not a current forecast. Quarterly
+  consumable quantities are derived from bed-days and assumed use, not actual
+  orders, stock, or observed consumption.
 - The dataset has no item-level stock, actual procurement, patient activity,
   facility budgets, or patient insurance records. Derived supply needs and
   waste estimates cannot replace those operational records.

@@ -40,9 +40,9 @@ export function ExecutiveSection({ selectedRegion }: ExecutiveSectionProps) {
     <section id="executive-findings" className="motion-reveal space-y-5">
       <div className="flex flex-col gap-2 md:flex-row md:items-end md:justify-between">
         <div className="space-y-1">
-          <h1 className="text-2xl font-semibold tracking-tight text-slate-900 sm:text-3xl">
+          <h2 className="text-2xl font-semibold tracking-tight text-slate-900 sm:text-3xl">
             Key findings for health leaders
-          </h1>
+          </h2>
           <p className="max-w-3xl text-sm text-slate-600">
             {selectedRegion === 'ALL'
               ? 'Compare WHO regions to find where patient access, hospital capacity, staffing, or essential supplies may need closer review.'

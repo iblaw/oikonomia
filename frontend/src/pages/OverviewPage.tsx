@@ -21,7 +21,7 @@ export function OverviewPage() {
             <Globe2 className="h-4 w-4 shrink-0 text-teal-700" />
             <span className="min-w-0">
               <strong className="font-semibold text-slate-900">View by WHO Region:</strong>{' '}
-              Select a region to update the findings, detailed charts, and action priorities below.
+              Select a region to update the resource portfolio, findings, detailed charts, and action priorities.
             </span>
           </div>
           <div className="min-w-0 lg:hidden">
@@ -89,6 +89,8 @@ export function OverviewPage() {
         </div>
       </div>
 
+      <ResourcePortfolioSection selectedRegion={selectedRegion} />
+
       <section className="motion-reveal min-w-0 rounded-xl bg-white p-4 text-slate-900 sm:p-7">
         <div className="flex items-start gap-3">
           <span className="mt-0.5 inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-black text-white">
@@ -96,9 +98,9 @@ export function OverviewPage() {
           </span>
           <div className="space-y-2">
             <p className="text-sm font-semibold">Recovery planning brief</p>
-            <h1 className="max-w-3xl text-2xl font-semibold tracking-tight sm:text-3xl">
+            <h2 className="max-w-3xl text-2xl font-semibold tracking-tight sm:text-3xl">
               Plan capacity around the care people need
-            </h1>
+            </h2>
             <p className="max-w-4xl text-sm leading-relaxed text-slate-700">
               This prototype reviews health-system data from 2018 Q1 to 2024 Q4 and illustrates
               forecasts through 2025 Q4. Use it to explore patient access, hospital capacity,
@@ -121,7 +123,6 @@ export function OverviewPage() {
         scopeLabel={selectedRegion === 'ALL' ? 'Global' : selectedRegion}
       />
       <ExecutiveSection selectedRegion={selectedRegion} />
-      <ResourcePortfolioSection selectedRegion={selectedRegion} />
       <hr className="border-slate-200/80" />
       <DetailedAnalysisSection selectedRegion={selectedRegion} />
       <hr className="border-slate-200/80" />
