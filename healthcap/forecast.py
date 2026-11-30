@@ -17,7 +17,7 @@ STATIC = ["health_spend_per_capita_usd", "income_code", "model_code"]
 WF = ["doctors_per_1000", "nurses_per_1000", "vacancy_rate_pct", "burnout_index"]
 
 
-def build_features(perf, wf):
+def build_features(perf, wf, baseline_year=2019):
     df = perf.sort_values(["system_id", "date_id"]).copy()
     df["income_code"] = df.income_group.map({"Low income": 0, "Lower middle income": 1,
                                              "Upper middle income": 2, "High income": 3})
@@ -29,8 +29,8 @@ def build_features(perf, wf):
         df[f"{c}_d1"] = df[c] - g[c].shift(1)
         df[f"{c}_d4"] = df[c] - g[c].shift(4)
         feats += [f"{c}_l0", f"{c}_d1", f"{c}_d4"]
-    for c in TARGETS:  # gap to own 2019 level: how far there is to recover
-        base = df[df.year == 2019].groupby("system_id")[c].mean()
+    for c in TARGETS:  # gap to own baseline-year level: how far there is to recover
+        base = df[df.year == baseline_year].groupby("system_id")[c].mean()
         df[f"{c}_gap19"] = df[c] - df.system_id.map(base)
         feats.append(f"{c}_gap19")
     # latest workforce survey available at quarter t (fieldwork in Q4, so known from Q4 on)
@@ -51,7 +51,7 @@ def make_xy(df, feats, target, h):
 
 def fit(df, feats, train_until, target, h):
     d, X, y = make_xy(df, feats, target, h)
-    m = (d.origin + h <= train_until) & y.notna() & d.date_id.ge(5)
+    m = (d.origin + h <= train_until) & y.notna() & d.date_id.ge(d.date_id.min() + 4)
     model = HistGradientBoostingRegressor(max_iter=300, learning_rate=0.05, max_depth=4,
                                           l2_regularization=1.0, random_state=42)
     model.fit(X[m], y[m])
@@ -94,3 +94,37 @@ def forecast_ahead(df, feats, resid_sd):
                                      "date_id": last + h, "forecast": yhat.values,
                                      "lo80": yhat.values - 1.2816 * sd, "hi80": yhat.values + 1.2816 * sd}))
     return pd.concat(out)
+
+
+def rollup(perf, fc, system, country, target, level, key):
+    """History and forecast for one health region, country or WHO region.
+
+    level: "health_region" (key = system_code), "country" (key = iso3) or "who_region" (key = region label).
+    Same aggregation rule as everywhere else: a country is the population-weighted mean of its health
+    regions; a WHO region is the simple mean of its countries.
+    Returns (history Series indexed by date_id, forecast DataFrame indexed by date_id with forecast/lo80/hi80).
+    """
+    from .data import region_label
+    sm = system.merge(country[["country_id", "iso3", "who_region"]], on="country_id")
+    sm["region"] = sm.who_region.map(region_label)
+    if level == "health_region":
+        ids = sm[sm.system_code == key]
+    elif level == "country":
+        ids = sm[sm.iso3 == key]
+    else:
+        ids = sm[sm.region == key]
+    if ids.empty:
+        raise KeyError(key)
+    h = perf[perf.system_id.isin(ids.system_id)][["system_id", "date_id", target]].merge(ids[["system_id", "iso3", "population_thousands"]])
+    f = fc[(fc.target == target) & fc.system_id.isin(ids.system_id)].merge(ids[["system_id", "iso3", "population_thousands"]])
+    cols = ["forecast", "lo80", "hi80"]
+
+    def wavg(df, vals, by):
+        w = df.population_thousands
+        return df.assign(**{v: df[v] * w for v in vals}).groupby(by)[vals + ["population_thousands"]].sum().pipe(
+            lambda g: g[vals].div(g.population_thousands, axis=0))
+    hc = wavg(h, [target], ["iso3", "date_id"])
+    fcn = wavg(f, cols, ["iso3", "date_id"])
+    hist = hc.groupby("date_id")[target].mean()
+    out = fcn.groupby("date_id")[cols].mean()
+    return hist, out

@@ -17,3 +17,6 @@ NAIVE_BUFFER = 0.10                # "last year plus 10%" ordering rule
 TARGETS = ["elective_wait_weeks", "ed_4hr_pct", "icu_occupancy_pct"]
 HORIZONS = [1, 2, 3, 4]
 SYNTHETIC_FOOTER = "Synthetic data: simulated for the 10Alytics 2026 hackathon, not real performance."
+
+FOCUS_ISO3 = "GBR"     # default focus country for the board view; falls back to the most strained
+LOS_CUT_DAYS = 0.5     # default length-of-stay reduction in the capacity scenario

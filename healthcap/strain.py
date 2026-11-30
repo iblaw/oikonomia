@@ -17,7 +17,9 @@ GROUPS = ["Resilient", "Stretched", "Under strain"]
 def region_year_table(perf, wf, year):
     p = perf[perf.year == year].groupby("system_id")[
         ["icu_occupancy_pct", "ed_4hr_pct", "elective_wait_weeks", "beds_per_1000"]].mean()
-    w = wf[wf.survey_year == year].set_index("system_id")[["vacancy_rate_pct", "burnout_index"]]
+    yrs = wf.survey_year[wf.survey_year <= year]
+    sy = yrs.max() if len(yrs) else wf.survey_year.min()  # latest survey at or before the year
+    w = wf[wf.survey_year == sy].set_index("system_id")[["vacancy_rate_pct", "burnout_index"]]
     return p.join(w)
 
 
@@ -29,7 +31,7 @@ def score(table, ref=None):
     return z, idx
 
 
-def strain(perf, wf, system, country, year=2024):
+def strain(perf, wf, system, country, year):
     t = region_year_table(perf, wf, year)
     z, idx = score(t)
     t["strain_index"] = idx
@@ -43,12 +45,12 @@ def strain(perf, wf, system, country, year=2024):
     return t.reset_index().merge(country, on="country_id")
 
 
-def strain_history(perf, wf):
-    """Strain index per region-year, all z-scored against the 2018-19 baseline."""
-    base = pd.concat([region_year_table(perf, wf, y) for y in (2018, 2019)])
+def strain_history(perf, wf, base_years=(2018, 2019)):
+    """Strain index per region-year, all z-scored against the baseline years."""
+    base = pd.concat([region_year_table(perf, wf, y) for y in base_years])
     out = []
     for y in sorted(perf.year.unique()):
         t = region_year_table(perf, wf, y)
         _, idx = score(t, base)
-        out.append(pd.DataFrame({"system_id": t.index, "year": y, "strain_vs_2019": idx.values}))
+        out.append(pd.DataFrame({"system_id": t.index, "year": y, "strain_vs_baseline": idx.values}))
     return pd.concat(out)

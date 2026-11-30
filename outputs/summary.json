@@ -1,14 +1,30 @@
 {
+  "periods": {
+    "baseline_year": 2019,
+    "latest_year": 2024,
+    "first_year": 2018,
+    "last_date_id": 28,
+    "pre_phase": "Pre-Pandemic",
+    "acute_phase": "Acute Pandemic",
+    "phases": [
+      "Pre-Pandemic",
+      "Acute Pandemic",
+      "Recovery",
+      "Post-Pandemic"
+    ],
+    "latest_label": "2024 Q4",
+    "peak_year": 2021
+  },
+  "test_year": 2024,
   "forecast_mae_improvement_pct": {
     "ed_4hr_pct": 27.2,
     "elective_wait_weeks": 22.7,
     "icu_occupancy_pct": 17.2
   },
-  "procurement_units_naive_excess": 9654289926.593515,
-  "procurement_units_forecast_excess": 1941454273.4265573,
   "procurement_excess_cut_pct": 79.89024269844367,
   "regions_stockout_naive": 0,
   "regions_stockout_forecast": 6,
+  "regions_tested": 212,
   "naive_excess_pct_of_use": 11.14344848361449,
   "forecast_excess_pct_of_use": 2.240920445078834,
   "forecast_shortfall_pct_of_use": 0.011970197783015146,
@@ -16,5 +32,6 @@
     "Resilient": 139,
     "Under strain": 47,
     "Stretched": 26
-  }
+  },
+  "warnings": []
 }
