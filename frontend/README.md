@@ -4,6 +4,10 @@ Oikonomia is a React and Vite prototype for health-system planning. The dashboar
 uses bundled demo data; uploading a dataset registers it with the API but does
 not replace the dashboard data.
 
+The Overview includes a region-scoped resource portfolio. To regenerate its
+bundled CSV-derived data snapshot, run `python scripts\export_resource_portfolio.py`
+from the repository root.
+
 ## Local development
 
 From this directory, install dependencies with `npm install`, then run

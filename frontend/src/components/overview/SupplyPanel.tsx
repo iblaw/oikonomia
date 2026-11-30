@@ -54,12 +54,11 @@ export function SupplyPanel({ scope, scopeLabel }: SupplyPanelProps) {
           <span className="text-xs text-slate-500">{scopeLabel}</span>
         </div>
         <CardTitle className="pt-1 text-lg">
-          How Many Supplies Are Needed in 2025?
+          Modelled Supply Needs in 2025
         </CardTitle>
         <CardDescription>
-          Based on how many hospital beds are in use and how busy intensive care units are expected
-          to be, this shows the total demand for single-use medical supplies and whether the
-          forecasted orders are enough to cover it.
+          Synthetic supply estimates use projected bed-days and assumed consumables per bed-day.
+          They do not use item-level inventory or purchasing data.
         </CardDescription>
       </CardHeader>
 
@@ -84,21 +83,21 @@ export function SupplyPanel({ scope, scopeLabel }: SupplyPanelProps) {
           </div>
 
           <div className="rounded-lg border border-emerald-200/70 bg-emerald-50/50 p-3">
-            <div className="text-xs text-emerald-800">Demand covered by smart ordering</div>
+            <div className="text-xs text-emerald-800">Modelled demand covered</div>
             <div className="mt-0.5 text-xl font-bold text-emerald-950 tabular-nums">
               {coveredPct}%
             </div>
             <div className="text-[11px] text-emerald-700">
-              only {proc.shortfallPctOfUse}% of supplies came up short
+              estimated shortfall: {proc.shortfallPctOfUse}% of modelled use
             </div>
           </div>
 
           <div className="rounded-lg border border-slate-200/80 bg-slate-50/60 p-3">
-            <div className="text-xs text-slate-500">Regions that ran short</div>
+            <div className="text-xs text-slate-500">Regions with modelled shortfall</div>
             <div className="mt-0.5 text-xl font-bold text-slate-900 tabular-nums">
               {proc.stockoutRegionsForecast} / {proc.totalRegions}
             </div>
-            <div className="text-[11px] text-slate-500">when tested against 2024 real usage</div>
+            <div className="text-[11px] text-slate-500">synthetic 2024 backtest</div>
           </div>
         </div>
 

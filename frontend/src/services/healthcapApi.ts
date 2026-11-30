@@ -163,12 +163,12 @@ export function getExecutiveFindings(): ExecutiveFinding[] {
     },
     {
       id: 'procurement-waste',
-      label: 'Smarter Ordering Cuts Waste by 80%',
-      metric: `${s.procurement_excess_cut_pct.toFixed(0)}% less over-ordering`,
+      label: 'Forecast-led ordering reduces modelled excess',
+      metric: `${s.procurement_excess_cut_pct.toFixed(0)}% less modelled excess`,
       delta: `Excess dropped from ${s.naive_excess_pct_of_use.toFixed(1)}% to ${s.forecast_excess_pct_of_use.toFixed(1)}%`,
       tone: 'success',
       summary:
-        `Instead of guessing "order 10% more than last year," using a data-driven forecast dramatically reduces wasted supplies, with only ${s.regions_stockout_forecast} out of 212 regions experiencing minor shortages.`,
+        `In the synthetic 2024 backtest, forecast-led ordering reduced modelled supply excess versus a "last year + 10%" rule. ${s.regions_stockout_forecast} of 212 regions had a modelled shortfall; this is not observed stockout data.`,
     },
     {
       id: 'env-workforce',

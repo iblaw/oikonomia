@@ -264,6 +264,61 @@ export function MethodPage() {
         </CardContent>
       </Card>
 
+      <Card>
+        <CardHeader>
+          <div className="flex items-center gap-2">
+            <Layers className="h-4 w-4 text-teal-700" />
+            <CardTitle>Resource portfolio data status</CardTitle>
+          </div>
+          <CardDescription>
+            The Overview groups available indicators by portfolio while keeping
+            synthetic observations separate from modeled estimates and missing operational data.
+          </CardDescription>
+        </CardHeader>
+        <CardContent className="grid gap-3 text-xs leading-relaxed text-slate-700 md:grid-cols-2">
+          <div className="rounded-lg border border-slate-200/80 bg-slate-50/70 p-3.5">
+            <strong className="text-slate-900">Manpower</strong>
+            <p className="mt-1">
+              Doctors, nurses, vacancies, burnout, and international recruitment are synthetic
+              annual region-survey measures. They do not provide role rosters, shifts, or staffed
+              capacity.
+            </p>
+          </div>
+          <div className="rounded-lg border border-slate-200/80 bg-slate-50/70 p-3.5">
+            <strong className="text-slate-900">Materials</strong>
+            <p className="mt-1">
+              Procurement estimates are modeled from bed-days and assumed use. The dataset has no
+              item-level stock, purchasing, expiry, or observed stockout records.
+            </p>
+          </div>
+          <div className="rounded-lg border border-slate-200/80 bg-slate-50/70 p-3.5">
+            <strong className="text-slate-900">Money</strong>
+            <p className="mt-1">
+              Synthetic annualised health spending per person and reference income/healthcare-model
+              classifications are context only. Budgets, insurance, and patient financial records
+              are not included.
+            </p>
+          </div>
+          <div className="rounded-lg border border-slate-200/80 bg-slate-50/70 p-3.5">
+            <strong className="text-slate-900">Demand and health need</strong>
+            <p className="mt-1">
+              Disease indicators are synthetic and use different definitions. Recorded rates
+              reflect diagnostic access and reporting; cardiovascular and cancer rates are crude,
+              while diabetes is age-adjusted.
+            </p>
+          </div>
+          <div className="rounded-lg border border-slate-200/80 bg-slate-50/70 p-3.5 md:col-span-2">
+            <strong className="text-slate-900">Impact and recovery</strong>
+            <p className="mt-1">
+              Emergency access, waits, readmissions, and mortality are synthetic measures.
+              Capacity, carbon, and waste reductions are scenario estimates. Patient volumes,
+              observed waste, and actual supply availability are not measured, so this prototype
+              cannot yet verify that more patients were served or waste was reduced.
+            </p>
+          </div>
+        </CardContent>
+      </Card>
+
       {/* Caveats */}
       <Card className="border-amber-200 bg-amber-50/40">
         <CardHeader className="pb-2">

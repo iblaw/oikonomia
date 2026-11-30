@@ -1,0 +1,268 @@
+{
+  "metadata": {
+    "data_status": "synthetic",
+    "latest_performance_period": "2024 Q4",
+    "latest_workforce_survey_year": 2024,
+    "aggregation": "Population-weighted mean within each country, then simple mean across countries.",
+    "source_files": [
+      "country.csv",
+      "date.csv",
+      "health_system.csv",
+      "fact_health_performance.csv",
+      "workforce.csv"
+    ]
+  },
+  "global": {
+    "country_count": 32,
+    "manpower": {
+      "doctors_per_1000": 2.71,
+      "nurses_per_1000": 7.93,
+      "vacancy_rate_pct": 8.3,
+      "burnout_index": 63.4,
+      "international_recruit_pct": 13.1
+    },
+    "money": {
+      "health_spend_per_capita_usd": 4194.0
+    },
+    "demand": {
+      "cardiovascular_prevalence_pct": 8.55,
+      "diabetes_prevalence_pct": 8.05,
+      "cancer_incidence_per_100k": 469.5,
+      "respiratory_illness_pct": 8.59
+    },
+    "recovery": {
+      "ed_4hr_pct": 70.5,
+      "elective_wait_weeks": 11.8,
+      "readmission_30d_pct": 13.2,
+      "excess_mortality_per_100k": 6.0
+    },
+    "context": {
+      "income_group_counts": {
+        "High income": 19,
+        "Low income": 4,
+        "Lower middle income": 4,
+        "Upper middle income": 5
+      },
+      "healthcare_model_counts": {
+        "Beveridge": 12,
+        "Bismarck": 8,
+        "National Health Insurance": 6,
+        "Out-of-Pocket Led": 5,
+        "Private Insurance Led": 1
+      }
+    }
+  },
+  "regions": {
+    "Europe": {
+      "country_count": 14,
+      "manpower": {
+        "doctors_per_1000": 4.14,
+        "nurses_per_1000": 11.33,
+        "vacancy_rate_pct": 7.7,
+        "burnout_index": 64.1,
+        "international_recruit_pct": 17.4
+      },
+      "money": {
+        "health_spend_per_capita_usd": 6456.0
+      },
+      "demand": {
+        "cardiovascular_prevalence_pct": 11.12,
+        "diabetes_prevalence_pct": 7.21,
+        "cancer_incidence_per_100k": 651.4,
+        "respiratory_illness_pct": 9.22
+      },
+      "recovery": {
+        "ed_4hr_pct": 75.8,
+        "elective_wait_weeks": 11.3,
+        "readmission_30d_pct": 13.1,
+        "excess_mortality_per_100k": 4.0
+      },
+      "context": {
+        "income_group_counts": {
+          "High income": 13,
+          "Upper middle income": 1
+        },
+        "healthcare_model_counts": {
+          "Beveridge": 8,
+          "Bismarck": 6
+        }
+      }
+    },
+    "Americas": {
+      "country_count": 4,
+      "manpower": {
+        "doctors_per_1000": 2.52,
+        "nurses_per_1000": 8.52,
+        "vacancy_rate_pct": 8.0,
+        "burnout_index": 64.8,
+        "international_recruit_pct": 13.6
+      },
+      "money": {
+        "health_spend_per_capita_usd": 5295.0
+      },
+      "demand": {
+        "cardiovascular_prevalence_pct": 8.22,
+        "diabetes_prevalence_pct": 11.85,
+        "cancer_incidence_per_100k": 473.3,
+        "respiratory_illness_pct": 8.49
+      },
+      "recovery": {
+        "ed_4hr_pct": 72.9,
+        "elective_wait_weeks": 11.8,
+        "readmission_30d_pct": 13.2,
+        "excess_mortality_per_100k": 4.6
+      },
+      "context": {
+        "income_group_counts": {
+          "High income": 2,
+          "Upper middle income": 2
+        },
+        "healthcare_model_counts": {
+          "Beveridge": 1,
+          "Bismarck": 1,
+          "National Health Insurance": 1,
+          "Private Insurance Led": 1
+        }
+      }
+    },
+    "Africa": {
+      "country_count": 7,
+      "manpower": {
+        "doctors_per_1000": 0.27,
+        "nurses_per_1000": 1.5,
+        "vacancy_rate_pct": 8.9,
+        "burnout_index": 61.1,
+        "international_recruit_pct": 6.1
+      },
+      "money": {
+        "health_spend_per_capita_usd": 148.0
+      },
+      "demand": {
+        "cardiovascular_prevalence_pct": 3.46,
+        "diabetes_prevalence_pct": 5.22,
+        "cancer_incidence_per_100k": 83.7,
+        "respiratory_illness_pct": 7.43
+      },
+      "recovery": {
+        "ed_4hr_pct": 62.2,
+        "elective_wait_weeks": 14.1,
+        "readmission_30d_pct": 13.0,
+        "excess_mortality_per_100k": 8.1
+      },
+      "context": {
+        "income_group_counts": {
+          "Low income": 4,
+          "Lower middle income": 2,
+          "Upper middle income": 1
+        },
+        "healthcare_model_counts": {
+          "Beveridge": 2,
+          "National Health Insurance": 2,
+          "Out-of-Pocket Led": 3
+        }
+      }
+    },
+    "Western Pacific": {
+      "country_count": 5,
+      "manpower": {
+        "doctors_per_1000": 3.02,
+        "nurses_per_1000": 9.33,
+        "vacancy_rate_pct": 8.1,
+        "burnout_index": 62.7,
+        "international_recruit_pct": 15.2
+      },
+      "money": {
+        "health_spend_per_capita_usd": 4281.0
+      },
+      "demand": {
+        "cardiovascular_prevalence_pct": 9.64,
+        "diabetes_prevalence_pct": 8.16,
+        "cancer_incidence_per_100k": 638.1,
+        "respiratory_illness_pct": 9.38
+      },
+      "recovery": {
+        "ed_4hr_pct": 69.4,
+        "elective_wait_weeks": 10.1,
+        "readmission_30d_pct": 13.7,
+        "excess_mortality_per_100k": 10.6
+      },
+      "context": {
+        "income_group_counts": {
+          "High income": 4,
+          "Upper middle income": 1
+        },
+        "healthcare_model_counts": {
+          "Beveridge": 1,
+          "Bismarck": 1,
+          "National Health Insurance": 3
+        }
+      }
+    },
+    "South-East Asia": {
+      "country_count": 1,
+      "manpower": {
+        "doctors_per_1000": 0.94,
+        "nurses_per_1000": 1.87,
+        "vacancy_rate_pct": 10.8,
+        "burnout_index": 65.6,
+        "international_recruit_pct": 0.6
+      },
+      "money": {
+        "health_spend_per_capita_usd": 71.0
+      },
+      "demand": {
+        "cardiovascular_prevalence_pct": 5.58,
+        "diabetes_prevalence_pct": 10.45,
+        "cancer_incidence_per_100k": 101.3,
+        "respiratory_illness_pct": 7.78
+      },
+      "recovery": {
+        "ed_4hr_pct": 61.4,
+        "elective_wait_weeks": 14.0,
+        "readmission_30d_pct": 13.0,
+        "excess_mortality_per_100k": 5.4
+      },
+      "context": {
+        "income_group_counts": {
+          "Lower middle income": 1
+        },
+        "healthcare_model_counts": {
+          "Out-of-Pocket Led": 1
+        }
+      }
+    },
+    "Eastern Mediterranean": {
+      "country_count": 1,
+      "manpower": {
+        "doctors_per_1000": 0.74,
+        "nurses_per_1000": 2.11,
+        "vacancy_rate_pct": 11.2,
+        "burnout_index": 65.6,
+        "international_recruit_pct": 0.9
+      },
+      "money": {
+        "health_spend_per_capita_usd": 142.0
+      },
+      "demand": {
+        "cardiovascular_prevalence_pct": 6.86,
+        "diabetes_prevalence_pct": 21.47,
+        "cancer_incidence_per_100k": 131.7,
+        "respiratory_illness_pct": 5.0
+      },
+      "recovery": {
+        "ed_4hr_pct": 60.1,
+        "elective_wait_weeks": 9.1,
+        "readmission_30d_pct": 13.1,
+        "excess_mortality_per_100k": 3.6
+      },
+      "context": {
+        "income_group_counts": {
+          "Lower middle income": 1
+        },
+        "healthcare_model_counts": {
+          "Out-of-Pocket Led": 1
+        }
+      }
+    }
+  }
+}

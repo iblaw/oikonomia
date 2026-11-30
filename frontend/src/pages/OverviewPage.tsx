@@ -4,6 +4,7 @@ import { ActionableInsightsSection } from '@/components/overview/ActionableInsig
 import { CapacityPanel } from '@/components/overview/CapacityPanel'
 import { DetailedAnalysisSection } from '@/components/overview/DetailedAnalysisSection'
 import { ExecutiveSection } from '@/components/overview/ExecutiveSection'
+import { ResourcePortfolioSection } from '@/components/overview/ResourcePortfolioSection'
 import { cn } from '@/lib/utils'
 import { SUPPLY_CONFIG, WHO_REGIONS } from '@/services/healthcapApi'
 import type { WhoRegion } from '@/types/healthcap'
@@ -120,6 +121,7 @@ export function OverviewPage() {
         scopeLabel={selectedRegion === 'ALL' ? 'Global' : selectedRegion}
       />
       <ExecutiveSection selectedRegion={selectedRegion} />
+      <ResourcePortfolioSection selectedRegion={selectedRegion} />
       <hr className="border-slate-200/80" />
       <DetailedAnalysisSection selectedRegion={selectedRegion} />
       <hr className="border-slate-200/80" />

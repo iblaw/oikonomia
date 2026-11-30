@@ -34,11 +34,11 @@ export function WastageProcurementPanel({
           <span className="text-xs text-slate-500">{scopeLabel}</span>
         </div>
         <CardTitle className="pt-1 text-lg">
-          Old Way vs. Smart Way of Ordering Supplies (2024 Test)
+          Ordering Scenarios Against Synthetic 2024 Use
         </CardTitle>
         <CardDescription>
-          We compared two ordering approaches against what hospitals actually used in 2024: the old
-          way (&quot;order 10% more than last year&quot;) vs. a smarter forecast-based method.{' '}
+          The synthetic 2024 backtest compares a rule-of-thumb order (&quot;last year + 10%&quot;)
+          with a forecast-led estimate against modelled use.{' '}
           {scope.type === 'country'
             ? 'Regional breakdown.'
             : 'Showing countries in scope with the most excess.'}
@@ -52,7 +52,7 @@ export function WastageProcurementPanel({
             <div className="mt-0.5 text-xl font-bold text-slate-800 tabular-nums">
               {proc.naiveExcessPct}%
             </div>
-            <div className="text-[11px] text-slate-500">more than actually needed</div>
+            <div className="text-[11px] text-slate-500">above modelled use</div>
           </div>
 
           <div className="rounded-lg border border-teal-200 bg-teal-50/60 p-3">
@@ -60,15 +60,15 @@ export function WastageProcurementPanel({
             <div className="mt-0.5 text-xl font-bold text-teal-950 tabular-nums">
               {proc.forecastExcessPct}%
             </div>
-            <div className="text-[11px] text-teal-700">more than actually needed</div>
+            <div className="text-[11px] text-teal-700">above modelled use</div>
           </div>
 
           <div className="rounded-lg border border-emerald-200 bg-emerald-50/60 p-3">
-            <div className="text-xs text-emerald-800">Waste reduction</div>
+            <div className="text-xs text-emerald-800">Modelled excess reduction</div>
             <div className="mt-0.5 text-xl font-bold text-emerald-950 tabular-nums">
               −{proc.excessCutPct}%
             </div>
-            <div className="text-[11px] text-emerald-700">less unnecessary ordering</div>
+            <div className="text-[11px] text-emerald-700">vs. rule-of-thumb baseline</div>
           </div>
         </div>
 

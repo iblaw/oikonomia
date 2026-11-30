@@ -20,6 +20,7 @@ The deployed React frontend is available at
 | Area | What it currently provides |
 |---|---|
 | Overview | Forecast outlook, health-system findings, pandemic-phase comparisons, and WHO-region priority action plans |
+| Resource portfolio | Region-scoped Manpower, Materials, Money, Demand, and Impact measures with evidence status and data gaps |
 | Detailed analysis | Country drill-downs for modeled supply needs, procurement, capacity, waste, and environmental scenarios |
 | Data & Integrations | API health check, API documentation link, and dataset upload to the API |
 | Method | Definitions, formulas, assumptions, validation notes, and limitations |
@@ -84,6 +85,15 @@ python -m venv .venv
 python -m pip install -r requirements.txt
 python train.py
 ```
+
+Regenerate the frontend's scoped portfolio snapshot from the CSV source data with:
+
+```powershell
+python scripts\export_resource_portfolio.py
+```
+
+The exported values remain synthetic and are grouped using the same population-weighted
+regional-to-country and equal-country aggregation described in the Method page.
 
 Run the legacy Streamlit app:
 
