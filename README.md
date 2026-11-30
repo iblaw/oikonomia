@@ -1,130 +1,153 @@
-# HealthCap: serve more patients with fewer supplies and less waste
+# Oikonomia
 
-**10Alytics Global Hackathon 2026 · Health track · SDG 12 (Responsible Consumption and Production)**
+Oikonomia is a healthcare resource-planning prototype. It helps health-system
+leaders explore how capacity, workforce, essential supplies, procurement, and
+recovery measures relate to serving more patients safely, keeping critical
+supplies available, and reducing avoidable waste.
 
-HealthCap is a decision tool for health-system boards and the people who make procurement, capacity and sustainability decisions. It answers three questions, shown here for the bundled 212 health-system regions in 32 countries (2018-2024), and for any dataset you upload in the same layout:
+The current product is a prototype, not a live allocation or procurement
+system. Its bundled performance, workforce, spending, and fictional regional
+data are synthetic. Historical examples cover 2018 Q1 to 2024 Q4; illustrative
+forecasts end in 2025 Q4 and are not current forecasts. Supply, capacity,
+environmental, and procurement results include modeled scenarios and stated
+assumptions. They are not observed real-world impact.
 
-1. **Who is under capacity strain now?** An early-warning strain score for each region.
-2. **Who recovered from the pandemic, and what happens next?** Recovery measures plus 4-quarter forecasts.
-3. **How do we serve more patients with fewer resources?** A resource-efficiency frontier, a capacity scenario, and a forecast-led procurement planner that converts activity into supplies, waste and CO₂.
+## Current experience
 
-> ⚠️ **Synthetic data.** The dataset was simulated for the hackathon. It does not report the real performance of any country or organisation.
+The deployed React frontend is available at
+[oikonomia-lovat.vercel.app](https://oikonomia-lovat.vercel.app/).
 
-## Key results
-
-| Finding | Number |
+| Area | What it currently provides |
 |---|---|
-| ICU occupancy, pre-pandemic → acute phase | 71.0% → 81.2% (range by country +0.3 to +20.1 pts) |
-| ED 4-hour performance low point | 2022 Q3, 63.0% (2019: 79.8%); 0 of 32 countries back to their 2019 level in 2024 |
-| Elective wait, 2019 → 2021 | 9.5 → 17.8 weeks; 19 of 32 countries rose by a similar amount (±3 weeks of the 8.0-week median) |
-| Who recovered | Sweden, Finland (2022 Q3), Denmark, Germany (2022 Q4), Norway (2023 Q2) back within 0.5 weeks of 2019 |
-| United Kingdom | 15.4 weeks in 2024 vs 7.8 in 2019; 2% of the rise reversed; all 12 UK regions "under strain" |
-| UK vs EU spending per person | $4,758 vs $5,544 (−14%, 2018-24 average) |
-| UK vs EU vacancy rate (2024) | 13.5% vs 7.2% |
-| Burnout | peaked in 2022 (72.2); fell 8.7 pts by 2024 in other high-income countries vs 4.3 in the UK |
-| Vacancy vs burnout | r = 0.58 across 1,484 region-years |
-| Forecast accuracy (2024 backtest) | 17-27% lower error than a "no change" forecast |
-| Forecast-led procurement (2024 backtest) | over-ordering cut from 11.1% to 2.2% of use (−80%); 6 of 212 regions short, by 0.01% of use |
-| UK capacity scenario | −0.5 day stay + readmissions to 12.5% → ~3.7M bed-days/year freed (≈11,800 beds), ≈150k tCO₂e and ≈20k t waste avoided if not refilled |
+| Overview | Forecast outlook, health-system findings, pandemic-phase comparisons, and WHO-region priority action plans |
+| Detailed analysis | Country drill-downs for modeled supply needs, procurement, capacity, waste, and environmental scenarios |
+| Data & Integrations | API health check, API documentation link, and dataset upload to the API |
+| Method | Definitions, formulas, assumptions, validation notes, and limitations |
 
-## The application
+The frontend reads bundled demo snapshots. Uploading a dataset registers and
+validates it through the API, but does **not** make it the dataset shown on the
+Overview. The public frontend does not currently have a deployed API configured,
+so API health checks and uploads require a reachable API address.
 
-The app follows the brief's report structure, for people who make **procurement, capacity and sustainability** decisions. Every finding carries its number and how it was measured, and every view is grouped by **WHO region** (Europe, Americas, Africa, Western Pacific, South-East Asia, Eastern Mediterranean) with a drill-down to countries.
+The repository also contains a legacy Streamlit analysis app and a FastAPI
+backend. The longer-term direction is to connect Manpower, Materials, Money,
+demand, and impact tracking, with controlled resource transfers considered for
+a later phase. Those capabilities are not all implemented in the current app.
 
-| Page | What it does |
-|---|---|
-| **Executive findings** (Home) | 5 findings, one per analysis area, each with its number, regional chart and "how this was measured"; the headline recommendation for the board |
-| **Detailed analysis** | 4 tabs: capacity · supply availability · wastage and procurement · environmental impact; every chart carries the data-source label |
-| **Actionable insights** | recommendations by decision owner (capacity, procurement, sustainability), each with evidence and a caveat, plus **one recommendation per WHO region** |
-| **Method notes** | measure, filter, period, grouping and formula behind every headline number, generated by the same code (CSV download) |
-| Strain early warning | 0-100 strain score and K-means groups; WHO-region summary and filter, then countries and health regions |
-| Forecasts | next 4 quarters with 80% intervals for a WHO region, country or health region; regional outlook and accuracy |
-| Capacity and supply planner | a whole WHO region or one country: what-if sliders for stays, readmissions and carbon factors; procurement backtest |
-| Efficiency frontier | DEA scores by WHO region and country, with benchmark peers |
-| **Upload data** | upload 5 CSVs (or a .zip) in the same layout: the app validates them, retrains every model and rewrites every finding |
+## Data and evidence boundaries
 
-The sidebar picks the **dataset** and the **focus country** for the board view. The focus country is compared with EU members if it is European, otherwise with countries in its income group.
+- The bundled five-table dataset contains 32 countries and 212 fictional
+  health-system regions. Country names and some reference classifications are
+  based on public sources; performance, workforce, and spending values are
+  simulated.
+- Forecast and scenario outputs should be treated as planning examples, not
+  guarantees or automatic allocation instructions.
+- The dataset has no item-level stock, actual procurement, patient activity,
+  facility budgets, or patient insurance records. Derived supply needs and
+  waste estimates cannot replace those operational records.
+- Correlations are not causal evidence. Review safety, equity, data quality,
+  and local context before acting on any finding.
 
-## Run it
+See [DATA_DICTIONARY.md](DATA_DICTIONARY.md),
+[METHOD.md](METHOD.md), and
+[FORECASTS_FIRST_REVIEW.md](FORECASTS_FIRST_REVIEW.md) for field definitions,
+methods, model evaluation, and caveats.
 
-```bash
-pip install -r requirements.txt
-python train.py                 # builds every model and output (about 10-20 s)
-streamlit run app/Home.py       # the app
-uvicorn api.main:app --reload   # the API, docs at http://localhost:8000/docs
-pytest -q                       # API tests, including an upload round trip
+## Run locally
+
+### React frontend
+
+```powershell
+cd frontend
+npm ci
+npm run dev
 ```
 
-**Docker:** `docker build -t healthcap . && docker run -p 8501:8501 healthcap` (app) · `docker build -f Dockerfile.api -t healthcap-api . && docker run -p 8000:8000 healthcap-api` (API)
+The frontend is built with React, TypeScript, and Vite. Validate it with:
 
-**Streamlit Community Cloud:** main file `app/Home.py`. On first run the app trains the models itself if `outputs/` is missing.
-
-## The API
-
-A REST API exposes the same models and findings, so any platform (a hospital dashboard, Power BI, another app) can use them. Interactive documentation is at `/docs`. Set `HEALTHCAP_API_KEY` to require an `X-API-Key` header.
-
-| Endpoint | Returns |
-|---|---|
-| `GET /findings?focus=GBR` | executive findings with numbers, the board recommendation, the dataset's periods |
-| `GET /insights?region=Europe` | recommendations with evidence and caveats, and one per WHO region |
-| `GET /method` | measure, filter, period, grouping, formula per headline number |
-| `GET /regions?view=capacity\|supply\|waste\|environment&level=region\|country` | detailed analysis by WHO region or country |
-| `GET /strain?region=Europe` or `?country=GBR` | strain score, group and main driver per health region |
-| `GET /forecast?region=Africa` or `?country=GBR` or `?system_code=GBR-R01` | next 4 quarters with 80% intervals and backtest accuracy |
-| `GET /efficiency` | DEA score, peers and potential input saving per country |
-| `GET /scenario?country=GBR&los_cut=0.5` | beds freed, carbon and waste avoided, with your own assumptions |
-| `GET /procurement?country=GBR` | ordering-rule backtest per health region |
-| `GET /datasets` · `POST /datasets` · `DELETE /datasets/{id}` | list, upload (CSV files or a .zip) and remove datasets |
-
-Every endpoint takes `?dataset=<id>` (default: the bundled data). Example:
-
-```bash
-curl -F "files=@data.zip" -F "name=Trust returns" https://<your-api>/datasets
-curl "https://<your-api>/findings?dataset=<id>&focus=GBR"
+```powershell
+npm run lint
+npm run build
 ```
 
-**Deploying the API:** Streamlit Cloud only hosts the app. For a public API, deploy `Dockerfile.api` to any container host, such as Render (New → Web Service → this repo → Docker, Dockerfile path `Dockerfile.api`).
+To deploy the frontend to Vercel, use `frontend/` as the project root. For API
+features, set `VITE_API_BASE_URL` to a deployed, reachable API URL in the
+frontend build environment.
 
-## Built to scale
+### Python analysis app and API
 
-- **Schema-driven.** Any data that matches `DATA_DICTIONARY.md` can be uploaded in the app or the API, or dropped into `data/`. Periods (baseline, peak and latest year, phases) are detected from the data, so new years and countries need no code changes.
-- **Global models.** One forecasting model per indicator and horizon learns across every region. More regions means more training data, not more models.
-- **Train once, serve fast.** The pipeline writes every result to an outputs folder per dataset; the app and API only read and cache.
-- **One engine, two front ends.** `healthcap/insights.py` builds the findings, regional tables, method notes and recommendations; the Streamlit app and the API both call it.
-- **Assumptions in one place.** Supply, waste, carbon and scenario factors live in `healthcap/config.py` and can be changed live in the app or per API call.
+From the repository root, using Python 3.12 or later:
 
-## Repository
-
-```
-data/                 5 CSV tables (star schema) + DATA_DICTIONARY.md
-healthcap/            data.py (load, periods, validation), strain.py, forecast.py, efficiency.py,
-                      supply.py, pipeline.py, insights.py (findings engine), datasets.py, config.py
-train.py              runs the pipeline → outputs/
-api/main.py           FastAPI endpoints;  tests/  API tests;  Dockerfile.api
-outputs/              model outputs used by the app
-app/                  Streamlit app (Home.py + pages/)
-notebooks/            healthcap_analysis.ipynb: every headline number, reproducible
-METHOD.md             method notes: measures, formulas, assumptions, caveats
-Dockerfile, requirements.txt
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+python train.py
 ```
 
-## Method in brief
+Run the legacy Streamlit app:
 
-Full detail is in [METHOD.md](METHOD.md).
+```powershell
+streamlit run app/Home.py
+```
 
-- **Aggregation:** country = population-weighted mean of its regions; overall = simple mean of 32 countries.
-- **Strain score:** mean z-score of ICU occupancy, ED 4-hour % (reversed), elective wait, vacancy and burnout, rescaled 0-100; K-means with k = 3.
-- **Forecasts:** direct multi-horizon gradient boosting predicting the change over 1-4 quarters; trained to 2023 Q4 and tested on 2024 against a naive forecast.
-- **Efficiency:** input-oriented DEA with variable returns to scale. Inputs: spend, doctors, nurses, beds. Outputs: ED 4-hour %, 1/wait, 100 − readmission %.
-- **Supplies:** there are no supply records, so supplies, waste and CO₂ are modelled from bed-days using published factors:
-  - 37.9 kgCO₂e per inpatient bed-day ([BMJ Innovations, 2025](https://bmjgroup.com/newsroom/virtual-ward-bed-uses-4-times-less-carbon-than-traditional-inpatient-bed/))
-  - 45 / 138 kgCO₂e and 5.5 kg waste per acute / ICU bed-day ([Prasad et al., 2021](https://doi.org/10.1007/s11367-021-01998-8))
-- **A null result:** resourcing (spend, beds, staff) does not predict elective waits when whole countries are held out (mean R² < 0). Recovery in this scenario looks country-specific, so we make no causal driver claims.
+Run the API in a separate terminal:
 
-## Limitations
+```powershell
+uvicorn api.main:app --reload
+```
 
-- The data is synthetic.
-- Correlations are not causes.
-- Supply, waste and CO₂ figures are scenario estimates that depend on the stated factors.
-- General bed occupancy (85%) and the ICU share of beds (4%) are assumptions.
-- Crude disease rates are not age-standardised.
+The API health endpoint is at `http://localhost:8000/health`; interactive API
+documentation is at `http://localhost:8000/docs`. To require an API key, set
+`HEALTHCAP_API_KEY`; clients then send it in the `X-API-Key` header.
+
+Run the Python API tests with:
+
+```powershell
+pytest -q
+```
+
+### Docker
+
+Build and run the legacy Streamlit app:
+
+```powershell
+docker build -t oikonomia-app .
+docker run -p 8501:8501 oikonomia-app
+```
+
+Build and run the API:
+
+```powershell
+docker build -f Dockerfile.api -t oikonomia-api .
+docker run -p 8000:8000 oikonomia-api
+```
+
+## Repository map
+
+```text
+frontend/       React and Vite product frontend
+api/            FastAPI endpoints for analysis and dataset registration
+healthcap/      Shared data validation, analysis, forecasting, and scenario code
+app/            Legacy Streamlit analysis interface
+data/           Bundled synthetic CSV data and data dictionary
+outputs/        Generated analysis and model outputs
+notebooks/      Exploratory and reproducible analysis
+tests/          Python API tests
+train.py        Runs the Python analysis pipeline
+METHOD.md       Measures, formulas, assumptions, and caveats
+```
+
+## Current analytical capabilities
+
+The Python analysis pipeline includes regional strain summaries, four-quarter
+forecasts for selected capacity indicators, country efficiency comparisons,
+procurement backtests, and capacity/environment scenarios. Forecasts are
+evaluated against a persistence baseline on the supplied synthetic data.
+Procurement, supply, carbon, and waste estimates depend on modeled activity and
+assumptions; they do not represent actual inventory or realized savings.
+
+The React frontend and Python backend share the same analytical intent, but
+uploaded API datasets are not yet wired to replace the React frontend's bundled
+dashboard data. Review the method and data notes before interpreting any
+outputs.

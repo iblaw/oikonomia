@@ -15,6 +15,6 @@ for local API development.
 Deploy this directory as the Vercel project root. The included `vercel.json`
 rewrite supports direct navigation and refreshes on the client-side routes.
 
-If a HealthCap API has been deployed, configure `VITE_API_BASE_URL` as a
+If an Oikonomia API has been deployed, configure `VITE_API_BASE_URL` as a
 production environment variable in Vercel and redeploy. Without that API, the
 frontend still runs, but API health checks and dataset uploads are unavailable.

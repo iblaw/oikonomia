@@ -3,7 +3,6 @@ pandas>=2.2
 scipy>=1.11
 scikit-learn>=1.4
 plotly>=5.20
-statsmodels>=0.14
 streamlit>=1.50
 matplotlib>=3.8
 ipykernel>=6.29
